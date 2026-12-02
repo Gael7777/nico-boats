@@ -1,0 +1,1013 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-02T11:24:43+0100",
+ "sources": {
+  "tutti": {
+   "ok": true,
+   "mode": "direct",
+   "blocked": false,
+   "raw": 1030,
+   "kept": 198,
+   "attempts": 1,
+   "blocked_attempts": 0,
+   "error": null,
+   "fallback": false,
+   "direct_error": null,
+   "change_raw_pct": 0.8,
+   "change_kept_pct": 1.5,
+   "flags": []
+  },
+  "anibis": {
+   "ok": true,
+   "mode": "direct",
+   "blocked": false,
+   "raw": 332,
+   "kept": 74,
+   "attempts": 1,
+   "blocked_attempts": 0,
+   "error": null,
+   "fallback": false,
+   "direct_error": null,
+   "change_raw_pct": 0.9,
+   "change_kept_pct": 1.4,
+   "flags": []
+  },
+  "bateau24": {
+   "ok": true,
+   "mode": "direct",
+   "blocked": false,
+   "raw": 1376,
+   "kept": 572,
+   "attempts": null,
+   "blocked_attempts": null,
+   "error": null,
+   "change_raw_pct": -0.7,
+   "change_kept_pct": -0.5,
+   "flags": []
+  },
+  "lakeboat": {
+   "ok": true,
+   "mode": "direct",
+   "blocked": false,
+   "raw": 191,
+   "kept": 74,
+   "attempts": null,
+   "blocked_attempts": null,
+   "error": null,
+   "change_raw_pct": 0.0,
+   "change_kept_pct": 0.0,
+   "flags": []
+  },
+  "petitesannonces": {
+   "ok": true,
+   "mode": "direct",
+   "blocked": false,
+   "raw": 560,
+   "kept": 199,
+   "attempts": null,
+   "blocked_attempts": null,
+   "error": null,
+   "change_raw_pct": 0.0,
+   "change_kept_pct": -1.0,
+   "flags": []
+  },
+  "aquaboat": {
+   "ok": true,
+   "mode": "direct",
+   "blocked": false,
+   "raw": 141,
+   "kept": 3,
+   "attempts": null,
+   "blocked_attempts": null,
+   "error": null,
+   "change_raw_pct": 0.0,
+   "change_kept_pct": 0.0,
+   "flags": []
+  },
+  "ricardo": {
+   "ok": true,
+   "mode": "scanmarket",
+   "blocked": false,
+   "raw": 235,
+   "kept": 88,
+   "attempts": null,
+   "blocked_attempts": null,
+   "error": null,
+   "probe_http": 403,
+   "flags": []
+  },
+  "facebook_marketplace": {
+   "ok": false,
+   "mode": "none",
+   "blocked": true,
+   "raw": null,
+   "kept": null,
+   "attempts": null,
+   "blocked_attempts": null,
+   "error": "nécessite une session Facebook connectée ; non collecté",
+   "flags": []
+  },
+  "swissboat.ch": {
+   "ok": false,
+   "mode": "none",
+   "blocked": true,
+   "raw": null,
+   "kept": null,
+   "attempts": null,
+   "blocked_attempts": null,
+   "error": "mur anti-robot (Anubis) ; non collecté",
+   "flags": []
+  }
+ },
+ "flags": [],
+ "flags_text": [],
+ "scanmarket": {
+  "fetched_at": "2026-12-02T11:18:05+0100",
+  "complete": true,
+  "error": null,
+  "by_source": {
+   "tutti": 0,
+   "anibis": 0,
+   "ricardo": 235
+  },
+  "per_source": {
+   "ricardo": {
+    "pages": 5,
+    "total_reported": 235,
+    "unique": 235,
+    "complete": true,
+    "error": null,
+    "fetched_at": "2026-12-02T11:18:05+0100"
+   }
+  },
+  "reused_cache": false,
+  "rows": 109,
+  "rows_fresh": 3,
+  "skipped_stale": 0,
+  "dropped_ended": 0,
+  "dropped_not_boat": 97,
+  "dropped_price": 29
+ },
+ "ricardo_alerts": null,
+ "fundorama": {
+  "ok": true,
+  "status": "ok",
+  "fresh": true,
+  "data_age_min": 15,
+  "last_crawl": "2026-12-02T10:06:00+00:00",
+  "egress": "ok",
+  "total": 676228
+ },
+ "thresholds": {
+  "fresh_days_scanmarket": 3,
+  "drop_flag_pct": 30
+ },
+ "history": [
+  {
+   "date": "2026-11-15",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1075,
+     "kept": 213
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 356,
+     "kept": 78
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1445,
+     "kept": 620
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 192,
+     "kept": 72
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 562,
+     "kept": 199
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1066,
+     "kept": 210
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 348,
+     "kept": 75
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1443,
+     "kept": 620
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 192,
+     "kept": 72
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 562,
+     "kept": 201
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "sources": {
+    "tutti": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": 0
+    },
+    "anibis": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": 0
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1432,
+     "kept": 614
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 193,
+     "kept": 74
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 562,
+     "kept": 205
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1068,
+     "kept": 210
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 345,
+     "kept": 70
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1434,
+     "kept": 613
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 190,
+     "kept": 73
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 562,
+     "kept": 205
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1059,
+     "kept": 209
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 348,
+     "kept": 72
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1427,
+     "kept": 606
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 190,
+     "kept": 73
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 563,
+     "kept": 205
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1063,
+     "kept": 205
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 347,
+     "kept": 72
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1421,
+     "kept": 599
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 190,
+     "kept": 73
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 562,
+     "kept": 204
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "sources": {
+    "tutti": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": 0
+    },
+    "anibis": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": 0
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1421,
+     "kept": 598
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 190,
+     "kept": 73
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 558,
+     "kept": 203
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1049,
+     "kept": 197
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 346,
+     "kept": 75
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1405,
+     "kept": 590
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 191,
+     "kept": 74
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 561,
+     "kept": 203
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 330,
+     "kept": 91
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 214,
+     "kept": 48
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1399,
+     "kept": 584
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 190,
+     "kept": 73
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 560,
+     "kept": 202
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 329,
+     "kept": 92
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 219,
+     "kept": 47
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1397,
+     "kept": 587
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 190,
+     "kept": 73
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 557,
+     "kept": 202
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1045,
+     "kept": 199
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 345,
+     "kept": 73
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1414,
+     "kept": 591
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 191,
+     "kept": 74
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 556,
+     "kept": 201
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1052,
+     "kept": 199
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 347,
+     "kept": 75
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1399,
+     "kept": 585
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 192,
+     "kept": 74
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 557,
+     "kept": 201
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 2
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1044,
+     "kept": 197
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 343,
+     "kept": 72
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1398,
+     "kept": 584
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 193,
+     "kept": 74
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 558,
+     "kept": 201
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 3
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1042,
+     "kept": 198
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 341,
+     "kept": 72
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1393,
+     "kept": 578
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 193,
+     "kept": 74
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 560,
+     "kept": 201
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 3
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1033,
+     "kept": 197
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 337,
+     "kept": 72
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1389,
+     "kept": 577
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 193,
+     "kept": 74
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 560,
+     "kept": 200
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 3
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1023,
+     "kept": 192
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 338,
+     "kept": 75
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1388,
+     "kept": 579
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 193,
+     "kept": 74
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 558,
+     "kept": 200
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 3
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1022,
+     "kept": 195
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 329,
+     "kept": 73
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1386,
+     "kept": 575
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 191,
+     "kept": 74
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 560,
+     "kept": 201
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 3
+    },
+    "ricardo": {
+     "ok": false,
+     "mode": "direct",
+     "raw": null,
+     "kept": null
+    }
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1030,
+     "kept": 198
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 332,
+     "kept": 74
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1376,
+     "kept": 572
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 191,
+     "kept": 74
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 560,
+     "kept": 199
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 3
+    },
+    "ricardo": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 235,
+     "kept": 88
+    }
+   }
+  }
+ ]
+}

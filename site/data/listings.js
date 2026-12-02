@@ -4,21 +4,25 @@ window.__LISTINGS__ = {
  "sources": {
   "tutti": {
    "ok": true,
-   "raw": 1028,
-   "total_reported": 1028,
-   "kept": 198
+   "raw": 1030,
+   "total_reported": 1030,
+   "kept": 198,
+   "attempts": 1,
+   "blocked_attempts": 0
   },
   "anibis": {
    "ok": true,
-   "raw": 329,
-   "total_reported": 329,
-   "kept": 74
+   "raw": 332,
+   "total_reported": 332,
+   "kept": 74,
+   "attempts": 1,
+   "blocked_attempts": 0
   },
   "bateau24": {
    "ok": true,
-   "raw": 1379,
-   "kept_before_geo": 584,
-   "kept": 569
+   "raw": 1376,
+   "kept_before_geo": 586,
+   "kept": 572
   },
   "lakeboat": {
    "ok": true,
@@ -28,7 +32,7 @@ window.__LISTINGS__ = {
   },
   "petitesannonces": {
    "ok": true,
-   "raw": 559,
+   "raw": 560,
    "kept_before_geo": 223,
    "kept": 199
   },
@@ -39,10 +43,44 @@ window.__LISTINGS__ = {
    "kept": 3
   },
   "ricardo": {
-   "ok": false,
-   "kept": null,
    "probe_http": 403,
-   "error": "HTTP 403, page captcha / contrôle Cloudflare"
+   "ok": true,
+   "via": "scanmarket",
+   "partial": false,
+   "raw": 235,
+   "direct_error": "HTTP 403, page captcha / contrôle Cloudflare",
+   "error": null,
+   "kept": 88
+  },
+  "_scanmarket": {
+   "fetched_at": "2026-12-02T11:18:05+0100",
+   "pages": 5,
+   "total_reported": 235,
+   "unique": 235,
+   "complete": true,
+   "error": null,
+   "by_source": {
+    "tutti": 0,
+    "anibis": 0,
+    "ricardo": 235
+   },
+   "reused_cache": false,
+   "per_source": {
+    "ricardo": {
+     "pages": 5,
+     "total_reported": 235,
+     "unique": 235,
+     "complete": true,
+     "error": null,
+     "fetched_at": "2026-12-02T11:18:05+0100"
+    }
+   },
+   "dropped_not_boat": 97,
+   "dropped_price": 29,
+   "skipped_stale": 0,
+   "dropped_ended": 0,
+   "rows": 109,
+   "rows_fresh": 3
   },
   "facebook_marketplace": {
    "ok": false,
@@ -55,7 +93,7 @@ window.__LISTINGS__ = {
    "kept": null
   },
   "_duplicates": {
-   "merged": 33
+   "merged": 50
   }
  },
  "filtre_global": {
@@ -135,16 +173,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:80389285": {
@@ -206,6 +252,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -216,7 +266,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84167217": {
@@ -282,6 +333,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -291,7 +346,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84166082": {
@@ -358,6 +414,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -367,7 +427,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84137641": {
@@ -438,6 +499,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -447,7 +512,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:73862264": {
@@ -509,6 +575,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -518,7 +588,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:80972534": {
@@ -580,6 +651,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -589,7 +664,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82933960": {
@@ -660,6 +736,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -669,7 +749,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82936353": {
@@ -731,6 +812,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -741,7 +826,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "tutti:83566525": {
@@ -811,6 +897,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -820,7 +910,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84131488": {
@@ -840,9 +931,9 @@ window.__LISTINGS__ = {
    "width_m": "N/A",
    "engine_type": "N/A",
    "engine_brand": "Yamaha",
-   "engine_model": "N/A",
-   "hp": "N/A",
-   "kw": "N/A",
+   "engine_model": "YAMAHA F60CEHTL",
+   "hp": 60.0,
+   "kw": 44.1,
    "fuel": "N/A",
    "hours": "N/A",
    "sail_area_m2": "N/A",
@@ -851,7 +942,7 @@ window.__LISTINGS__ = {
    "trailer": "yes",
    "mooring_included": "N/A",
    "condition": "N/A",
-   "licence_leman": "N/A",
+   "licence_leman": "yes (>10 CV)",
    "town": "Brüttelen",
    "canton": "BE",
    "postcode": "3237",
@@ -882,6 +973,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -891,7 +986,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82909000": {
@@ -953,6 +1049,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -962,7 +1062,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:79142711": {
@@ -1024,6 +1125,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1033,7 +1138,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:61633579": {
@@ -1095,6 +1201,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -1105,7 +1215,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83821225": {
@@ -1122,7 +1233,7 @@ window.__LISTINGS__ = {
    "price_chf": 10000,
    "price_label": "10 000.-",
    "length_m": 6.15,
-   "width_m": "N/A",
+   "width_m": 2.3,
    "engine_type": "electric",
    "engine_brand": "Torqeedo",
    "engine_model": "N/A",
@@ -1167,6 +1278,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1176,7 +1291,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84094364": {
@@ -1238,6 +1354,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -1248,7 +1368,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84093297": {
@@ -1310,6 +1431,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1319,7 +1444,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84084766": {
@@ -1381,6 +1507,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1390,7 +1520,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84086778": {
@@ -1406,8 +1537,8 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 8500,
    "price_label": "8 500.-",
-   "length_m": 1.85,
-   "width_m": "N/A",
+   "length_m": 5.5,
+   "width_m": 1.8,
    "engine_type": "N/A",
    "engine_brand": "Yamaha",
    "engine_model": "N/A",
@@ -1452,6 +1583,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1461,7 +1596,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82479481": {
@@ -1523,6 +1659,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1532,7 +1672,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81367250": {
@@ -1599,6 +1740,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1608,7 +1753,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82891135": {
@@ -1670,6 +1816,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1679,7 +1829,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81859983": {
@@ -1741,6 +1892,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1750,7 +1905,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84079204": {
@@ -1812,6 +1968,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1821,7 +1981,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84077621": {
@@ -1883,6 +2044,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1892,7 +2057,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84073514": {
@@ -1958,6 +2124,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -1967,7 +2137,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84069052": {
@@ -2029,6 +2200,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -2038,7 +2213,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84068012": {
@@ -2100,6 +2276,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -2109,7 +2289,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:79605596": {
@@ -2171,6 +2352,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -2181,7 +2366,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81889153": {
@@ -2243,6 +2429,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -2253,7 +2443,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84047203": {
@@ -2315,6 +2506,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -2324,7 +2519,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84034087": {
@@ -2391,6 +2587,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -2400,7 +2600,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82850296": {
@@ -2462,6 +2663,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -2471,7 +2676,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84038995": {
@@ -2538,6 +2744,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -2547,7 +2757,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83433676": {
@@ -2609,6 +2820,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -2618,7 +2833,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81821095": {
@@ -2680,6 +2896,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -2689,7 +2909,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84018272": {
@@ -2751,6 +2972,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -2761,7 +2986,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84012695": {
@@ -2823,6 +3049,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -2832,7 +3062,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84011095": {
@@ -2899,6 +3130,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -2908,7 +3143,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81806317": {
@@ -2970,6 +3206,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -2979,7 +3219,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83985656": {
@@ -3041,6 +3282,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -3050,7 +3295,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83979879": {
@@ -3112,6 +3358,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -3122,7 +3372,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82782713": {
@@ -3188,6 +3439,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -3197,7 +3452,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83973223": {
@@ -3259,6 +3515,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -3268,7 +3528,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83968379": {
@@ -3338,6 +3599,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -3347,7 +3612,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83967995": {
@@ -3409,6 +3675,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -3418,7 +3688,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83924731": {
@@ -3480,6 +3751,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -3489,7 +3764,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:80551174": {
@@ -3552,9 +3828,18 @@ window.__LISTINGS__ = {
      "price_chf": 2500
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/yamaha-380-schlauchboot-mit-suzuki-20ps-bootsmotor-%2B-zubeh%C3%B6r-1317933536/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -3565,7 +3850,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82771952": {
@@ -3627,6 +3913,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -3637,7 +3927,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "description : « pneumatiques »"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:79946942": {
@@ -3699,6 +3990,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -3708,7 +4003,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82731641": {
@@ -3774,6 +4070,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -3783,7 +4083,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83943353": {
@@ -3845,6 +4146,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -3854,7 +4159,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:80506771": {
@@ -3916,6 +4222,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -3925,7 +4235,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:78384723": {
@@ -3987,16 +4298,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:82620672": {
@@ -4058,6 +4377,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -4067,7 +4390,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83927082": {
@@ -4129,16 +4453,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
-    "lake": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac de Bienne",
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 15,
+    "non_confirme": false
    }
   },
   "tutti:83924044": {
@@ -4204,6 +4536,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -4213,7 +4549,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:80612743": {
@@ -4275,16 +4612,22 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:81709958": {
@@ -4350,6 +4693,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -4360,7 +4707,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:62187907": {
@@ -4376,8 +4724,8 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 1600,
    "price_label": "1 600.-",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 3.99,
+   "width_m": 1.65,
    "engine_type": "N/A",
    "engine_brand": "N/A",
    "engine_model": "N/A",
@@ -4422,6 +4770,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -4431,7 +4783,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "category"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83896406": {
@@ -4493,16 +4846,23 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:82727388": {
@@ -4564,6 +4924,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -4573,7 +4937,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83896170": {
@@ -4635,6 +5000,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -4644,7 +5013,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83888757": {
@@ -4710,6 +5080,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -4719,7 +5093,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82352128": {
@@ -4781,6 +5156,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -4791,7 +5170,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83871826": {
@@ -4857,6 +5237,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -4867,7 +5251,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83870791": {
@@ -4929,6 +5314,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -4938,7 +5327,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82461390": {
@@ -5000,6 +5390,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -5009,7 +5403,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83862655": {
@@ -5071,6 +5466,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -5080,7 +5479,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82633804": {
@@ -5142,6 +5542,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -5151,7 +5555,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:80584248": {
@@ -5213,6 +5618,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -5223,7 +5632,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "description : « bateau pneumatique »"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81612037": {
@@ -5285,6 +5695,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -5294,7 +5708,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82601800": {
@@ -5356,16 +5771,22 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:81893997": {
@@ -5427,6 +5848,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -5436,7 +5861,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82670428": {
@@ -5502,6 +5928,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -5511,7 +5941,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:55368974": {
@@ -5573,6 +6004,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -5582,7 +6017,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83836596": {
@@ -5644,6 +6080,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -5654,7 +6094,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83809317": {
@@ -5721,6 +6162,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -5730,7 +6175,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 50
+    "score": 50,
+    "non_confirme": false
    }
   },
   "tutti:82373136": {
@@ -5789,9 +6235,18 @@ window.__LISTINGS__ = {
      "price_chf": 7950
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/schlauchboot-brig-falcon-450-mit-40-ps-honda-motor-1326680720/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -5802,7 +6257,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81477111": {
@@ -5864,6 +6320,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -5873,7 +6333,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "category"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83805329": {
@@ -5940,6 +6401,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -5949,7 +6414,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83796238": {
@@ -6015,6 +6481,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -6024,7 +6494,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82607392": {
@@ -6040,8 +6511,8 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 2900,
    "price_label": "2 900.-",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 5.5,
+   "width_m": 1.6,
    "engine_type": "electric",
    "engine_brand": "Honda",
    "engine_model": "N/A",
@@ -6086,6 +6557,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -6095,7 +6570,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83782019": {
@@ -6111,8 +6587,8 @@ window.__LISTINGS__ = {
    "year": 1963,
    "price_chf": 4500,
    "price_label": "4 500.-",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 5.8,
+   "width_m": 1.52,
    "engine_type": "N/A",
    "engine_brand": "Honda",
    "engine_model": "N/A",
@@ -6157,6 +6633,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -6166,7 +6646,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82598181": {
@@ -6228,6 +6709,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -6237,7 +6722,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:65405169": {
@@ -6299,6 +6785,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -6308,7 +6798,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83775198": {
@@ -6370,6 +6861,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -6379,7 +6874,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82597750": {
@@ -6441,6 +6937,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -6450,7 +6950,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83768423": {
@@ -6517,6 +7018,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -6526,7 +7031,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83771257": {
@@ -6588,6 +7094,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -6597,7 +7107,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83758380": {
@@ -6659,6 +7170,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -6669,7 +7184,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83754985": {
@@ -6731,6 +7247,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -6742,7 +7262,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "tutti:77070529": {
@@ -6804,6 +7325,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -6813,7 +7338,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83738650": {
@@ -6875,6 +7401,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -6885,7 +7415,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83731457": {
@@ -6951,6 +7482,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -6960,7 +7495,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83729002": {
@@ -7022,6 +7558,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -7031,7 +7571,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:74882408": {
@@ -7098,6 +7639,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -7107,7 +7652,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82568846": {
@@ -7169,6 +7715,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -7178,7 +7728,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83697594": {
@@ -7240,6 +7791,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -7249,7 +7804,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81259461": {
@@ -7311,6 +7867,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -7320,7 +7880,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83690969": {
@@ -7382,6 +7943,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -7393,7 +7958,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "tutti:83678955": {
@@ -7455,6 +8021,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -7464,7 +8034,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83677100": {
@@ -7523,9 +8094,18 @@ window.__LISTINGS__ = {
      "price_chf": 4500
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/gepflegtes-freizeitboot-mit-25ps-yamaha-motor.-1333129000/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -7535,7 +8115,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:80050151": {
@@ -7594,9 +8175,18 @@ window.__LISTINGS__ = {
      "price_chf": 7200
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/fischerboot-f%C3%BCllemann-hf-575-tell-1331633852/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -7606,7 +8196,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82514323": {
@@ -7668,6 +8259,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -7678,7 +8273,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83643960": {
@@ -7694,8 +8290,8 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 9800,
    "price_label": "9 800.-",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 5.2,
+   "width_m": 2.19,
    "engine_type": "N/A",
    "engine_brand": "Mercruiser",
    "engine_model": "N/A",
@@ -7749,6 +8345,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -7758,7 +8358,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83634789": {
@@ -7820,6 +8421,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -7829,7 +8434,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82495909": {
@@ -7891,6 +8497,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -7900,7 +8510,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83632460": {
@@ -7959,19 +8570,32 @@ window.__LISTINGS__ = {
      "price_chf": 12000
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/draco-2200-topaz-1332933312/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:83625599": {
@@ -8033,6 +8657,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -8042,7 +8670,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83622536": {
@@ -8104,6 +8733,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -8113,7 +8746,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83616132": {
@@ -8175,6 +8809,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -8184,7 +8822,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83611656": {
@@ -8246,6 +8885,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -8255,7 +8898,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:79889593": {
@@ -8317,6 +8961,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -8327,7 +8975,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83596837": {
@@ -8394,6 +9043,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -8403,7 +9056,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:75815735": {
@@ -8470,6 +9124,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -8479,7 +9137,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83593307": {
@@ -8541,6 +9200,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -8550,7 +9213,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83567361": {
@@ -8612,16 +9276,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:83507925": {
@@ -8683,6 +9355,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -8692,7 +9368,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:74364350": {
@@ -8754,6 +9431,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -8763,7 +9444,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:78032638": {
@@ -8825,6 +9507,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -8834,7 +9520,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:80178752": {
@@ -8896,6 +9583,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -8905,7 +9596,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83527744": {
@@ -8971,6 +9663,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -8981,7 +9677,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "tutti:78617512": {
@@ -9043,6 +9740,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -9052,7 +9753,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82297794": {
@@ -9111,9 +9813,18 @@ window.__LISTINGS__ = {
      "price_chf": 4000
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/boot-abegglen-480-k-mit-deck-inkl.-huwyler-bootstrailer-1326300964/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -9125,7 +9836,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "tutti:83492241": {
@@ -9192,6 +9904,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -9201,7 +9917,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82331657": {
@@ -9263,6 +9980,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -9273,7 +9994,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:60079319": {
@@ -9335,6 +10057,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -9344,7 +10070,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83501102": {
@@ -9406,6 +10133,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -9415,7 +10146,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83493699": {
@@ -9477,6 +10209,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -9486,7 +10222,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83484854": {
@@ -9548,6 +10285,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -9558,7 +10299,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82368274": {
@@ -9620,6 +10362,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -9629,7 +10375,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:50640991": {
@@ -9691,6 +10438,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -9700,7 +10451,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82374729": {
@@ -9762,6 +10514,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -9772,7 +10528,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83466530": {
@@ -9834,16 +10591,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:58049658": {
@@ -9905,6 +10670,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -9915,7 +10684,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83456432": {
@@ -9977,6 +10747,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -9986,7 +10760,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:77867906": {
@@ -10048,6 +10823,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -10057,7 +10836,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81393799": {
@@ -10119,6 +10899,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -10129,7 +10913,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82351934": {
@@ -10191,6 +10976,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -10201,7 +10990,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81397728": {
@@ -10263,6 +11053,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -10273,7 +11067,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83429144": {
@@ -10335,6 +11130,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -10345,7 +11144,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82326687": {
@@ -10407,6 +11207,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -10416,7 +11220,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82332682": {
@@ -10478,6 +11283,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -10487,7 +11296,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81343800": {
@@ -10549,6 +11359,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -10558,7 +11372,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83351216": {
@@ -10624,6 +11439,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -10633,7 +11452,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:74643165": {
@@ -10695,6 +11515,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -10705,7 +11529,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:78469209": {
@@ -10767,6 +11592,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -10776,7 +11605,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83382017": {
@@ -10838,6 +11668,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -10847,7 +11681,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83381288": {
@@ -10909,6 +11744,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -10918,7 +11757,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82289404": {
@@ -10980,6 +11820,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -10989,7 +11833,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83379265": {
@@ -11051,6 +11896,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -11060,7 +11909,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "category"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81161501": {
@@ -11122,6 +11972,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -11131,7 +11985,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83374713": {
@@ -11193,6 +12048,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -11202,7 +12061,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83374466": {
@@ -11264,6 +12124,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -11274,7 +12138,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82286523": {
@@ -11336,6 +12201,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -11345,7 +12214,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:78964889": {
@@ -11407,6 +12277,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -11416,7 +12290,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83341792": {
@@ -11478,6 +12353,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -11487,7 +12366,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83321521": {
@@ -11549,6 +12429,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -11558,7 +12442,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83338321": {
@@ -11620,6 +12505,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -11629,7 +12518,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83335551": {
@@ -11691,6 +12581,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -11700,7 +12594,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82251181": {
@@ -11762,6 +12657,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -11772,7 +12671,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83327867": {
@@ -11834,6 +12734,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -11843,7 +12747,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82183975": {
@@ -11905,16 +12810,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:83315884": {
@@ -11980,6 +12893,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -11989,7 +12906,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83300239": {
@@ -12051,6 +12969,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -12060,7 +12982,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:79872157": {
@@ -12122,6 +13045,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -12132,7 +13059,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83282488": {
@@ -12194,6 +13122,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -12203,7 +13135,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82019690": {
@@ -12265,6 +13198,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -12275,7 +13212,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83273127": {
@@ -12337,6 +13275,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -12347,7 +13289,8 @@ window.__LISTINGS__ = {
      "engine_type",
      "hp"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "tutti:83268228": {
@@ -12409,6 +13352,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -12419,7 +13366,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:79842980": {
@@ -12481,6 +13429,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -12490,7 +13442,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:69019311": {
@@ -12556,6 +13509,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -12566,7 +13523,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81223588": {
@@ -12628,6 +13586,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -12637,7 +13599,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "implausible_unknown"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83048976": {
@@ -12699,6 +13662,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -12709,7 +13676,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "tutti:82181868": {
@@ -12771,6 +13739,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -12780,7 +13752,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83240467": {
@@ -12842,6 +13815,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -12851,7 +13828,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83233335": {
@@ -12913,6 +13891,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -12923,7 +13905,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "titre : « airdeck »"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83223618": {
@@ -12985,16 +13968,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:81172753": {
@@ -13056,6 +14047,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -13065,7 +14060,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82155015": {
@@ -13127,6 +14123,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -13136,7 +14136,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83196343": {
@@ -13203,6 +14204,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -13213,7 +14218,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83186526": {
@@ -13275,6 +14281,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -13284,7 +14294,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81123796": {
@@ -13346,6 +14357,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -13355,7 +14370,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83180994": {
@@ -13422,6 +14438,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -13431,7 +14451,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81030789": {
@@ -13493,6 +14514,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -13502,7 +14527,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81095224": {
@@ -13564,6 +14590,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -13573,7 +14603,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:59929111": {
@@ -13635,16 +14666,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:80973735": {
@@ -13706,6 +14745,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -13716,7 +14759,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81931960": {
@@ -13778,6 +14822,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -13788,7 +14836,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "description : « gonflable »"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83130860": {
@@ -13850,16 +14899,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:83129528": {
@@ -13921,6 +14978,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -13931,7 +14992,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83117542": {
@@ -13993,6 +15055,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -14002,7 +15068,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:53803848": {
@@ -14064,6 +15131,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -14073,7 +15144,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83110871": {
@@ -14140,6 +15212,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -14149,7 +15225,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83105296": {
@@ -14211,6 +15288,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -14221,7 +15302,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83099130": {
@@ -14283,6 +15365,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -14292,7 +15378,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83099911": {
@@ -14354,6 +15441,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -14363,7 +15454,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81337510": {
@@ -14425,6 +15517,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -14434,7 +15530,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:80558741": {
@@ -14496,6 +15593,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -14505,7 +15606,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:79810213": {
@@ -14567,6 +15669,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -14577,7 +15683,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:78458760": {
@@ -14643,6 +15750,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -14652,7 +15763,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83051026": {
@@ -14714,6 +15826,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -14723,7 +15839,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82005688": {
@@ -14785,6 +15902,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -14794,7 +15915,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83043920": {
@@ -14856,6 +15978,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -14866,7 +15992,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83037971": {
@@ -14928,6 +16055,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -14938,7 +16069,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83033560": {
@@ -15000,16 +16132,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:83031289": {
@@ -15071,6 +16211,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15080,7 +16224,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83016972": {
@@ -15142,6 +16287,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15151,7 +16300,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81897333": {
@@ -15213,6 +16363,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15222,7 +16376,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83010751": {
@@ -15284,6 +16439,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15293,7 +16452,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82999533": {
@@ -15355,6 +16515,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15364,7 +16528,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81923565": {
@@ -15426,6 +16591,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15435,7 +16604,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:77108497": {
@@ -15497,6 +16667,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15506,7 +16680,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073938562": {
@@ -15568,6 +16743,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15577,7 +16756,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074107529": {
@@ -15644,6 +16824,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15653,7 +16837,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073932770": {
@@ -15724,6 +16909,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15733,7 +16922,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54749259": {
@@ -15795,6 +16985,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15804,7 +16998,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074163926": {
@@ -15866,6 +17061,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -15876,7 +17075,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073924792": {
@@ -15892,8 +17092,8 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 3000,
    "price_label": "3 000.-",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 4.32,
+   "width_m": 1.44,
    "engine_type": "N/A",
    "engine_brand": "Yamaha",
    "engine_model": "N/A",
@@ -15938,6 +17138,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -15947,7 +17151,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073750648": {
@@ -16009,6 +17214,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16018,7 +17227,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074160319": {
@@ -16080,6 +17290,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16089,7 +17303,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073915552": {
@@ -16156,6 +17371,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16165,7 +17384,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074149594": {
@@ -16213,8 +17433,8 @@ window.__LISTINGS__ = {
    "description_excerpt": "À vendre par un particulier suite à un changement de bateau : Un magnifique, spacieux et très bien entretenu Cranchi Derby 700 (Daycruiser) de 05.1991. En raison des défauts mécaniques mentionnés ci-dessous, le bateau est expressément vendu comme projet de rénovation ou comme étant défectueux. Il convient idéalement aux passionnés, aux mécaniciens (amateurs) ou pour l'exportation. Le moteur Volvo Penta 570 DP VP V8 à carburateur, 245 ch, environ 1 050 heures de fonctionnement, démarre et tourne ",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-02",
-   "status": "active",
-   "removed_on": "N/A",
+   "status": "removed",
+   "removed_on": "2026-12-02",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -16227,6 +17447,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16236,7 +17460,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074139332": {
@@ -16298,6 +17523,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16307,7 +17536,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073761514": {
@@ -16369,6 +17599,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16378,7 +17612,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074137008": {
@@ -16445,6 +17680,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -16455,7 +17694,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "anibis:53625665": {
@@ -16521,6 +17761,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -16531,7 +17775,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074126161": {
@@ -16594,9 +17839,18 @@ window.__LISTINGS__ = {
      "price_chf": 700
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/bateau-draco-1800st-1336797520/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16606,7 +17860,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074118384": {
@@ -16668,6 +17923,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16677,7 +17936,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073887164": {
@@ -16739,6 +17999,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16748,7 +18012,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:51448467": {
@@ -16810,6 +18075,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16819,7 +18088,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073886317": {
@@ -16881,6 +18151,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16890,7 +18164,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54601341": {
@@ -16952,6 +18227,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -16961,7 +18240,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54757286": {
@@ -17023,6 +18303,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -17032,7 +18316,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074098205": {
@@ -17094,6 +18379,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -17103,7 +18392,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074101722": {
@@ -17165,16 +18455,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
-    "lake": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac Léman",
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 15,
+    "non_confirme": false
    }
   },
   "anibis:54474299": {
@@ -17236,6 +18534,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -17245,7 +18547,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54708418": {
@@ -17304,9 +18607,18 @@ window.__LISTINGS__ = {
      "price_chf": 2500
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/bateau-%C3%A0-moteur-vega-18-avec-moteur-penta-aq-130-c-103-cv-1336077770/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -17316,7 +18628,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54603701": {
@@ -17378,6 +18691,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -17387,7 +18704,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "category"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074093864": {
@@ -17449,6 +18767,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -17459,7 +18781,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54466530": {
@@ -17521,6 +18844,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -17530,7 +18857,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074062867": {
@@ -17597,10 +18925,18 @@ window.__LISTINGS__ = {
     {
      "source": "petitesannonces",
      "url": "https://www.petitesannonces.ch/a/8114044"
+    },
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/bateau-id%C3%A9al-pour-sports-nautiques-1333148924/"
     }
    ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -17611,7 +18947,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "anibis:53734639": {
@@ -17673,6 +19010,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -17682,7 +19023,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54689159": {
@@ -17744,6 +19086,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -17753,7 +19099,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:53015026": {
@@ -17815,6 +19162,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -17824,7 +19175,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54314724": {
@@ -17886,6 +19238,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -17895,7 +19251,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074069261": {
@@ -17957,16 +19314,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
-    "lake": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac Léman",
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 15,
+    "non_confirme": false
    }
   },
   "anibis:54682785": {
@@ -18033,6 +19398,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18042,7 +19411,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074065569": {
@@ -18109,6 +19479,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18118,7 +19492,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54677364": {
@@ -18180,6 +19555,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18189,7 +19568,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074008132": {
@@ -18256,6 +19636,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18265,7 +19649,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54668388": {
@@ -18327,6 +19712,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18336,7 +19725,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:52791771": {
@@ -18352,8 +19742,8 @@ window.__LISTINGS__ = {
    "year": 1993,
    "price_chf": 1450,
    "price_label": "1 450.-",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 4.2,
+   "width_m": 1.39,
    "engine_type": "N/A",
    "engine_brand": "N/A",
    "engine_model": "N/A",
@@ -18398,6 +19788,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18407,7 +19801,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074039097": {
@@ -18469,6 +19864,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18478,7 +19877,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074035747": {
@@ -18540,6 +19940,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18549,7 +19953,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54132129": {
@@ -18611,6 +20016,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -18621,7 +20030,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074028356": {
@@ -18687,6 +20097,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18696,7 +20110,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074026053": {
@@ -18758,6 +20173,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18767,7 +20186,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074025211": {
@@ -18829,6 +20249,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18838,7 +20262,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54350329": {
@@ -18854,8 +20279,8 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 1300,
    "price_label": "1 300.-",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 5.13,
+   "width_m": 2.07,
    "engine_type": "N/A",
    "engine_brand": "Mercruiser",
    "engine_model": "N/A",
@@ -18880,7 +20305,7 @@ window.__LISTINGS__ = {
    "distance_km_from_geneva": 5,
    "distance_method": "osrm",
    "seller_type": "dealer",
-   "posted_date": "2026-11-18",
+   "posted_date": "2026-12-02",
    "photo_url": "https://c.anibis.ch/big/8871251511.jpg",
    "thumb_url": "https://c.anibis.ch/thumbnail/8871251511.jpg",
    "description_excerpt": "Prix 1300.- non négociable ! Bateau en bon état général 5 places Année 06.1999 Expertise 06.06.2023 Dimension: 513x207 Immatriculation Genève (Suisse) Panneau solaire pour batterie fonctionnel, batterie toujours chargée. Radio-cd Frais à prévoir: plateforme arrière les planches en bois sont à remplacer, nettoyage général mais en assez bon état. Sièges en bon état. La bâche hivernale est vielle et présente des déchirures. Prêt de la remorque pour déplacement du bateau - - - - - Moteur: Mercruiser",
@@ -18897,9 +20322,18 @@ window.__LISTINGS__ = {
      "price_chf": 1300
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/bateau-dracco-1700-st-110cv-1336491830/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18909,7 +20343,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074021405": {
@@ -18971,6 +20406,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -18980,7 +20419,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54371151": {
@@ -19047,6 +20487,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -19057,7 +20501,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073791922": {
@@ -19119,6 +20564,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -19129,7 +20578,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074017851": {
@@ -19191,6 +20641,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -19200,7 +20654,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074010918": {
@@ -19267,6 +20722,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -19277,7 +20736,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074010849": {
@@ -19339,6 +20799,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -19349,7 +20813,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:53451304": {
@@ -19363,8 +20828,8 @@ window.__LISTINGS__ = {
    "brand": "N/A",
    "model": "N/A",
    "year": "N/A",
-   "price_chf": 404,
-   "price_label": "404.-",
+   "price_chf": 300,
+   "price_label": "300.-",
    "length_m": "N/A",
    "width_m": "N/A",
    "engine_type": "electric",
@@ -19391,26 +20856,34 @@ window.__LISTINGS__ = {
    "distance_km_from_geneva": 90,
    "distance_method": "osrm",
    "seller_type": "private",
-   "posted_date": "2026-10-02",
+   "posted_date": "2026-12-02",
    "photo_url": "https://c.anibis.ch/big/7936436302.jpg",
    "thumb_url": "https://c.anibis.ch/thumbnail/7936436302.jpg",
    "description_excerpt": "Bateau non navigable, servait comme BnB jusqu'à interdiction par la commune. Si vous avez un emplacement approprié, c'est un logement qui fonctionne très bien sur Airbnb. Il faut prévoir des bâches pour couvrir au moins l'avant du bateau qui n'est pas étanche sans cela. La vente inclut la bâche actuelle, en état moyen, et tout l'aménagement intérieur; matelas, coussins, quelques vieux draps et couvertures, système électrique avec transfo 12 volts et ports USB, etc... Je fournissais aux voyageurs",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
-   "status": "removed",
-   "removed_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
    "sent_in_digest": "2026-11-15",
-   "price_changed_on": "N/A",
-   "previous_price_chf": "N/A",
+   "price_changed_on": "2026-12-02",
+   "previous_price_chf": 404,
    "price_history": [
     {
      "date": "2026-11-15",
      "price_chf": 404
+    },
+    {
+     "date": "2026-12-02",
+     "price_chf": 300
     }
    ],
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -19420,7 +20893,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073977676": {
@@ -19482,6 +20956,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -19491,7 +20969,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073992736": {
@@ -19558,6 +21037,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -19568,7 +21051,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54609327": {
@@ -19630,6 +21114,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -19639,7 +21127,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54718393": {
@@ -19701,6 +21190,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -19710,7 +21203,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073983703": {
@@ -19772,6 +21266,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -19781,7 +21279,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073983462": {
@@ -19843,16 +21342,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
-    "lake": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac de Neuchâtel",
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 15,
+    "non_confirme": false
    }
   },
   "anibis:1073983382": {
@@ -19914,6 +21421,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -19923,7 +21434,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:53864708": {
@@ -19985,6 +21497,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -19994,7 +21510,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073973144": {
@@ -20056,6 +21573,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -20065,7 +21586,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073971067": {
@@ -20127,6 +21649,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -20136,7 +21662,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073970525": {
@@ -20198,6 +21725,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -20208,7 +21739,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073968828": {
@@ -20275,6 +21807,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -20284,7 +21820,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54651103": {
@@ -20346,6 +21883,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -20355,7 +21896,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073958466": {
@@ -20422,6 +21964,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -20431,7 +21977,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073954414": {
@@ -20493,6 +22040,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -20502,7 +22053,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073954840": {
@@ -20568,6 +22120,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -20577,7 +22133,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073953234": {
@@ -20639,6 +22196,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -20648,7 +22209,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:53043783": {
@@ -20710,6 +22272,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -20719,7 +22285,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54283022": {
@@ -20785,6 +22352,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -20795,7 +22366,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073937557": {
@@ -20857,6 +22429,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -20866,7 +22442,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54710407": {
@@ -20928,6 +22505,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -20937,7 +22518,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54304100": {
@@ -20999,6 +22581,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21008,7 +22594,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073946724": {
@@ -21070,6 +22657,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21079,7 +22670,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073946225": {
@@ -21141,6 +22733,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21150,7 +22746,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073945121": {
@@ -21212,6 +22809,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21221,7 +22822,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:722761": {
@@ -21283,6 +22885,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21292,7 +22898,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748343": {
@@ -21354,6 +22961,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21363,7 +22974,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:756303": {
@@ -21425,6 +23037,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21434,7 +23050,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:698557": {
@@ -21496,6 +23113,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -21506,7 +23127,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:741792": {
@@ -21568,6 +23190,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21577,7 +23203,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744594": {
@@ -21639,6 +23266,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21648,7 +23279,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752002": {
@@ -21710,6 +23342,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21719,7 +23355,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:674011": {
@@ -21781,6 +23418,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21790,7 +23431,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:696608": {
@@ -21852,6 +23494,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21861,7 +23507,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:609511": {
@@ -21923,6 +23570,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -21932,7 +23583,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:731345": {
@@ -21994,6 +23646,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22003,7 +23659,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744196": {
@@ -22065,6 +23722,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22074,7 +23735,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:556738": {
@@ -22136,6 +23798,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22145,7 +23811,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744859": {
@@ -22207,6 +23874,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22216,7 +23887,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752929": {
@@ -22278,6 +23950,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22287,7 +23963,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:732818": {
@@ -22349,6 +24026,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22358,7 +24039,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754941": {
@@ -22420,6 +24102,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22429,7 +24115,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:747674": {
@@ -22491,6 +24178,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22500,7 +24191,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:700435": {
@@ -22548,8 +24240,8 @@ window.__LISTINGS__ = {
    "description_excerpt": "Prix d'hiver, temporaire. Surprise presque prêt à reprendre les flots. Très sain, pas d'osmose ! Antifouling fait, prêt à être mis à l'eau. Le voilier a son petit moteur 4ch Suzuki récent, très fiable avec marche avant et arrière et nourrice ! Le prix indiqué est le prix de base, finissions au gré du preneur. Une partie de l accastillage à remettre en place (facile et rapide à deux pour des personnes avec un petit minimum de savoir faire manuel). 1 GV 1 génois 1 spi 7/8 Quelqu'un d'un peu bricol",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-02",
-   "status": "active",
-   "removed_on": "N/A",
+   "status": "removed",
+   "removed_on": "2026-12-02",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -22562,6 +24254,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22571,7 +24267,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:747327": {
@@ -22633,6 +24330,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22642,7 +24343,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748250": {
@@ -22708,6 +24410,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22717,7 +24423,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:460475": {
@@ -22779,6 +24486,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22788,7 +24499,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744131": {
@@ -22850,6 +24562,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22859,7 +24575,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:747483": {
@@ -22921,6 +24638,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -22930,7 +24651,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745242": {
@@ -22992,6 +24714,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23001,7 +24727,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:736083": {
@@ -23048,9 +24775,9 @@ window.__LISTINGS__ = {
    "thumb_url": "https://static.b24.co/thumbs/xlarge/736083-1786949908.jpg",
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
-   "status": "removed",
-   "removed_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -23063,6 +24790,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23072,7 +24803,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:348218": {
@@ -23134,6 +24866,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23143,7 +24879,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:739611": {
@@ -23205,6 +24942,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23214,7 +24955,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752477": {
@@ -23276,6 +25018,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23286,7 +25032,8 @@ window.__LISTINGS__ = {
      "engine_type",
      "ski-boat in-bord"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:743669": {
@@ -23368,6 +25115,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -23378,7 +25129,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:554284": {
@@ -23440,6 +25192,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23449,7 +25205,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746523": {
@@ -23516,6 +25273,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -23526,7 +25287,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:707285": {
@@ -23588,6 +25350,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23597,7 +25363,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:532702": {
@@ -23659,6 +25426,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23668,7 +25439,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:727927": {
@@ -23730,6 +25502,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23739,7 +25515,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751166": {
@@ -23801,6 +25578,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23810,7 +25591,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751607": {
@@ -23872,6 +25654,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23881,7 +25667,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:355012": {
@@ -23943,6 +25730,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -23952,7 +25743,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749193": {
@@ -24014,6 +25806,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24023,7 +25819,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752011": {
@@ -24085,6 +25882,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24094,7 +25895,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754118": {
@@ -24156,6 +25958,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24165,7 +25971,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753822": {
@@ -24227,6 +26034,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -24237,7 +26048,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:739326": {
@@ -24285,8 +26097,8 @@ window.__LISTINGS__ = {
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-02",
-   "status": "active",
-   "removed_on": "N/A",
+   "status": "removed",
+   "removed_on": "2026-12-02",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "2026-12-01",
    "previous_price_chf": 13500,
@@ -24303,6 +26115,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24312,7 +26128,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:735857": {
@@ -24374,6 +26191,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24383,7 +26204,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:391259": {
@@ -24445,6 +26267,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24454,7 +26280,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749559": {
@@ -24516,6 +26343,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24525,7 +26356,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746598": {
@@ -24587,6 +26419,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24596,7 +26432,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746502": {
@@ -24658,6 +26495,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24667,7 +26508,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:676350": {
@@ -24729,6 +26571,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24738,7 +26584,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746311": {
@@ -24804,6 +26651,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24813,7 +26664,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:537350": {
@@ -24875,6 +26727,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24884,7 +26740,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745766": {
@@ -24946,6 +26803,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -24955,7 +26816,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751370": {
@@ -25017,6 +26879,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25026,7 +26892,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753423": {
@@ -25093,6 +26960,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25102,7 +26973,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:717109": {
@@ -25169,6 +27041,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25178,7 +27054,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:700037": {
@@ -25240,6 +27117,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25249,7 +27130,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:684244": {
@@ -25311,6 +27193,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25320,7 +27206,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:747639": {
@@ -25382,6 +27269,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25391,7 +27282,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745326": {
@@ -25453,6 +27345,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25462,7 +27358,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:670670": {
@@ -25528,6 +27425,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25537,7 +27438,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:703435": {
@@ -25599,6 +27501,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25608,7 +27514,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:615297": {
@@ -25674,6 +27581,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25683,7 +27594,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:734423": {
@@ -25745,6 +27657,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25754,7 +27670,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:724685": {
@@ -25816,6 +27733,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25825,7 +27746,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:717635": {
@@ -25887,6 +27809,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25896,7 +27822,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:726295": {
@@ -25958,6 +27885,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -25967,7 +27898,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744191": {
@@ -26029,6 +27961,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26038,7 +27974,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752923": {
@@ -26100,6 +28037,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26109,7 +28050,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745261": {
@@ -26175,6 +28117,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26184,7 +28130,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:728090": {
@@ -26246,6 +28193,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26255,7 +28206,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:605891": {
@@ -26317,6 +28269,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26326,7 +28282,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753528": {
@@ -26388,6 +28345,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26397,7 +28358,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:715417": {
@@ -26459,6 +28421,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26468,7 +28434,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:671267": {
@@ -26530,6 +28497,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26539,7 +28510,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:747668": {
@@ -26601,6 +28573,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26610,7 +28586,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:525014": {
@@ -26657,9 +28634,9 @@ window.__LISTINGS__ = {
    "thumb_url": "https://static.b24.co/thumbs/xlarge/525014-1739535052.jpg",
    "description_excerpt": "Remise à neuf des moteurs pour un coût de CHF 32'280, et depuis 300 heures de navigation. Chambre à coucher (sous le poste de pilotage), deux places indépendantes, modifiable et offrir 3-4 places. Deux couchettes supplémentaires à la pointe du bateau, moyennant petite manutention. Tableau de bord pour chaque moteur, soit : compte-tours, voltmètre, indicateur de température, d'eau de refroidissement, manomètre de pression d'huile, le tout doublé par des lampes témoin et par une alarme acoustique ",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
-   "status": "removed",
-   "removed_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -26672,6 +28649,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26681,7 +28662,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:679372": {
@@ -26728,9 +28710,9 @@ window.__LISTINGS__ = {
    "thumb_url": "https://static.b24.co/thumbs/xlarge/679372-1773041251.jpg",
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
-   "status": "removed",
-   "removed_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -26743,6 +28725,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26752,7 +28738,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:724096": {
@@ -26814,6 +28801,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26823,7 +28814,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745451": {
@@ -26889,6 +28881,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26898,7 +28894,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750887": {
@@ -26965,6 +28962,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -26974,7 +28975,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:747842": {
@@ -27036,6 +29038,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27045,7 +29051,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754822": {
@@ -27111,6 +29118,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27120,7 +29131,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751801": {
@@ -27182,6 +29194,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27191,7 +29207,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745673": {
@@ -27258,6 +29275,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27267,7 +29288,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:675054": {
@@ -27329,6 +29351,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27338,7 +29364,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752794": {
@@ -27400,6 +29427,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27409,7 +29440,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751547": {
@@ -27471,6 +29503,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27480,7 +29516,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:683140": {
@@ -27542,6 +29579,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27551,7 +29592,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:747859": {
@@ -27613,6 +29655,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27622,7 +29668,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:719562": {
@@ -27684,6 +29731,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27693,7 +29744,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752937": {
@@ -27755,6 +29807,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27764,7 +29820,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:665518": {
@@ -27811,9 +29868,9 @@ window.__LISTINGS__ = {
    "thumb_url": "https://static.b24.co/thumbs/xlarge/665518-1754297763.jpg",
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
-   "status": "removed",
-   "removed_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -27826,6 +29883,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27835,7 +29896,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:704975": {
@@ -27897,6 +29959,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27906,7 +29972,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755756": {
@@ -27940,7 +30007,7 @@ window.__LISTINGS__ = {
    "licence_leman": "no (≤10 CV)",
    "town": "Magadino",
    "canton": "TI",
-   "postcode": "N/A",
+   "postcode": "6525",
    "region": "Lago Maggiore",
    "lat": 46.1474272,
    "lon": 8.8559472,
@@ -27948,7 +30015,7 @@ window.__LISTINGS__ = {
    "distance_km_from_geneva": 331,
    "distance_method": "osrm",
    "seller_type": "private",
-   "posted_date": "N/A",
+   "posted_date": "2026-11-13",
    "photo_url": "https://static.b24.co/fotos/large/755756-aa9429df5a79fe3ec6affa5274d5a517-x-9861826-ebea2ddb64a573138186a56162ad5bb0.jpg",
    "thumb_url": "https://static.b24.co/thumbs/xlarge/755756-1794555737.jpg",
    "description_excerpt": "Il s'agit du texte dans la langue originale. La traduction automatique n'est malheureusement pas disponible pour ce texte. (max. 2100 caractères) Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
@@ -27973,10 +30040,18 @@ window.__LISTINGS__ = {
     {
      "source": "tutti",
      "url": "https://www.tutti.ch/fr/vi/84137641"
+    },
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/barca-m%C3%A4ndli-k520%2F69%2C-8cv%2C-restaurata-2024%2C-collaudata-2026-1335443708/"
     }
    ],
-   "via_scanmarket": "N/A",
-   "collecte": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-11 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -27986,7 +30061,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:683268": {
@@ -28052,6 +30128,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28061,7 +30141,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:673977": {
@@ -28123,6 +30204,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28132,7 +30217,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:732063": {
@@ -28194,6 +30280,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28203,7 +30293,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:743304": {
@@ -28265,6 +30356,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28274,7 +30369,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:692811": {
@@ -28336,6 +30432,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28345,7 +30445,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:583491": {
@@ -28411,6 +30512,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28420,7 +30525,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:622846": {
@@ -28482,6 +30588,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28491,7 +30601,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751874": {
@@ -28553,6 +30664,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28562,7 +30677,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751369": {
@@ -28624,6 +30740,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28633,7 +30753,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:727921": {
@@ -28695,6 +30816,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28704,7 +30829,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:722884": {
@@ -28766,6 +30892,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28775,7 +30905,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:738572": {
@@ -28841,6 +30972,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28850,7 +30985,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:670061": {
@@ -28912,6 +31048,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -28921,7 +31061,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752734": {
@@ -28992,6 +31133,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -29001,7 +31146,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 50
+    "score": 50,
+    "non_confirme": false
    }
   },
   "bateau24:751278": {
@@ -29063,6 +31209,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -29072,7 +31222,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749692": {
@@ -29134,6 +31285,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -29143,7 +31298,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750758": {
@@ -29205,6 +31361,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -29215,7 +31375,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746965": {
@@ -29277,6 +31438,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -29287,7 +31452,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:741913": {
@@ -29349,6 +31515,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -29358,7 +31528,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:739260": {
@@ -29420,6 +31591,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone1",
@@ -29429,7 +31604,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "shore_1.5km"
     ],
-    "score": 100
+    "score": 100,
+    "non_confirme": false
    }
   },
   "bateau24:733051": {
@@ -29491,6 +31667,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -29500,7 +31680,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:550568": {
@@ -29562,6 +31743,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -29571,7 +31756,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748119": {
@@ -29633,6 +31819,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone1",
@@ -29642,7 +31832,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "town"
     ],
-    "score": 100
+    "score": 100,
+    "non_confirme": false
    }
   },
   "bateau24:753970": {
@@ -29708,6 +31899,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -29717,7 +31912,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:696152": {
@@ -29779,6 +31975,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -29788,7 +31988,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:674887": {
@@ -29850,6 +32051,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -29859,7 +32064,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:717340": {
@@ -29921,6 +32127,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -29930,7 +32140,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748056": {
@@ -29992,6 +32203,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30001,7 +32216,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:735173": {
@@ -30063,6 +32279,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30072,7 +32292,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752325": {
@@ -30134,6 +32355,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30143,7 +32368,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753838": {
@@ -30205,6 +32431,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30214,7 +32444,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749688": {
@@ -30276,6 +32507,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30285,7 +32520,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:736027": {
@@ -30347,6 +32583,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30356,7 +32596,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:703351": {
@@ -30418,6 +32659,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30427,7 +32672,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:631450": {
@@ -30489,6 +32735,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30498,7 +32748,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:723691": {
@@ -30560,6 +32811,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30569,7 +32824,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753105": {
@@ -30631,6 +32887,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30640,7 +32900,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:701060": {
@@ -30702,6 +32963,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30711,7 +32976,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752339": {
@@ -30773,6 +33039,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30782,7 +33052,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755342": {
@@ -30844,6 +33115,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30853,7 +33128,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752916": {
@@ -30915,6 +33191,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30924,7 +33204,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:421833": {
@@ -30986,6 +33267,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -30995,7 +33280,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745924": {
@@ -31057,6 +33343,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31066,7 +33356,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:735291": {
@@ -31128,6 +33419,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31137,7 +33432,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752765": {
@@ -31204,6 +33500,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31213,7 +33513,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748073": {
@@ -31275,6 +33576,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31284,7 +33589,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:743505": {
@@ -31346,6 +33652,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31355,7 +33665,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748630": {
@@ -31417,6 +33728,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31426,7 +33741,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746066": {
@@ -31488,6 +33804,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31497,7 +33817,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:568690": {
@@ -31559,6 +33880,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31568,7 +33893,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753049": {
@@ -31630,6 +33956,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31639,7 +33969,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:743707": {
@@ -31705,6 +34036,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31714,7 +34049,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:551457": {
@@ -31776,6 +34112,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31785,7 +34125,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753336": {
@@ -31847,6 +34188,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31856,7 +34201,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:737712": {
@@ -31918,6 +34264,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31927,7 +34277,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:713271": {
@@ -31989,6 +34340,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -31998,7 +34353,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:675474": {
@@ -32060,6 +34416,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -32070,7 +34430,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:638619": {
@@ -32132,6 +34493,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32141,7 +34506,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:723182": {
@@ -32203,6 +34569,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32212,7 +34582,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755261": {
@@ -32278,6 +34649,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32287,7 +34662,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:718700": {
@@ -32349,6 +34725,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32358,7 +34738,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:692529": {
@@ -32420,6 +34801,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32429,7 +34814,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752247": {
@@ -32491,6 +34877,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32500,7 +34890,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:675689": {
@@ -32562,6 +34953,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32571,7 +34966,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745509": {
@@ -32633,6 +35029,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32642,7 +35042,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:635062": {
@@ -32704,6 +35105,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32713,7 +35118,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750666": {
@@ -32775,6 +35181,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32784,7 +35194,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:609767": {
@@ -32846,6 +35257,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32855,7 +35270,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748991": {
@@ -32917,6 +35333,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32926,7 +35346,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:707427": {
@@ -32988,6 +35409,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -32997,7 +35422,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:670828": {
@@ -33059,6 +35485,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -33068,7 +35498,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748490": {
@@ -33130,6 +35561,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -33140,7 +35575,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:737858": {
@@ -33202,6 +35638,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -33211,7 +35651,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:730262": {
@@ -33273,6 +35714,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -33282,7 +35727,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:732725": {
@@ -33344,6 +35790,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -33353,7 +35803,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:732560": {
@@ -33415,6 +35866,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -33425,7 +35880,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754301": {
@@ -33487,6 +35943,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -33496,7 +35956,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:639023": {
@@ -33563,6 +36024,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -33572,7 +36037,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:729052": {
@@ -33634,6 +36100,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -33643,7 +36113,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:742163": {
@@ -33705,6 +36176,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -33714,7 +36189,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745117": {
@@ -33781,6 +36257,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -33790,7 +36270,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:497893": {
@@ -33852,6 +36333,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -33862,7 +36347,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:336842": {
@@ -33924,6 +36410,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -33933,7 +36423,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:654819": {
@@ -33995,6 +36486,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34004,7 +36499,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:743816": {
@@ -34066,6 +36562,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34075,7 +36575,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:737893": {
@@ -34137,6 +36638,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34146,7 +36651,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751213": {
@@ -34208,6 +36714,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34217,7 +36727,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753732": {
@@ -34279,6 +36790,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34288,7 +36803,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750869": {
@@ -34350,6 +36866,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34359,7 +36879,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:739110": {
@@ -34421,6 +36942,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34430,7 +36955,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:725464": {
@@ -34492,6 +37018,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34501,7 +37031,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753094": {
@@ -34563,6 +37094,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34572,7 +37107,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:685932": {
@@ -34634,6 +37170,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34643,7 +37183,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:732840": {
@@ -34705,6 +37246,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -34715,7 +37260,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:685592": {
@@ -34777,6 +37323,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34786,7 +37336,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:532310": {
@@ -34848,6 +37399,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34857,7 +37412,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:739143": {
@@ -34919,6 +37475,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34928,7 +37488,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:704713": {
@@ -34990,6 +37551,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -34999,7 +37564,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749177": {
@@ -35061,6 +37627,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -35070,7 +37640,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:729580": {
@@ -35132,6 +37703,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -35141,7 +37716,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:719312": {
@@ -35203,6 +37779,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -35212,7 +37792,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:735684": {
@@ -35274,6 +37855,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -35283,7 +37868,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 50
+    "score": 50,
+    "non_confirme": false
    }
   },
   "bateau24:715814": {
@@ -35345,6 +37931,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone1",
@@ -35354,7 +37944,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "town"
     ],
-    "score": 100
+    "score": 100,
+    "non_confirme": false
    }
   },
   "bateau24:745648": {
@@ -35416,6 +38007,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -35425,7 +38020,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:697047": {
@@ -35487,6 +38083,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -35496,7 +38096,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "implausible_unknown"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746761": {
@@ -35558,6 +38159,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -35567,7 +38172,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746237": {
@@ -35633,6 +38239,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -35642,7 +38252,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751626": {
@@ -35704,6 +38315,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -35713,7 +38328,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751043": {
@@ -35760,9 +38376,9 @@ window.__LISTINGS__ = {
    "thumb_url": "https://static.b24.co/thumbs/xlarge/751043-1792399186.jpg",
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
-   "status": "removed",
-   "removed_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -35775,6 +38391,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -35784,7 +38404,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:714932": {
@@ -35846,6 +38467,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -35855,7 +38480,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:734768": {
@@ -35917,6 +38543,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -35926,7 +38556,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "bateau24:748090": {
@@ -35988,6 +38619,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -35997,7 +38632,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754020": {
@@ -36059,6 +38695,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36068,7 +38708,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745247": {
@@ -36130,6 +38771,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36139,7 +38784,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750896": {
@@ -36201,6 +38847,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36210,7 +38860,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746069": {
@@ -36272,6 +38923,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36281,7 +38936,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:448057": {
@@ -36343,6 +38999,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36352,7 +39012,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744381": {
@@ -36418,6 +39079,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36427,7 +39092,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:747567": {
@@ -36489,6 +39155,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36498,7 +39168,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:715503": {
@@ -36560,6 +39231,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36569,7 +39244,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751064": {
@@ -36631,6 +39307,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36640,7 +39320,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746333": {
@@ -36702,6 +39383,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36711,7 +39396,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:552877": {
@@ -36773,6 +39459,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36782,7 +39472,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:709603": {
@@ -36844,6 +39535,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36853,7 +39548,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:578237": {
@@ -36915,6 +39611,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36924,7 +39624,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:670761": {
@@ -36986,6 +39687,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -36995,7 +39700,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752105": {
@@ -37057,6 +39763,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37066,7 +39776,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755823": {
@@ -37128,6 +39839,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37137,7 +39852,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751756": {
@@ -37199,6 +39915,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37208,7 +39928,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750120": {
@@ -37270,6 +39991,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37279,7 +40004,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751063": {
@@ -37341,6 +40067,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37350,7 +40080,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:738102": {
@@ -37412,6 +40143,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37421,7 +40156,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:731998": {
@@ -37483,6 +40219,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37492,7 +40232,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755651": {
@@ -37540,8 +40281,8 @@ window.__LISTINGS__ = {
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-02",
-   "status": "active",
-   "removed_on": "N/A",
+   "status": "removed",
+   "removed_on": "2026-12-02",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -37554,6 +40295,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37563,7 +40308,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:666998": {
@@ -37625,6 +40371,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -37634,7 +40384,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "bateau24:754753": {
@@ -37681,9 +40432,9 @@ window.__LISTINGS__ = {
    "thumb_url": "https://static.b24.co/thumbs/xlarge/754753-1794223396.jpg",
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
-   "status": "removed",
-   "removed_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -37696,6 +40447,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37705,7 +40460,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750565": {
@@ -37767,6 +40523,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37776,7 +40536,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:638796": {
@@ -37838,6 +40599,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37847,7 +40612,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746201": {
@@ -37909,6 +40675,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37918,7 +40688,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:722504": {
@@ -37980,6 +40751,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -37989,7 +40764,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:649123": {
@@ -38051,6 +40827,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38060,7 +40840,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748952": {
@@ -38122,6 +40903,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -38132,7 +40917,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751284": {
@@ -38203,6 +40989,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38212,7 +41002,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:695639": {
@@ -38274,6 +41065,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38283,7 +41078,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:736817": {
@@ -38345,6 +41141,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38354,7 +41154,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748019": {
@@ -38416,6 +41217,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38425,7 +41230,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:698623": {
@@ -38487,6 +41293,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38496,7 +41306,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751024": {
@@ -38562,6 +41373,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38571,7 +41386,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:595908": {
@@ -38638,6 +41454,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38647,7 +41467,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:689626": {
@@ -38709,6 +41530,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38718,7 +41543,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:223957": {
@@ -38780,6 +41606,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38789,7 +41619,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750239": {
@@ -38851,6 +41682,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38860,7 +41695,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744890": {
@@ -38926,6 +41762,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -38935,7 +41775,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:700099": {
@@ -38997,6 +41838,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39006,7 +41851,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753030": {
@@ -39068,6 +41914,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39077,7 +41927,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:735162": {
@@ -39143,6 +41994,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39152,7 +42007,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:743221": {
@@ -39214,6 +42070,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39223,7 +42083,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754317": {
@@ -39285,6 +42146,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39294,7 +42159,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:703203": {
@@ -39356,6 +42222,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39365,7 +42235,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:716100": {
@@ -39427,6 +42298,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39436,7 +42311,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:732047": {
@@ -39498,6 +42374,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39507,7 +42387,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745666": {
@@ -39569,6 +42450,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39578,7 +42463,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:736234": {
@@ -39640,6 +42526,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39649,7 +42539,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:684293": {
@@ -39715,6 +42606,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39724,7 +42619,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746758": {
@@ -39786,6 +42682,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39795,7 +42695,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:716207": {
@@ -39861,6 +42762,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39870,7 +42775,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746950": {
@@ -39932,6 +42838,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -39941,7 +42851,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:704561": {
@@ -40003,6 +42914,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40012,7 +42927,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:720080": {
@@ -40074,6 +42990,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40083,7 +43003,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:670499": {
@@ -40145,6 +43066,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40154,7 +43079,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:505072": {
@@ -40216,6 +43142,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40225,7 +43155,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:493339": {
@@ -40287,6 +43218,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40296,7 +43231,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:528445": {
@@ -40358,6 +43294,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40367,7 +43307,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:637769": {
@@ -40429,6 +43370,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40438,7 +43383,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:727697": {
@@ -40500,6 +43446,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40509,7 +43459,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:507232": {
@@ -40571,6 +43522,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40580,7 +43535,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746040": {
@@ -40642,6 +43598,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40651,7 +43611,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:688053": {
@@ -40713,6 +43674,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40722,7 +43687,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:706679": {
@@ -40784,6 +43750,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone1",
@@ -40793,7 +43763,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "shore_2.0km"
     ],
-    "score": 138
+    "score": 138,
+    "non_confirme": false
    }
   },
   "bateau24:746461": {
@@ -40855,6 +43826,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40864,7 +43839,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:716030": {
@@ -40931,6 +43907,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -40940,7 +43920,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:638456": {
@@ -41002,6 +43983,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41011,7 +43996,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:693160": {
@@ -41059,8 +44045,8 @@ window.__LISTINGS__ = {
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-02",
-   "status": "active",
-   "removed_on": "N/A",
+   "status": "removed",
+   "removed_on": "2026-12-02",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -41073,6 +44059,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41082,7 +44072,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:742970": {
@@ -41148,6 +44139,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41157,7 +44152,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:639452": {
@@ -41219,6 +44215,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41228,7 +44228,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752912": {
@@ -41290,6 +44291,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41299,7 +44304,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:427304": {
@@ -41361,6 +44367,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41370,7 +44380,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745751": {
@@ -41432,6 +44443,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41441,7 +44456,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:531445": {
@@ -41503,6 +44519,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41512,7 +44532,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:702746": {
@@ -41574,6 +44595,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41583,7 +44608,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:587115": {
@@ -41645,6 +44671,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41654,7 +44684,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:603117": {
@@ -41716,6 +44747,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41725,7 +44760,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:471554": {
@@ -41787,6 +44823,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41796,7 +44836,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:742648": {
@@ -41858,6 +44899,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41867,7 +44912,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:724343": {
@@ -41929,6 +44975,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -41938,7 +44988,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:738720": {
@@ -42000,6 +45051,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42009,7 +45064,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:715486": {
@@ -42071,6 +45127,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42080,7 +45140,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:587317": {
@@ -42142,6 +45203,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42151,7 +45216,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:688795": {
@@ -42213,6 +45279,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42222,7 +45292,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:567668": {
@@ -42284,6 +45355,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42293,7 +45368,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:711636": {
@@ -42360,6 +45436,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42369,7 +45449,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:743654": {
@@ -42431,6 +45512,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42440,7 +45525,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:613237": {
@@ -42502,6 +45588,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42511,7 +45601,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:534017": {
@@ -42577,6 +45668,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42586,7 +45681,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:737117": {
@@ -42648,6 +45744,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42657,7 +45757,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753763": {
@@ -42665,7 +45766,7 @@ window.__LISTINGS__ = {
    "source": "bateau24",
    "source_listing_id": "753763",
    "url": "https://www.bateau24.ch/chfr/bateauxamoteur/karel/karel-paxos-170/detail/753763/",
-   "title": "Karel PAXOS  170",
+   "title": "Karel Paxos 170",
    "category": "open",
    "category_label": "Open boats & day-cruisers",
    "brand": "Karel",
@@ -42719,6 +45820,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42728,7 +45833,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:626595": {
@@ -42790,6 +45896,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42799,7 +45909,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:735137": {
@@ -42861,6 +45972,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42870,7 +45985,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:667815": {
@@ -42932,6 +46048,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -42941,7 +46061,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751775": {
@@ -43003,6 +46124,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43012,7 +46137,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:692906": {
@@ -43074,6 +46200,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43083,7 +46213,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:709695": {
@@ -43145,6 +46276,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone1",
@@ -43154,7 +46289,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "town"
     ],
-    "score": 100
+    "score": 100,
+    "non_confirme": false
    }
   },
   "bateau24:576942": {
@@ -43216,6 +46352,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43225,7 +46365,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:659866": {
@@ -43287,6 +46428,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43296,7 +46441,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744670": {
@@ -43362,6 +46508,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43371,7 +46521,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751181": {
@@ -43433,6 +46584,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43442,7 +46597,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:648339": {
@@ -43504,6 +46660,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43513,7 +46673,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:721520": {
@@ -43579,6 +46740,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43588,7 +46753,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:747505": {
@@ -43650,6 +46816,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43659,7 +46829,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746334": {
@@ -43725,6 +46896,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43734,7 +46909,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:704598": {
@@ -43796,6 +46972,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43805,7 +46985,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745412": {
@@ -43867,6 +47048,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43876,7 +47061,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:688033": {
@@ -43938,6 +47124,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -43947,7 +47137,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:657741": {
@@ -44009,6 +47200,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44018,7 +47213,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:482287": {
@@ -44080,6 +47276,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44089,7 +47289,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:586502": {
@@ -44151,6 +47352,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44160,7 +47365,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:743885": {
@@ -44222,6 +47428,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44231,7 +47441,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754113": {
@@ -44293,6 +47504,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -44303,7 +47518,8 @@ window.__LISTINGS__ = {
      "engine_type",
      "hp"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "bateau24:740400": {
@@ -44365,6 +47581,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44374,7 +47594,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:743699": {
@@ -44436,6 +47657,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44445,7 +47670,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:709461": {
@@ -44507,6 +47733,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44516,7 +47746,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:727439": {
@@ -44578,6 +47809,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44587,7 +47822,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:706240": {
@@ -44649,6 +47885,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44658,7 +47898,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:706651": {
@@ -44720,6 +47961,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44729,7 +47974,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:709496": {
@@ -44791,6 +48037,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44800,7 +48050,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750518": {
@@ -44867,6 +48118,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44876,7 +48131,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:723658": {
@@ -44938,6 +48194,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -44947,7 +48207,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:731935": {
@@ -45009,6 +48270,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -45018,7 +48283,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:715495": {
@@ -45080,6 +48346,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -45089,7 +48359,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:740410": {
@@ -45151,6 +48422,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -45161,7 +48436,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:662656": {
@@ -45223,6 +48499,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -45232,7 +48512,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:602795": {
@@ -45294,6 +48575,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -45303,7 +48588,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:718936": {
@@ -45365,6 +48651,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -45374,7 +48664,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:577127": {
@@ -45436,6 +48727,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -45445,7 +48740,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:747512": {
@@ -45511,6 +48807,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -45520,7 +48820,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748485": {
@@ -45582,6 +48883,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -45591,7 +48896,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:740098": {
@@ -45653,6 +48959,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -45662,7 +48972,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "bateau24:572448": {
@@ -45724,6 +49035,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -45733,7 +49048,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:726616": {
@@ -45795,6 +49111,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -45805,7 +49125,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:713432": {
@@ -45867,6 +49188,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -45876,7 +49201,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:690326": {
@@ -45938,6 +49264,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -45947,7 +49277,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745685": {
@@ -46009,6 +49340,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46018,7 +49353,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748637": {
@@ -46080,6 +49416,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46089,7 +49429,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745933": {
@@ -46155,6 +49496,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46164,7 +49509,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:693158": {
@@ -46226,6 +49572,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46235,7 +49585,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:624120": {
@@ -46267,9 +49618,9 @@ window.__LISTINGS__ = {
    "mooring_included": "N/A",
    "condition": "comme neuf",
    "licence_leman": "N/A",
-   "town": "N/A",
+   "town": "Kriens",
    "canton": "LU",
-   "postcode": "N/A",
+   "postcode": "6010",
    "region": "Kriens",
    "lat": 47.034146,
    "lon": 8.2807994,
@@ -46277,10 +49628,10 @@ window.__LISTINGS__ = {
    "distance_km_from_geneva": 268,
    "distance_method": "osrm",
    "seller_type": "dealer",
-   "posted_date": "N/A",
+   "posted_date": "2021-11-18",
    "photo_url": "https://static.b24.co/fotos/large/624120-227616058334f02bc3fd54b355ca2515-x-6800231-0c15c955803c73200ecff96fa5cb1bb4.jpg",
    "thumb_url": "https://static.b24.co/thumbs/xlarge/624120-1733649312.jpg",
-   "description_excerpt": "N/A",
+   "description_excerpt": "Neu",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-02",
    "status": "active",
@@ -46294,9 +49645,18 @@ window.__LISTINGS__ = {
      "price_chf": 19800
     }
    ],
-   "also_listed": "N/A",
-   "via_scanmarket": "N/A",
-   "collecte": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/motorboot-scar-215-1191037348/"
+    }
+   ],
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-16 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46306,7 +49666,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:724345": {
@@ -46368,6 +49729,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46377,7 +49742,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:675087": {
@@ -46439,6 +49805,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46448,7 +49818,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:676380": {
@@ -46510,6 +49881,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46519,7 +49894,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:683478": {
@@ -46581,6 +49957,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46590,7 +49970,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:691155": {
@@ -46652,6 +50033,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46661,7 +50046,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750508": {
@@ -46723,6 +50109,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46732,7 +50122,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750856": {
@@ -46794,6 +50185,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46803,7 +50198,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:551876": {
@@ -46865,6 +50261,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -46874,7 +50274,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:695221": {
@@ -46936,6 +50337,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -46946,7 +50351,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:702096": {
@@ -47008,6 +50414,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47017,7 +50427,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:515543": {
@@ -47079,6 +50490,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47088,7 +50503,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:531576": {
@@ -47150,6 +50566,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47159,7 +50579,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:728828": {
@@ -47221,6 +50642,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47230,7 +50655,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750240": {
@@ -47292,6 +50718,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47301,7 +50731,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752455": {
@@ -47363,6 +50794,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47372,7 +50807,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:725447": {
@@ -47434,6 +50870,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47443,7 +50883,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:732598": {
@@ -47505,6 +50946,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47514,7 +50959,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:622660": {
@@ -47576,6 +51022,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47585,7 +51035,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753254": {
@@ -47647,6 +51098,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47656,7 +51111,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754498": {
@@ -47722,6 +51178,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -47732,7 +51192,8 @@ window.__LISTINGS__ = {
      "engine_type",
      "hp"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "bateau24:657579": {
@@ -47794,6 +51255,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47803,7 +51268,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:731783": {
@@ -47870,6 +51336,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -47879,7 +51349,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:738493": {
@@ -47941,6 +51412,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -47950,7 +51425,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 80
+    "score": 80,
+    "non_confirme": false
    }
   },
   "bateau24:654363": {
@@ -48012,6 +51488,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48021,7 +51501,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:693846": {
@@ -48083,6 +51564,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48092,7 +51577,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:739528": {
@@ -48154,6 +51640,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48163,7 +51653,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:694046": {
@@ -48225,6 +51716,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48234,7 +51729,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745465": {
@@ -48296,6 +51792,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48305,7 +51805,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:670070": {
@@ -48367,6 +51868,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48376,7 +51881,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:495806": {
@@ -48438,6 +51944,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48447,7 +51957,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:740404": {
@@ -48509,6 +52020,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48518,7 +52033,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:499828": {
@@ -48580,6 +52096,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48589,7 +52109,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748674": {
@@ -48651,6 +52172,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -48660,7 +52185,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 50
+    "score": 50,
+    "non_confirme": false
    }
   },
   "bateau24:691263": {
@@ -48722,6 +52248,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48731,7 +52261,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:668724": {
@@ -48793,6 +52324,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48802,7 +52337,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:667882": {
@@ -48864,6 +52400,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -48874,7 +52414,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:730878": {
@@ -48936,6 +52477,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -48945,7 +52490,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:724277": {
@@ -49007,6 +52553,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49016,7 +52566,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:734491": {
@@ -49078,6 +52629,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49087,7 +52642,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749864": {
@@ -49149,6 +52705,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49158,7 +52718,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749356": {
@@ -49220,6 +52781,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49229,7 +52794,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:726413": {
@@ -49291,6 +52857,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49300,7 +52870,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:728607": {
@@ -49362,6 +52933,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -49372,7 +52947,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:738530": {
@@ -49434,6 +53010,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49443,7 +53023,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750997": {
@@ -49505,6 +53086,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49514,7 +53099,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:571710": {
@@ -49576,6 +53162,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49585,7 +53175,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:694241": {
@@ -49647,6 +53238,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49656,7 +53251,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:733818": {
@@ -49718,6 +53314,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -49728,7 +53328,8 @@ window.__LISTINGS__ = {
      "engine_type",
      "hp"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "bateau24:676399": {
@@ -49790,6 +53391,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49799,7 +53404,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:668561": {
@@ -49861,6 +53467,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49870,7 +53480,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:737909": {
@@ -49932,6 +53543,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -49941,7 +53556,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:625428": {
@@ -50003,6 +53619,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50012,7 +53632,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "length_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755744": {
@@ -50074,6 +53695,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50083,7 +53708,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "length_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746466": {
@@ -50145,6 +53771,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50154,7 +53784,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746940": {
@@ -50216,6 +53847,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50225,7 +53860,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:684872": {
@@ -50287,6 +53923,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50296,7 +53936,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750745": {
@@ -50358,6 +53999,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50367,7 +54012,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:733865": {
@@ -50429,6 +54075,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50438,7 +54088,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:739702": {
@@ -50485,9 +54136,9 @@ window.__LISTINGS__ = {
    "thumb_url": "https://static.b24.co/thumbs/xlarge/739702-1788264027.jpg",
    "description_excerpt": "Solide bateau à cabine avec une histoire et du potentiel. ★Pas de remorque incluse!★ Ce Scand 26 HC de 1989 est une pièce authentique de l’art de la construction navale norvégienne – robuste, spacieux et conçu pour de longs étés sur l’eau. La coque blanche en PRV aux lignes nettes reflète la signature typique des chantiers scandinaves: pratique, marin et durable. Avec une longueur de 7.86 mètres et une largeur de 2.60 mètres, il offre de la place pour jusqu’à 10 personnes. Sous le pont se trouve",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
-   "status": "removed",
-   "removed_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -50500,6 +54151,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50509,7 +54164,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754143": {
@@ -50571,6 +54227,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50580,7 +54240,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:740431": {
@@ -50642,6 +54303,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50651,7 +54316,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:690534": {
@@ -50713,6 +54379,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50722,7 +54392,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:718614": {
@@ -50788,6 +54459,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone1",
@@ -50797,7 +54472,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "shore_0.3km"
     ],
-    "score": 130
+    "score": 130,
+    "non_confirme": false
    }
   },
   "bateau24:752436": {
@@ -50859,6 +54535,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50868,7 +54548,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:627783": {
@@ -50930,6 +54611,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -50940,7 +54625,8 @@ window.__LISTINGS__ = {
      "engine_type",
      "ski-boat in-bord"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:664057": {
@@ -51002,6 +54688,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -51011,7 +54701,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 50
+    "score": 50,
+    "non_confirme": false
    }
   },
   "bateau24:540003": {
@@ -51073,6 +54764,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -51082,7 +54777,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:604409": {
@@ -51144,6 +54840,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -51153,7 +54853,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 50
+    "score": 50,
+    "non_confirme": false
    }
   },
   "bateau24:751619": {
@@ -51215,6 +54916,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -51224,7 +54929,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750081": {
@@ -51286,6 +54992,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -51295,7 +55005,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:743319": {
@@ -51357,6 +55068,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -51366,7 +55081,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:639279": {
@@ -51428,6 +55144,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -51437,7 +55157,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:724307": {
@@ -51499,6 +55220,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -51508,7 +55233,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:731536": {
@@ -51570,6 +55296,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -51580,7 +55310,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751787": {
@@ -51642,6 +55373,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -51651,7 +55386,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:464608": {
@@ -51713,6 +55449,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -51722,7 +55462,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:673452": {
@@ -51784,6 +55525,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -51793,7 +55538,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:629495": {
@@ -51855,6 +55601,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -51864,7 +55614,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746418": {
@@ -51926,6 +55677,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -51935,7 +55690,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:503529": {
@@ -51997,6 +55753,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52006,7 +55766,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:732890": {
@@ -52068,6 +55829,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52077,7 +55842,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:644418": {
@@ -52139,6 +55905,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52148,7 +55918,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746933": {
@@ -52214,6 +55985,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52223,7 +55998,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:713688": {
@@ -52285,6 +56061,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52294,7 +56074,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:742487": {
@@ -52356,6 +56137,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52365,7 +56150,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749762": {
@@ -52427,6 +56213,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52436,7 +56226,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:736570": {
@@ -52498,6 +56289,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52507,7 +56302,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:596369": {
@@ -52569,6 +56365,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52578,7 +56378,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:718974": {
@@ -52640,6 +56441,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52649,7 +56454,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:562367": {
@@ -52711,6 +56517,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52720,7 +56530,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:740460": {
@@ -52782,6 +56593,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52791,7 +56606,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750710": {
@@ -52853,6 +56669,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -52863,7 +56683,8 @@ window.__LISTINGS__ = {
      "engine_type",
      "hp"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "bateau24:753803": {
@@ -52925,6 +56746,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -52934,7 +56759,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754114": {
@@ -52996,16 +56822,22 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "bateau24:665177": {
@@ -53067,6 +56899,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53076,7 +56912,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:662873": {
@@ -53138,6 +56975,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53147,7 +56988,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:655669": {
@@ -53209,6 +57051,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -53219,7 +57065,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:732022": {
@@ -53281,6 +57128,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53290,7 +57141,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:720316": {
@@ -53352,6 +57204,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53361,7 +57217,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:734474": {
@@ -53423,6 +57280,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53432,7 +57293,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751645": {
@@ -53494,6 +57356,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53503,7 +57369,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:704650": {
@@ -53565,6 +57432,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53574,7 +57445,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:687914": {
@@ -53636,6 +57508,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53645,7 +57521,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:683634": {
@@ -53707,6 +57584,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53716,7 +57597,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:663408": {
@@ -53778,6 +57660,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53787,7 +57673,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:680282": {
@@ -53849,6 +57736,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53858,7 +57749,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:586545": {
@@ -53920,6 +57812,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -53929,7 +57825,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:178792": {
@@ -53991,6 +57888,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54000,7 +57901,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:653719": {
@@ -54062,6 +57964,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54071,7 +57977,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:656130": {
@@ -54133,6 +58040,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54142,7 +58053,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:706710": {
@@ -54204,6 +58116,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54213,7 +58129,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:740484": {
@@ -54275,6 +58192,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54284,7 +58205,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:732188": {
@@ -54346,6 +58268,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54355,7 +58281,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:222369": {
@@ -54417,6 +58344,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -54427,7 +58358,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745495": {
@@ -54493,6 +58425,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54502,7 +58438,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:690817": {
@@ -54564,6 +58501,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54573,7 +58514,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749378": {
@@ -54635,6 +58577,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54644,7 +58590,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749351": {
@@ -54706,6 +58653,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54715,7 +58666,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:672658": {
@@ -54777,6 +58729,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54786,7 +58742,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:740699": {
@@ -54848,6 +58805,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54857,7 +58818,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:565630": {
@@ -54904,9 +58866,9 @@ window.__LISTINGS__ = {
    "thumb_url": "https://static.b24.co/thumbs/xlarge/565630-1701668413.jpg",
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
-   "status": "removed",
-   "removed_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -54919,6 +58881,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54928,7 +58894,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744702": {
@@ -54990,6 +58957,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -54999,7 +58970,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:691324": {
@@ -55061,6 +59033,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -55070,7 +59046,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:743640": {
@@ -55132,6 +59109,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -55141,7 +59122,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:617804": {
@@ -55203,6 +59185,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -55212,7 +59198,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:613676": {
@@ -55279,6 +59266,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -55288,7 +59279,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750090": {
@@ -55350,6 +59342,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -55360,7 +59356,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750364": {
@@ -55422,6 +59419,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -55431,7 +59432,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:662720": {
@@ -55493,6 +59495,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -55502,7 +59508,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:683086": {
@@ -55564,6 +59571,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -55573,7 +59584,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:728613": {
@@ -55635,6 +59647,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -55644,7 +59660,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:705358": {
@@ -55706,6 +59723,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -55715,7 +59736,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:683856": {
@@ -55777,6 +59799,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -55786,7 +59812,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750590": {
@@ -55848,6 +59875,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -55858,7 +59889,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:707566": {
@@ -55920,6 +59952,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -55929,7 +59965,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753606": {
@@ -55991,6 +60028,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56000,7 +60041,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:737907": {
@@ -56062,6 +60104,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56071,7 +60117,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:615326": {
@@ -56133,6 +60180,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56142,7 +60193,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750665": {
@@ -56204,6 +60256,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56213,7 +60269,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:722484": {
@@ -56275,6 +60332,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56284,7 +60345,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:694097": {
@@ -56346,6 +60408,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56355,7 +60421,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751543": {
@@ -56417,6 +60484,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56426,7 +60497,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753649": {
@@ -56488,6 +60560,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56497,7 +60573,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:619239": {
@@ -56559,6 +60636,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56568,7 +60649,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749186": {
@@ -56630,6 +60712,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56639,7 +60725,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:722083": {
@@ -56701,6 +60788,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56710,7 +60801,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:741980": {
@@ -56772,6 +60864,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -56781,15 +60877,16 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 80
+    "score": 80,
+    "non_confirme": false
    }
   },
   "bateau24:492052": {
    "id": "bateau24:492052",
    "source": "bateau24",
    "source_listing_id": "492052",
-   "url": "https://www.bateau24.ch/chfr/voiliers/psaros/psaros-modulo-108-modifie-avec-quille-basculant/detail/492052/",
-   "title": "Psaros Modulo 108 modifié avec quille basculant",
+   "url": "https://www.bateau24.ch/chfr/voiliers/psaros/psaros-modulo-108/detail/492052/",
+   "title": "Psaros Modulo 108",
    "category": "sail",
    "category_label": "Sailboats",
    "brand": "Chantier Naval Psaros",
@@ -56843,6 +60940,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56852,7 +60953,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:719007": {
@@ -56914,6 +61016,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone1",
@@ -56923,7 +61029,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "town"
     ],
-    "score": 130
+    "score": 130,
+    "non_confirme": false
    }
   },
   "bateau24:725572": {
@@ -56990,6 +61097,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -56999,7 +61110,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:738188": {
@@ -57061,6 +61173,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57070,7 +61186,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:583282": {
@@ -57136,6 +61253,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57145,7 +61266,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754161": {
@@ -57207,6 +61329,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57216,7 +61342,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:689991": {
@@ -57278,6 +61405,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57287,7 +61418,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:637736": {
@@ -57349,6 +61481,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57358,7 +61494,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752470": {
@@ -57420,6 +61557,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57429,7 +61570,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:611460": {
@@ -57491,6 +61633,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57500,7 +61646,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754100": {
@@ -57562,6 +61709,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57571,7 +61722,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:463276": {
@@ -57633,6 +61785,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57642,7 +61798,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:655615": {
@@ -57704,6 +61861,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57713,7 +61874,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:735601": {
@@ -57775,6 +61937,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57784,7 +61950,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:717824": {
@@ -57846,6 +62013,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -57856,7 +62027,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:653726": {
@@ -57918,6 +62090,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57927,7 +62103,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:723475": {
@@ -57989,6 +62166,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -57998,7 +62179,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:619337": {
@@ -58060,6 +62242,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58069,7 +62255,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:583613": {
@@ -58131,6 +62318,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58140,7 +62331,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:615685": {
@@ -58202,6 +62394,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58211,7 +62407,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:671679": {
@@ -58273,6 +62470,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58282,7 +62483,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:693159": {
@@ -58344,6 +62546,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58353,7 +62559,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:631393": {
@@ -58415,16 +62622,22 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
-    "lake": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac de Bienne",
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp"
     ],
-    "score": 0
+    "score": 15,
+    "non_confirme": false
    }
   },
   "bateau24:746051": {
@@ -58486,6 +62699,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58495,7 +62712,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753270": {
@@ -58557,6 +62775,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58566,7 +62788,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754104": {
@@ -58628,6 +62851,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58637,7 +62864,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:531465": {
@@ -58699,6 +62927,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58708,7 +62940,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746443": {
@@ -58770,6 +63003,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58779,15 +63016,16 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:731679": {
    "id": "bateau24:731679",
    "source": "bateau24",
    "source_listing_id": "731679",
-   "url": "https://www.bateau24.ch/chfr/bateauxamoteur/century/century-ultra-2-mercruiser-454-magnum/detail/731679/",
-   "title": "Century Ultra 2 - Mercruiser 454 Magnum",
+   "url": "https://www.bateau24.ch/chfr/bateauxamoteur/century/century-ultra-2/detail/731679/",
+   "title": "Century Ultra 2",
    "category": "motor",
    "category_label": "Motorboats (cabin)",
    "brand": "Century Boats",
@@ -58841,6 +63079,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58850,7 +63092,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753912": {
@@ -58912,6 +63155,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58921,7 +63168,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749785": {
@@ -58983,6 +63231,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -58992,7 +63244,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:583972": {
@@ -59054,6 +63307,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59063,7 +63320,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:660726": {
@@ -59125,6 +63383,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -59135,7 +63397,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755774": {
@@ -59197,6 +63460,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59206,7 +63473,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752038": {
@@ -59268,6 +63536,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59277,7 +63549,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754097": {
@@ -59339,6 +63612,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59348,7 +63625,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:714002": {
@@ -59410,6 +63688,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59419,7 +63701,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:565814": {
@@ -59481,6 +63764,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59490,7 +63777,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:559021": {
@@ -59552,6 +63840,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59561,15 +63853,16 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:736498": {
    "id": "bateau24:736498",
    "source": "bateau24",
    "source_listing_id": "736498",
-   "url": "https://www.bateau24.ch/chfr/bateauxamoteur/parca-marine/parca-marine-folk-1973/detail/736498/",
-   "title": "Parca Marine Folk 1973",
+   "url": "https://www.bateau24.ch/chfr/bateauxamoteur/parca-marine/parca-marine-folk/detail/736498/",
+   "title": "Parca Marine Folk",
    "category": "motor",
    "category_label": "Motorboats (cabin)",
    "brand": "Parca Marine",
@@ -59628,6 +63921,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59637,7 +63934,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:605698": {
@@ -59699,6 +63997,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59708,7 +64010,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752316": {
@@ -59770,6 +64073,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59779,7 +64086,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:681057": {
@@ -59841,6 +64149,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59850,7 +64162,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:717268": {
@@ -59912,6 +64225,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59921,7 +64238,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:706947": {
@@ -59983,6 +64301,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -59992,7 +64314,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:505695": {
@@ -60054,6 +64377,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -60063,7 +64390,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:633931": {
@@ -60125,6 +64453,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -60134,7 +64466,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755798": {
@@ -60196,6 +64529,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -60205,7 +64542,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:742016": {
@@ -60267,6 +64605,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -60276,7 +64618,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:678952": {
@@ -60342,6 +64685,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -60351,7 +64698,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:736766": {
@@ -60413,6 +64761,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -60422,7 +64774,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:721004": {
@@ -60484,6 +64837,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -60493,7 +64850,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:733959": {
@@ -60555,6 +64913,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -60564,7 +64926,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:695380": {
@@ -60612,8 +64975,8 @@ window.__LISTINGS__ = {
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-15",
    "last_seen": "2026-12-02",
-   "status": "active",
-   "removed_on": "N/A",
+   "status": "removed",
+   "removed_on": "2026-12-02",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -60626,6 +64989,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -60635,7 +65002,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:668012": {
@@ -60697,6 +65065,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -60706,7 +65078,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:676431": {
@@ -60772,6 +65145,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone1",
@@ -60781,7 +65158,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "town"
     ],
-    "score": 130
+    "score": 130,
+    "non_confirme": false
    }
   },
   "bateau24:744548": {
@@ -60843,6 +65221,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -60852,7 +65234,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 50
+    "score": 50,
+    "non_confirme": false
    }
   },
   "bateau24:555031": {
@@ -60914,6 +65297,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -60923,7 +65310,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:738485": {
@@ -60985,6 +65373,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -60994,7 +65386,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 80
+    "score": 80,
+    "non_confirme": false
    }
   },
   "bateau24:754580": {
@@ -61056,6 +65449,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61065,7 +65462,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753155": {
@@ -61127,6 +65525,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61136,7 +65538,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:419870": {
@@ -61198,6 +65601,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61207,7 +65614,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:694246": {
@@ -61269,6 +65677,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61278,7 +65690,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:667461": {
@@ -61340,6 +65753,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61349,7 +65766,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:683600": {
@@ -61411,6 +65829,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61420,7 +65842,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:720868": {
@@ -61482,6 +65905,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61491,7 +65918,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:656532": {
@@ -61553,6 +65981,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61562,7 +65994,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:717686": {
@@ -61624,6 +66057,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61633,7 +66070,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:734470": {
@@ -61695,6 +66133,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61704,7 +66146,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:544007": {
@@ -61766,6 +66209,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61775,7 +66222,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:749404": {
@@ -61837,6 +66285,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61846,7 +66298,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:596069": {
@@ -61908,6 +66361,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61917,7 +66374,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:728180": {
@@ -61979,6 +66437,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -61988,7 +66450,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:737364": {
@@ -62002,8 +66465,8 @@ window.__LISTINGS__ = {
    "brand": "Terhi",
    "model": "385",
    "year": 2018,
-   "price_chf": 6200,
-   "price_label": "CHF 6'200.-",
+   "price_chf": 5200,
+   "price_label": "CHF 5'200.-",
    "length_m": 3.8,
    "width_m": 1.5,
    "engine_type": "N/A",
@@ -62039,17 +66502,25 @@ window.__LISTINGS__ = {
    "status": "active",
    "removed_on": "N/A",
    "sent_in_digest": "2026-11-15",
-   "price_changed_on": "N/A",
-   "previous_price_chf": "N/A",
+   "price_changed_on": "2026-12-02",
+   "previous_price_chf": 6200,
    "price_history": [
     {
      "date": "2026-11-15",
      "price_chf": 6200
+    },
+    {
+     "date": "2026-12-02",
+     "price_chf": 5200
     }
    ],
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62059,7 +66530,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:618088": {
@@ -62121,6 +66593,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62130,7 +66606,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:659856": {
@@ -62192,6 +66669,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62201,7 +66682,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:648136": {
@@ -62263,6 +66745,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62272,7 +66758,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:699069": {
@@ -62334,6 +66821,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62343,7 +66834,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:674340": {
@@ -62351,7 +66843,7 @@ window.__LISTINGS__ = {
    "source": "bateau24",
    "source_listing_id": "674340",
    "url": "https://www.bateau24.ch/chfr/voiliers/edel/edel-iv/detail/674340/",
-   "title": "Edel - IV",
+   "title": "Edel IV",
    "category": "sail",
    "category_label": "Sailboats",
    "brand": "Edel",
@@ -62405,6 +66897,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62414,7 +66910,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:693507": {
@@ -62476,6 +66973,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62485,7 +66986,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:653683": {
@@ -62547,6 +67049,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62556,7 +67062,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:750543": {
@@ -62618,6 +67125,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62627,7 +67138,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:694304": {
@@ -62689,6 +67201,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62698,7 +67214,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:724463": {
@@ -62760,6 +67277,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62769,7 +67290,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:505493": {
@@ -62831,6 +67353,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62840,7 +67366,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:663074": {
@@ -62902,6 +67429,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -62912,7 +67443,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:691962": {
@@ -62974,6 +67506,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -62983,7 +67519,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:688338": {
@@ -63045,6 +67582,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63054,7 +67595,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:490514": {
@@ -63116,6 +67658,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63125,7 +67671,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:681695": {
@@ -63187,6 +67734,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63196,7 +67747,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:740108": {
@@ -63258,6 +67810,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63267,15 +67823,16 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:675874": {
    "id": "bateau24:675874",
    "source": "bateau24",
    "source_listing_id": "675874",
-   "url": "https://www.bateau24.ch/chfr/bateauxamoteur/maendli/maendli-maendli/detail/675874/",
-   "title": "Mändli Mändli",
+   "url": "https://www.bateau24.ch/chfr/bateauxamoteur/maendli/maendli/detail/675874/",
+   "title": "Mändli",
    "category": "open",
    "category_label": "Open boats & day-cruisers",
    "brand": "Mändli",
@@ -63329,6 +67886,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63338,7 +67899,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:742974": {
@@ -63400,6 +67962,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63409,7 +67975,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:564243": {
@@ -63471,6 +68038,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63480,7 +68051,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:652585": {
@@ -63542,6 +68114,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63551,7 +68127,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:733860": {
@@ -63613,6 +68190,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63622,7 +68203,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:740069": {
@@ -63684,6 +68266,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63693,7 +68279,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:730184": {
@@ -63740,9 +68327,9 @@ window.__LISTINGS__ = {
    "thumb_url": "https://static.b24.co/thumbs/xlarge/730184-1784705679.jpg",
    "description_excerpt": "Joli bateau d'occasion de la célèbre marque norvégienne Draco, à vendre avec grand service antipollution inclus et place d'amarrage disponible à la location à Gletterens. Le bateau de 1990 a été utilisé jusqu'à la saison passée (2025) sur le Lac de Neuchâtel et son propriétaire a désormais acheté un nouveau bateau chez nous. Son entretien a été régulièrement suivi. Ce Draco 2900 Star est en bon état général, avec un beau cabriolet refait récemment en très bon état, les moteurs et embases fonctio",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-01",
-   "status": "removed",
-   "removed_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
    "sent_in_digest": "2026-11-15",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -63755,6 +68342,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63764,7 +68355,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:751921": {
@@ -63826,6 +68418,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63835,7 +68431,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753519": {
@@ -63897,6 +68494,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63906,7 +68507,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744684": {
@@ -63968,6 +68570,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -63977,7 +68583,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:736202": {
@@ -64039,6 +68646,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64048,7 +68659,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:717905": {
@@ -64110,6 +68722,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64119,7 +68735,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744551": {
@@ -64181,6 +68798,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64190,7 +68811,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:740394": {
@@ -64256,6 +68878,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64265,7 +68891,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:734379": {
@@ -64331,6 +68958,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64340,7 +68971,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:746465": {
@@ -64402,6 +69034,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64411,7 +69047,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:728577": {
@@ -64473,6 +69110,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64482,7 +69123,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:693240": {
@@ -64544,6 +69186,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -64553,7 +69199,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "bateau24:571446": {
@@ -64615,6 +69262,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64624,7 +69275,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:699164": {
@@ -64686,6 +69338,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -64695,7 +69351,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "bateau24:589412": {
@@ -64757,6 +69414,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64766,7 +69427,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:691100": {
@@ -64828,6 +69490,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64837,7 +69503,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:698852": {
@@ -64899,6 +69566,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64908,7 +69579,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:556978": {
@@ -64970,6 +69642,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -64979,7 +69655,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:716241": {
@@ -65041,6 +69718,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -65051,7 +69732,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:744243": {
@@ -65113,6 +69795,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -65122,7 +69808,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:577429": {
@@ -65192,6 +69879,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -65202,7 +69893,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:724340": {
@@ -65264,6 +69956,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -65273,7 +69969,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:565067": {
@@ -65335,6 +70032,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -65344,7 +70045,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:594321": {
@@ -65406,6 +70108,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -65415,7 +70121,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:693076": {
@@ -65477,6 +70184,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -65486,7 +70197,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:756351": {
@@ -65552,6 +70264,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -65562,7 +70278,8 @@ window.__LISTINGS__ = {
      "engine_type",
      "ski-boat in-bord"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:721689": {
@@ -65632,6 +70349,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -65641,7 +70362,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:748989": {
@@ -65707,6 +70429,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -65716,7 +70442,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:689600": {
@@ -65778,6 +70505,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -65787,7 +70518,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:729979": {
@@ -65849,6 +70581,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -65858,7 +70594,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:685286": {
@@ -65920,6 +70657,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -65929,7 +70670,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745745": {
@@ -65991,6 +70733,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66000,7 +70746,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:737076": {
@@ -66066,6 +70813,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66075,7 +70826,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:739530": {
@@ -66137,6 +70889,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66146,7 +70902,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:619453": {
@@ -66212,6 +70969,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66221,7 +70982,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:700438": {
@@ -66283,6 +71045,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66292,7 +71058,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:679145": {
@@ -66354,6 +71121,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66363,7 +71134,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:752445": {
@@ -66425,6 +71197,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66434,7 +71210,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84186796": {
@@ -66500,6 +71277,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66509,7 +71290,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82969063": {
@@ -66571,6 +71353,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -66581,7 +71367,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:marieholm-folkeboot": {
@@ -66643,6 +71430,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66652,7 +71443,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:amesthyste-950": {
@@ -66714,6 +71506,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66723,7 +71519,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:dolphin-81": {
@@ -66785,6 +71582,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66794,7 +71595,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:brema-450-pro-bass": {
@@ -66856,6 +71658,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -66865,7 +71671,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "lakeboat:sea-ray-seville-2-5-6-cb": {
@@ -66927,6 +71734,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -66936,7 +71747,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:olympus": {
@@ -66998,6 +71810,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67007,7 +71823,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:deriveur-laser": {
@@ -67069,6 +71886,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67078,7 +71899,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:projects-princess": {
@@ -67140,6 +71962,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67149,7 +71975,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bateau-a-moteur": {
@@ -67211,6 +72038,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67220,7 +72051,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:a-vendre-bateau-stingray-185-lx-annee-2010-expertise-en-2024": {
@@ -67282,6 +72114,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67291,7 +72127,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:drago-olympus-540": {
@@ -67353,6 +72190,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone1",
@@ -67362,7 +72203,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "town"
     ],
-    "score": 130
+    "score": 130,
+    "non_confirme": false
    }
   },
   "lakeboat:correct-craft-nautique": {
@@ -67424,6 +72266,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67433,7 +72279,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:5-5ji": {
@@ -67495,6 +72342,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67504,7 +72355,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:brema-430-v-pro": {
@@ -67566,6 +72418,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67575,7 +72431,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:prufungsfrei-bodenseezulassung-steuerstand-suzuki-df6-badeleiter-biminitop-sprayhootverdeck-motorboot-500x185-grosse-liegeflache-180x150-3-sitzbank-anhanger-komplettset-fahrbereit": {
@@ -67595,7 +72452,7 @@ window.__LISTINGS__ = {
    "width_m": 1.85,
    "engine_type": "N/A",
    "engine_brand": "Suzuki",
-   "engine_model": "N/A",
+   "engine_model": "DF6",
    "hp": 6.0,
    "kw": 4.4,
    "fuel": "N/A",
@@ -67637,6 +72494,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67646,7 +72507,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bateau-fjord-dolphin": {
@@ -67708,6 +72570,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67717,7 +72583,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:falcon-thunderbird-2500-cd": {
@@ -67779,6 +72646,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67788,7 +72659,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:mirro-beachcomber": {
@@ -67855,6 +72727,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67864,7 +72740,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:joli-bateau": {
@@ -67931,6 +72808,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -67940,7 +72821,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:sea-ray-200": {
@@ -68007,6 +72889,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68016,7 +72902,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bayliner-capri": {
@@ -68083,6 +72970,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68092,7 +72983,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bayliner-602-capri": {
@@ -68159,6 +73051,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68168,7 +73064,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:voilier-wauquiez-gladiateur": {
@@ -68235,6 +73132,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68244,7 +73145,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:optima-92": {
@@ -68306,6 +73208,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68315,7 +73221,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:colin-archer": {
@@ -68382,6 +73289,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68391,7 +73302,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bateau-a-moteur-sea-ray-195-br-avec-ou-sans-remorque": {
@@ -68453,6 +73365,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68462,7 +73378,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:quicksilver-cruiser": {
@@ -68529,6 +73446,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68538,7 +73459,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bayliner-trophy": {
@@ -68609,6 +73531,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68618,7 +73544,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:mariah-183": {
@@ -68680,6 +73607,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68689,7 +73620,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:rinker-212-festiva-cuddy-with-private-place": {
@@ -68751,6 +73683,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68760,7 +73696,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:sea-ray-195-br": {
@@ -68822,6 +73759,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68831,7 +73772,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:brema-480-tiller": {
@@ -68893,6 +73835,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -68902,7 +73848,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:lambro-marine": {
@@ -68964,16 +73911,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "lakeboat:ancien-bateau": {
@@ -69040,6 +73995,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -69051,7 +74010,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "lakeboat:voilier-beneteau-first-22": {
@@ -69113,6 +74073,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69122,7 +74086,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:op-gepflegte-corsiva-475-new-age-fuhrerscheinfrei-bodenseezulassung-inkl-anhanger": {
@@ -69184,6 +74149,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69193,7 +74162,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:maendli-motorschiff": {
@@ -69255,6 +74225,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69264,7 +74238,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:archambault-surprise": {
@@ -69326,6 +74301,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69335,7 +74314,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:windy-7800-inkl-anhanger": {
@@ -69397,6 +74377,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69406,7 +74390,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:sea-ray-200-ov": {
@@ -69468,6 +74453,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69477,7 +74466,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:draco-2100": {
@@ -69544,6 +74534,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69553,7 +74547,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:nacra-500-sport-2019": {
@@ -69615,6 +74610,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69624,7 +74623,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:orkney-longliner-16-cab": {
@@ -69686,6 +74686,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69695,7 +74699,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:swift-moth": {
@@ -69757,6 +74762,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69766,7 +74775,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bateau-a-moteur-quicksilver-commander-505-a-vendre-tres-bon-etat": {
@@ -69828,6 +74838,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69837,7 +74851,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:teka-t-228-ri": {
@@ -69904,6 +74919,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69913,7 +74932,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:roga-470-designer-andre-cornu": {
@@ -69975,6 +74995,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -69984,7 +75008,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:supra-saltare": {
@@ -70046,6 +75071,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -70056,7 +75085,8 @@ window.__LISTINGS__ = {
      "engine_type",
      "ski-boat in-bord"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:saphir-schweizer-560": {
@@ -70123,6 +75153,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -70132,7 +75166,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:draco-2100-2": {
@@ -70194,6 +75229,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -70203,7 +75242,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:quicksilver-classic-20": {
@@ -70265,6 +75305,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -70274,7 +75318,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:falcon-yachts": {
@@ -70336,6 +75381,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -70345,7 +75394,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:lomac-nautica-420-mit-torqeedo-travel-1003-s": {
@@ -70407,6 +75457,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -70417,7 +75471,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:polyform": {
@@ -70479,6 +75534,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -70488,7 +75547,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bateau-a-moteur-bayliner-capri-2050ss": {
@@ -70550,6 +75610,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -70559,7 +75623,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:zodiac-7-places-avec-moteur-8cv": {
@@ -70621,6 +75686,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -70631,7 +75700,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:magnifique-bateau-sans-permis-entierement-renove-en-2020": {
@@ -70693,6 +75763,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -70702,7 +75776,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:schweizer-saphir-40cv-remorque": {
@@ -70764,6 +75839,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -70775,7 +75854,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "lakeboat:quicksilver-active455-wie-neu": {
@@ -70837,6 +75917,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -70846,7 +75930,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "lakeboat:voilier-beneteau-first": {
@@ -70913,6 +75998,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -70922,7 +76011,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bateau-aluminium-top": {
@@ -70989,6 +76079,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -70998,7 +76092,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bateau-boutemy-470-deriveur-avec-voiles-customisees-chariot-470": {
@@ -71060,6 +76155,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71069,7 +76168,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:poseidon-blu-water-185": {
@@ -71131,6 +76231,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71140,7 +76244,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:b2-marine-cap-ferret-452-fish": {
@@ -71202,6 +76307,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71211,7 +76320,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:draco-2200": {
@@ -71278,6 +76388,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71287,7 +76401,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:trimaran-virus-plus": {
@@ -71349,6 +76464,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71358,7 +76477,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:jeanneau-23-pieds-full-restaure-like-new": {
@@ -71420,6 +76540,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71429,7 +76553,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:zeitlose-cornish-shrimper-19": {
@@ -71491,6 +76616,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71500,7 +76629,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:protagoniste": {
@@ -71562,6 +76692,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71571,7 +76705,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bateau-moteur-windy-7800": {
@@ -71633,6 +76768,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71642,7 +76781,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:voilier-x-99-course-croisiere": {
@@ -71704,6 +76844,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71713,7 +76857,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:catamaran-ventilo-ht": {
@@ -71780,6 +76925,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71789,7 +76938,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8667949": {
@@ -71851,6 +77001,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71860,7 +77014,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8250977": {
@@ -71876,8 +77031,8 @@ window.__LISTINGS__ = {
    "year": 2025,
    "price_chf": 13990,
    "price_label": "13'990.- CHF",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 4.5,
+   "width_m": 1.93,
    "engine_type": "N/A",
    "engine_brand": "Yamaha",
    "engine_model": "N/A",
@@ -71922,6 +77077,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -71931,7 +77090,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8679037": {
@@ -71993,6 +77153,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72002,7 +77166,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:2999211": {
@@ -72064,6 +77229,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72073,7 +77242,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8600823": {
@@ -72135,6 +77305,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72144,7 +77318,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8590236": {
@@ -72206,6 +77381,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72215,7 +77394,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8070692": {
@@ -72277,6 +77457,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -72287,7 +77471,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6215992": {
@@ -72349,6 +77534,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72358,7 +77547,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8632265": {
@@ -72420,6 +77610,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72429,7 +77623,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:4823672": {
@@ -72491,6 +77686,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72500,7 +77699,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7380927": {
@@ -72562,6 +77762,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72571,7 +77775,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6176882": {
@@ -72633,6 +77838,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72642,7 +77851,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8459834": {
@@ -72704,6 +77914,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72713,7 +77927,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7920041": {
@@ -72775,6 +77990,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72784,7 +78003,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8714841": {
@@ -72846,6 +78066,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72855,7 +78079,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8111683": {
@@ -72917,6 +78142,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -72926,7 +78155,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6492174": {
@@ -72988,6 +78218,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -72998,7 +78232,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8542784": {
@@ -73060,6 +78295,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -73069,7 +78308,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8584071": {
@@ -73131,6 +78371,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -73141,7 +78385,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "petitesannonces:2765862": {
@@ -73203,6 +78448,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -73212,7 +78461,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8511967": {
@@ -73274,6 +78524,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -73284,7 +78538,8 @@ window.__LISTINGS__ = {
      "engine_type",
      "hp"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "petitesannonces:4661739": {
@@ -73346,6 +78601,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -73355,7 +78614,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8431784": {
@@ -73422,6 +78682,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -73431,7 +78695,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7968453": {
@@ -73493,6 +78758,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -73503,7 +78772,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8152155": {
@@ -73565,6 +78835,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -73574,7 +78848,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6215972": {
@@ -73636,6 +78911,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -73645,7 +78924,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6215983": {
@@ -73707,6 +78987,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -73716,7 +79000,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8600994": {
@@ -73778,6 +79063,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -73787,7 +79076,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5200249": {
@@ -73849,6 +79139,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -73858,7 +79152,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8213933": {
@@ -73920,6 +79215,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -73929,7 +79228,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8639288": {
@@ -73991,6 +79291,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -74000,7 +79304,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8792736": {
@@ -74062,6 +79367,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -74071,7 +79380,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8103087": {
@@ -74133,6 +79443,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -74143,7 +79457,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7862095": {
@@ -74205,6 +79520,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -74214,7 +79533,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8576561": {
@@ -74276,6 +79596,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -74285,7 +79609,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6414487": {
@@ -74347,6 +79672,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -74356,7 +79685,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7968562": {
@@ -74418,6 +79748,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -74427,7 +79761,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8083946": {
@@ -74489,6 +79824,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -74499,7 +79838,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7360041": {
@@ -74561,6 +79901,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -74570,7 +79914,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5457002": {
@@ -74632,6 +79977,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -74642,7 +79991,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7973065": {
@@ -74704,6 +80054,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -74714,7 +80068,8 @@ window.__LISTINGS__ = {
      "engine_type",
      "hp"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "petitesannonces:8098453": {
@@ -74776,6 +80131,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -74785,7 +80144,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_m"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "petitesannonces:8658564": {
@@ -74847,16 +80207,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
-    "lake": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac de Neuchâtel",
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 15,
+    "non_confirme": false
    }
   },
   "petitesannonces:7995197": {
@@ -74872,8 +80240,8 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 15000,
    "price_label": "15'000.- CHF",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 4.72,
+   "width_m": 1.92,
    "engine_type": "N/A",
    "engine_brand": "Honda",
    "engine_model": "N/A",
@@ -74918,17 +80286,21 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
-    "bucket": "a_verifier",
+    "bucket": "zone1",
     "zone": "zone1",
     "lake": "Lac Léman",
     "opportunite": false,
     "reasons": [
-     "width_m",
-     "length_m"
+     "postcode"
     ],
-    "score": 60
+    "score": 100,
+    "non_confirme": false
    }
   },
   "petitesannonces:7448493": {
@@ -74945,12 +80317,12 @@ window.__LISTINGS__ = {
    "price_chf": 12000,
    "price_label": "12'000.- CHF",
    "length_m": 4.98,
-   "width_m": "N/A",
-   "engine_type": "N/A",
+   "width_m": 2.33,
+   "engine_type": "outboard",
    "engine_brand": "Mercury",
-   "engine_model": "N/A",
-   "hp": "N/A",
-   "kw": "N/A",
+   "engine_model": "MERCURY F60 EFI",
+   "hp": 60.0,
+   "kw": 44.1,
    "fuel": "N/A",
    "hours": "N/A",
    "sail_area_m2": "N/A",
@@ -74959,7 +80331,7 @@ window.__LISTINGS__ = {
    "trailer": "N/A",
    "mooring_included": "N/A",
    "condition": "good",
-   "licence_leman": "N/A",
+   "licence_leman": "yes (>10 CV)",
    "town": "Vésenaz",
    "canton": "GE",
    "postcode": "1222",
@@ -74990,18 +80362,21 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": 2,
-    "bucket": "a_verifier",
-    "zone": "zone1",
-    "lake": "Lac Léman",
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
     "opportunite": false,
     "reasons": [
-     "engine_type",
-     "hp",
-     "width_m"
+     "width_out_of_range"
     ],
-    "score": 60
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7304518": {
@@ -75063,6 +80438,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75072,7 +80451,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7995310": {
@@ -75088,8 +80468,8 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 7800,
    "price_label": "7'800.- CHF",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 4.5,
+   "width_m": 1.8,
    "engine_type": "N/A",
    "engine_brand": "N/A",
    "engine_model": "N/A",
@@ -75134,6 +80514,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -75141,11 +80525,10 @@ window.__LISTINGS__ = {
     "lake": "Lac Léman",
     "opportunite": false,
     "reasons": [
-     "engine_type",
-     "width_m",
-     "length_m"
+     "engine_type"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "petitesannonces:8783717": {
@@ -75207,6 +80590,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -75217,7 +80604,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "petitesannonces:8354036": {
@@ -75279,6 +80667,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75288,7 +80680,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6565715": {
@@ -75350,6 +80743,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75359,7 +80756,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8745262": {
@@ -75375,8 +80773,8 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 0,
    "price_label": "0.- CHF",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 6.4,
+   "width_m": 2.0,
    "engine_type": "none",
    "engine_brand": "N/A",
    "engine_model": "N/A",
@@ -75421,6 +80819,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75430,7 +80832,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8270621": {
@@ -75492,6 +80895,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75501,7 +80908,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8270629": {
@@ -75563,6 +80971,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75572,7 +80984,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7916954": {
@@ -75634,6 +81047,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75643,7 +81060,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5835859": {
@@ -75705,6 +81123,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75714,7 +81136,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8591352": {
@@ -75776,6 +81199,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75785,7 +81212,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8181709": {
@@ -75847,6 +81275,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75856,7 +81288,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8438385": {
@@ -75918,6 +81351,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75927,7 +81364,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6065187": {
@@ -75989,6 +81427,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -75998,7 +81440,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8707231": {
@@ -76064,6 +81507,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -76073,7 +81520,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8379313": {
@@ -76135,6 +81583,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -76144,7 +81596,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5364329": {
@@ -76206,6 +81659,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -76215,7 +81672,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6977430": {
@@ -76277,6 +81735,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -76287,7 +81749,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8088090": {
@@ -76349,6 +81812,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -76359,7 +81826,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "petitesannonces:7867182": {
@@ -76421,6 +81889,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -76430,7 +81902,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5887598": {
@@ -76492,6 +81965,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -76501,7 +81978,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8145030": {
@@ -76563,6 +82041,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -76572,7 +82054,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:4967969": {
@@ -76634,6 +82117,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -76645,7 +82132,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "petitesannonces:8305749": {
@@ -76707,6 +82195,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -76716,7 +82208,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8604117": {
@@ -76778,6 +82271,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -76787,7 +82284,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:1803197": {
@@ -76849,6 +82347,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -76859,7 +82361,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8478466": {
@@ -76921,6 +82424,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -76930,7 +82437,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8263470": {
@@ -76992,6 +82500,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -77001,7 +82513,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7930323": {
@@ -77019,11 +82532,11 @@ window.__LISTINGS__ = {
    "price_label": "9'900.- CHF",
    "length_m": "N/A",
    "width_m": "N/A",
-   "engine_type": "N/A",
+   "engine_type": "outboard",
    "engine_brand": "Honda",
-   "engine_model": "N/A",
-   "hp": "N/A",
-   "kw": "N/A",
+   "engine_model": "BF90 D",
+   "hp": 90.0,
+   "kw": 66.2,
    "fuel": "N/A",
    "hours": 1900,
    "sail_area_m2": "N/A",
@@ -77032,7 +82545,7 @@ window.__LISTINGS__ = {
    "trailer": "N/A",
    "mooring_included": "N/A",
    "condition": "N/A",
-   "licence_leman": "N/A",
+   "licence_leman": "yes (>10 CV)",
    "town": "Mies",
    "canton": "VD",
    "postcode": "1295",
@@ -77063,16 +82576,22 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
-    "lake": null,
+    "version": 2,
+    "bucket": "a_verifier",
+    "zone": "zone1",
+    "lake": "Lac Léman",
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 60,
+    "non_confirme": false
    }
   },
   "petitesannonces:8660845": {
@@ -77134,6 +82653,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -77143,7 +82666,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5565349": {
@@ -77205,6 +82729,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -77214,7 +82742,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8689283": {
@@ -77276,6 +82805,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -77285,7 +82818,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 58
+    "score": 58,
+    "non_confirme": false
    }
   },
   "petitesannonces:8490156": {
@@ -77347,6 +82881,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone1",
@@ -77356,7 +82894,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "postcode"
     ],
-    "score": 138
+    "score": 138,
+    "non_confirme": false
    }
   },
   "petitesannonces:8124229": {
@@ -77372,8 +82911,8 @@ window.__LISTINGS__ = {
    "year": 1982,
    "price_chf": 350,
    "price_label": "350.- CHF",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 5.7,
+   "width_m": 2.09,
    "engine_type": "none",
    "engine_brand": "N/A",
    "engine_model": "N/A",
@@ -77418,6 +82957,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -77425,9 +82968,10 @@ window.__LISTINGS__ = {
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "type"
+     "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6254288": {
@@ -77489,6 +83033,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -77498,7 +83046,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5302585": {
@@ -77560,16 +83109,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
-    "lake": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac Léman",
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 15,
+    "non_confirme": false
    }
   },
   "petitesannonces:8685100": {
@@ -77631,6 +83188,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -77640,7 +83201,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6947879": {
@@ -77702,6 +83264,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -77711,7 +83277,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6508500": {
@@ -77773,6 +83340,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -77782,7 +83353,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8084087": {
@@ -77844,6 +83416,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -77853,7 +83429,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8764238": {
@@ -77915,6 +83492,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -77924,7 +83505,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8699408": {
@@ -77942,11 +83524,11 @@ window.__LISTINGS__ = {
    "price_label": "10'000.- CHF",
    "length_m": "N/A",
    "width_m": "N/A",
-   "engine_type": "N/A",
+   "engine_type": "outboard",
    "engine_brand": "Honda",
-   "engine_model": "N/A",
-   "hp": "N/A",
-   "kw": "N/A",
+   "engine_model": "BF 8",
+   "hp": 8.0,
+   "kw": 5.9,
    "fuel": "N/A",
    "hours": 14,
    "sail_area_m2": "N/A",
@@ -77955,7 +83537,7 @@ window.__LISTINGS__ = {
    "trailer": "N/A",
    "mooring_included": "N/A",
    "condition": "N/A",
-   "licence_leman": "N/A",
+   "licence_leman": "no (≤10 CV)",
    "town": "Monthey",
    "canton": "VS",
    "postcode": "1870",
@@ -77986,6 +83568,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -77993,9 +83579,10 @@ window.__LISTINGS__ = {
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7636175": {
@@ -78057,6 +83644,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -78066,7 +83657,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8030144": {
@@ -78128,6 +83720,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -78137,7 +83733,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7492612": {
@@ -78199,16 +83796,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
-    "lake": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac Léman",
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 15,
+    "non_confirme": false
    }
   },
   "petitesannonces:5490359": {
@@ -78275,6 +83880,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -78286,7 +83895,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "petitesannonces:8463354": {
@@ -78348,6 +83958,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -78357,7 +83971,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:2826962": {
@@ -78419,6 +84034,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -78428,7 +84047,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6309413": {
@@ -78490,6 +84110,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -78499,7 +84123,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7849256": {
@@ -78561,6 +84186,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -78570,7 +84199,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8561194": {
@@ -78586,8 +84216,8 @@ window.__LISTINGS__ = {
    "year": 1977,
    "price_chf": 6000,
    "price_label": "6'000.- CHF",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 7.5,
+   "width_m": 2.5,
    "engine_type": "N/A",
    "engine_brand": "Yamaha",
    "engine_model": "N/A",
@@ -78632,6 +84262,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -78641,7 +84275,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:722780": {
@@ -78703,6 +84338,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -78712,7 +84351,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8718106": {
@@ -78774,6 +84414,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -78783,7 +84427,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8160198": {
@@ -78845,6 +84490,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -78854,7 +84503,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8588756": {
@@ -78916,6 +84566,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -78925,7 +84579,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5335744": {
@@ -78992,6 +84647,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79001,7 +84660,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8681717": {
@@ -79063,6 +84723,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79072,7 +84736,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8764350": {
@@ -79134,6 +84799,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79143,7 +84812,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7359026": {
@@ -79210,6 +84880,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79219,7 +84893,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7918298": {
@@ -79281,6 +84956,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79290,7 +84969,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8643143": {
@@ -79352,6 +85032,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79361,7 +85045,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5840040": {
@@ -79423,6 +85108,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79432,7 +85121,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5425472": {
@@ -79494,6 +85184,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79503,7 +85197,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5649005": {
@@ -79565,6 +85260,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79574,7 +85273,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8065478": {
@@ -79636,6 +85336,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79645,7 +85349,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8713815": {
@@ -79707,6 +85412,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79716,7 +85425,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5218541": {
@@ -79778,6 +85488,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79787,7 +85501,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6386265": {
@@ -79849,6 +85564,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79858,7 +85577,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8551996": {
@@ -79920,6 +85640,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -79929,7 +85653,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8669227": {
@@ -79991,6 +85716,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80000,7 +85729,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8331190": {
@@ -80062,6 +85792,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80071,7 +85805,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8794838": {
@@ -80133,6 +85868,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80142,7 +85881,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8754974": {
@@ -80204,6 +85944,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80213,7 +85957,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:2069004": {
@@ -80275,6 +86020,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80284,7 +86033,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:833422": {
@@ -80346,6 +86096,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80355,7 +86109,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7933122": {
@@ -80417,6 +86172,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80426,7 +86185,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6446483": {
@@ -80488,6 +86248,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80497,7 +86261,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5423456": {
@@ -80559,6 +86324,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80568,7 +86337,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8597340": {
@@ -80630,6 +86400,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80639,7 +86413,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8277679": {
@@ -80701,6 +86476,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80710,7 +86489,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8663381": {
@@ -80772,6 +86552,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80781,7 +86565,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:321956": {
@@ -80843,6 +86628,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80852,7 +86641,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8324316": {
@@ -80914,6 +86704,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80923,7 +86717,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6005068": {
@@ -80985,6 +86780,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -80994,7 +86793,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6005077": {
@@ -81056,6 +86856,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81065,7 +86869,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8528065": {
@@ -81127,6 +86932,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81136,7 +86945,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5547277": {
@@ -81198,6 +87008,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81207,7 +87021,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6422036": {
@@ -81269,6 +87084,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81278,7 +87097,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7189935": {
@@ -81340,6 +87160,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81349,7 +87173,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8128371": {
@@ -81411,6 +87236,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81420,7 +87249,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6636872": {
@@ -81482,6 +87312,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81491,7 +87325,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7189558": {
@@ -81553,6 +87388,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81562,7 +87401,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:4511426": {
@@ -81624,6 +87464,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81633,7 +87477,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8326582": {
@@ -81695,6 +87540,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81704,7 +87553,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8349501": {
@@ -81766,6 +87616,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81775,7 +87629,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8232111": {
@@ -81837,6 +87692,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81846,7 +87705,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8593513": {
@@ -81908,6 +87768,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81917,7 +87781,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:3869922": {
@@ -81979,6 +87844,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -81988,7 +87857,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7507159": {
@@ -82050,6 +87920,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82059,7 +87933,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8668056": {
@@ -82121,6 +87996,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82130,7 +88009,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8536533": {
@@ -82192,6 +88072,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82201,7 +88085,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7272485": {
@@ -82263,6 +88148,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82272,7 +88161,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8264943": {
@@ -82334,6 +88224,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82343,7 +88237,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7519850": {
@@ -82405,6 +88300,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82414,7 +88313,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6371148": {
@@ -82476,6 +88376,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82485,7 +88389,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5185217": {
@@ -82547,6 +88452,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82556,7 +88465,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8685495": {
@@ -82618,6 +88528,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82627,7 +88541,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:4242737": {
@@ -82689,6 +88604,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82698,7 +88617,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:751532": {
@@ -82760,6 +88680,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82769,7 +88693,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:2853409": {
@@ -82831,6 +88756,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82840,7 +88769,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8487552": {
@@ -82902,6 +88832,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82911,7 +88845,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8509738": {
@@ -82973,6 +88908,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -82982,7 +88921,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7494065": {
@@ -83044,6 +88984,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -83053,7 +88997,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5308688": {
@@ -83115,6 +89060,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -83124,7 +89073,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6372719": {
@@ -83186,6 +89136,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -83195,7 +89149,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8803000": {
@@ -83265,6 +89220,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -83275,7 +89234,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:1735349": {
@@ -83337,6 +89297,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -83347,7 +89311,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8438870": {
@@ -83409,6 +89374,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -83419,7 +89388,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7537722": {
@@ -83486,6 +89456,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -83496,7 +89470,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7537712": {
@@ -83558,6 +89533,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -83568,7 +89547,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6781869": {
@@ -83635,6 +89615,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -83645,7 +89629,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8460138": {
@@ -83707,6 +89692,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -83717,7 +89706,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8590101": {
@@ -83784,6 +89774,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -83794,7 +89788,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7430837": {
@@ -83856,6 +89851,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -83866,7 +89865,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7336567": {
@@ -83928,6 +89928,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -83938,7 +89942,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "description : « zodiac »"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:3888271": {
@@ -84000,6 +90005,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -84010,7 +90019,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7655391": {
@@ -84072,6 +90082,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -84082,7 +90096,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7927596": {
@@ -84098,8 +90113,8 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 1500,
    "price_label": "1'500.- CHF",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 3.08,
+   "width_m": 1.4,
    "engine_type": "N/A",
    "engine_brand": "N/A",
    "engine_model": "N/A",
@@ -84144,6 +90159,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -84154,7 +90173,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5766623": {
@@ -84216,6 +90236,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -84226,7 +90250,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6341199": {
@@ -84288,6 +90313,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -84298,7 +90327,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6486848": {
@@ -84360,6 +90390,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -84370,7 +90404,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5932706": {
@@ -84432,6 +90467,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -84442,7 +90481,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5756979": {
@@ -84504,6 +90544,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -84514,7 +90558,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7418742": {
@@ -84576,6 +90621,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -84586,7 +90635,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8806228": {
@@ -84653,6 +90703,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -84662,7 +90716,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:5560901": {
@@ -84724,16 +90779,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
-    "lake": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac Léman",
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 15,
+    "non_confirme": false
    }
   },
   "petitesannonces:8426734": {
@@ -84795,6 +90858,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -84804,7 +90871,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8064542": {
@@ -84866,6 +90934,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -84875,7 +90947,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8171951": {
@@ -84942,6 +91015,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -84951,7 +91028,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8451235": {
@@ -85013,6 +91091,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85022,7 +91104,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8103078": {
@@ -85084,6 +91167,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85093,7 +91180,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8096900": {
@@ -85155,6 +91243,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85164,7 +91256,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8745248": {
@@ -85180,8 +91273,8 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 0,
    "price_label": "0.- CHF",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 6.4,
+   "width_m": 2.0,
    "engine_type": "N/A",
    "engine_brand": "N/A",
    "engine_model": "N/A",
@@ -85226,6 +91319,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85235,7 +91332,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8140552": {
@@ -85297,6 +91395,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85306,7 +91408,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7958921": {
@@ -85368,6 +91471,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85377,7 +91484,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "category"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7971720": {
@@ -85439,6 +91547,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85448,7 +91560,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7971730": {
@@ -85510,6 +91623,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85519,7 +91636,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7971726": {
@@ -85581,6 +91699,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85590,7 +91712,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7492736": {
@@ -85652,6 +91775,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85661,7 +91788,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8001890": {
@@ -85728,6 +91856,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85737,7 +91869,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8001914": {
@@ -85799,6 +91932,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85808,7 +91945,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7986645": {
@@ -85870,6 +92008,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85879,7 +92021,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:6254294": {
@@ -85941,6 +92084,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -85950,7 +92097,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8724947": {
@@ -86012,6 +92160,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86021,7 +92173,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "aquaboat:x3-stock": {
@@ -86083,6 +92236,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86092,7 +92249,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "aquaboat:x5-stock": {
@@ -86154,6 +92312,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86163,7 +92325,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:733489": {
@@ -86225,6 +92388,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86234,7 +92401,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7404235": {
@@ -86296,6 +92464,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86305,7 +92477,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8806265": {
@@ -86367,6 +92540,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86376,7 +92553,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:745707": {
@@ -86443,6 +92621,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86452,7 +92634,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:756401": {
@@ -86514,6 +92697,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86523,7 +92710,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:756530": {
@@ -86585,6 +92773,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -86595,7 +92787,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:618702": {
@@ -86657,6 +92850,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86666,7 +92863,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:756408": {
@@ -86733,6 +92931,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86742,7 +92944,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:756394": {
@@ -86790,8 +92993,8 @@ window.__LISTINGS__ = {
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-02",
-   "status": "active",
-   "removed_on": "N/A",
+   "status": "removed",
+   "removed_on": "2026-12-02",
    "sent_in_digest": "N/A",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -86804,6 +93007,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86813,7 +93020,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "width_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bateau-de-sport": {
@@ -86880,6 +93088,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -86890,7 +93102,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "lakeboat:raritat-von-1959-schweizer-holzboot-inkl-anhanger": {
@@ -86952,6 +93165,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -86961,7 +93178,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8542742": {
@@ -87028,6 +93246,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -87037,7 +93259,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8527379": {
@@ -87104,6 +93327,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -87113,7 +93340,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:7543428": {
@@ -87180,6 +93408,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -87190,7 +93422,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8692683": {
@@ -87257,6 +93490,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -87267,7 +93504,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:756402": {
@@ -87329,6 +93567,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -87339,7 +93581,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:757051": {
@@ -87401,6 +93644,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -87410,7 +93657,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:756520": {
@@ -87472,6 +93720,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -87481,7 +93733,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:643129": {
@@ -87543,6 +93796,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -87552,7 +93809,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:756683": {
@@ -87614,6 +93872,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -87623,7 +93885,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:717092": {
@@ -87685,6 +93948,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -87694,7 +93961,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:756997": {
@@ -87756,6 +94024,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -87765,7 +94037,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:757476": {
@@ -87827,6 +94100,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -87836,7 +94113,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83024625": {
@@ -87898,6 +94176,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -87907,7 +94189,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84239184": {
@@ -87969,6 +94252,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -87978,7 +94265,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84238714": {
@@ -88040,6 +94328,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -88049,7 +94341,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84230468": {
@@ -88111,6 +94404,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -88120,7 +94417,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84227901": {
@@ -88186,6 +94484,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -88195,7 +94497,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84226782": {
@@ -88254,9 +94557,18 @@ window.__LISTINGS__ = {
      "price_chf": 400
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/mercury-schlauchboot-%2F-sportboot-%2F-beiboot-f%C3%BCr-3-personen-1335892102/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -88267,7 +94579,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84226473": {
@@ -88329,6 +94642,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -88338,7 +94655,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84220783": {
@@ -88400,6 +94718,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -88409,7 +94731,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83530159": {
@@ -88471,6 +94794,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -88481,7 +94808,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "anibis:1074183036": {
@@ -88501,9 +94829,9 @@ window.__LISTINGS__ = {
    "width_m": "N/A",
    "engine_type": "N/A",
    "engine_brand": "Honda",
-   "engine_model": "N/A",
-   "hp": "N/A",
-   "kw": "N/A",
+   "engine_model": "BF8",
+   "hp": 8.0,
+   "kw": 5.9,
    "fuel": "N/A",
    "hours": "N/A",
    "sail_area_m2": "N/A",
@@ -88512,7 +94840,7 @@ window.__LISTINGS__ = {
    "trailer": "yes",
    "mooring_included": "N/A",
    "condition": "N/A",
-   "licence_leman": "N/A",
+   "licence_leman": "no (≤10 CV)",
    "town": "Yvonand",
    "canton": "VD",
    "postcode": "1462",
@@ -88543,6 +94871,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -88552,7 +94884,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:684352": {
@@ -88618,6 +94951,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -88627,7 +94964,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:757805": {
@@ -88693,6 +95031,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -88702,7 +95044,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:757777": {
@@ -88764,6 +95107,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -88773,7 +95120,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84253576": {
@@ -88835,6 +95183,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -88844,7 +95196,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84252696": {
@@ -88906,6 +95259,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -88916,7 +95273,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54099862": {
@@ -88978,16 +95336,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "anibis:54336323": {
@@ -89049,6 +95415,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89058,7 +95428,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074185148": {
@@ -89120,6 +95491,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89129,7 +95504,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:464048": {
@@ -89191,6 +95567,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89200,7 +95580,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758005": {
@@ -89262,6 +95643,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89271,7 +95656,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:757906": {
@@ -89333,6 +95719,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89342,7 +95732,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:757963": {
@@ -89404,6 +95795,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89413,7 +95808,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:80508987": {
@@ -89476,19 +95872,32 @@ window.__LISTINGS__ = {
      "price_chf": 4500
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/fischerboot-%28howa-fario%29-1317745088/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:84263910": {
@@ -89504,8 +95913,8 @@ window.__LISTINGS__ = {
    "year": 1981,
    "price_chf": 1000,
    "price_label": "1 000.-",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 4.93,
+   "width_m": 1.98,
    "engine_type": "inboard",
    "engine_brand": "N/A",
    "engine_model": "N/A",
@@ -89551,9 +95960,18 @@ window.__LISTINGS__ = {
      "price_chf": 1000
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/invader-motorboot-mit-wakeboard-tower-1336072622/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89563,7 +95981,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754379": {
@@ -89625,6 +96044,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89634,7 +96057,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:661814": {
@@ -89682,8 +96106,8 @@ window.__LISTINGS__ = {
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-02",
-   "status": "active",
-   "removed_on": "N/A",
+   "status": "removed",
+   "removed_on": "2026-12-02",
    "sent_in_digest": "N/A",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -89696,6 +96120,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89705,7 +96133,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758156": {
@@ -89749,12 +96178,12 @@ window.__LISTINGS__ = {
    "seller_type": "dealer",
    "posted_date": "N/A",
    "photo_url": "https://static.b24.co/fotos/large/758156-8940950ba3364a64cd8f682d9c5d21dd-x-9907207-6f0f8d1560fbbd271d5410c04593c8d5.jpg",
-   "thumb_url": "https://static.b24.co/fotos/large/758156-8940950ba3364a64cd8f682d9c5d21dd-x-9907207-6f0f8d1560fbbd271d5410c04593c8d5.jpg",
+   "thumb_url": "https://static.b24.co/thumbs/xlarge/758156-1796112990.jpg",
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-01",
-   "status": "removed",
-   "removed_on": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
    "sent_in_digest": "N/A",
    "price_changed_on": "2026-12-01",
    "previous_price_chf": 13800,
@@ -89771,6 +96200,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89780,7 +96213,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755589": {
@@ -89842,6 +96276,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89851,7 +96289,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:670763": {
@@ -89917,6 +96356,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -89926,7 +96369,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8590083": {
@@ -89993,6 +96437,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -90003,7 +96451,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:695632": {
@@ -90051,8 +96500,8 @@ window.__LISTINGS__ = {
    "description_excerpt": "Il s'agit du texte dans la langue originale. Afficher la traduction Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
    "first_seen": "2026-11-22",
    "last_seen": "2026-12-02",
-   "status": "active",
-   "removed_on": "N/A",
+   "status": "removed",
+   "removed_on": "2026-12-02",
    "sent_in_digest": "N/A",
    "price_changed_on": "N/A",
    "previous_price_chf": "N/A",
@@ -90065,6 +96514,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90074,7 +96527,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:753686": {
@@ -90140,6 +96594,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90149,7 +96607,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:80964700": {
@@ -90211,6 +96670,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90220,7 +96683,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84298169": {
@@ -90282,6 +96746,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90291,7 +96759,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:80074781": {
@@ -90353,6 +96822,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90362,7 +96835,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81696719": {
@@ -90424,6 +96898,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90433,7 +96911,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074200641": {
@@ -90495,6 +96974,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90504,7 +96987,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074200648": {
@@ -90566,6 +97050,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90575,7 +97063,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074199728": {
@@ -90595,9 +97084,9 @@ window.__LISTINGS__ = {
    "width_m": "N/A",
    "engine_type": "N/A",
    "engine_brand": "Yamaha",
-   "engine_model": "N/A",
-   "hp": "N/A",
-   "kw": "N/A",
+   "engine_model": "YAMAHA F40",
+   "hp": 40.0,
+   "kw": 29.4,
    "fuel": "N/A",
    "hours": 3200,
    "sail_area_m2": "N/A",
@@ -90606,7 +97095,7 @@ window.__LISTINGS__ = {
    "trailer": "no",
    "mooring_included": "N/A",
    "condition": "fair",
-   "licence_leman": "N/A",
+   "licence_leman": "yes (>10 CV)",
    "town": "Pully",
    "canton": "VD",
    "postcode": "1009",
@@ -90637,6 +97126,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -90647,7 +97140,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074198364": {
@@ -90709,6 +97203,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90718,7 +97216,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:bateau-8cv-broom-scorpio-2": {
@@ -90780,6 +97279,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90789,7 +97292,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758372": {
@@ -90851,6 +97355,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90860,7 +97368,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758343": {
@@ -90922,6 +97431,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -90931,7 +97444,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758408": {
@@ -90993,6 +97507,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -91002,7 +97520,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758340": {
@@ -91064,6 +97583,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -91073,7 +97596,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8815359": {
@@ -91135,6 +97659,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -91144,7 +97672,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82101818": {
@@ -91211,16 +97740,24 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:82497839": {
@@ -91282,6 +97819,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-11-24",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -91292,7 +97833,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "description : « schlauchboot »"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83870798": {
@@ -91354,6 +97896,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-11-24",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -91363,7 +97909,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84333886": {
@@ -91425,6 +97972,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -91434,7 +97985,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84342453": {
@@ -91450,13 +98002,13 @@ window.__LISTINGS__ = {
    "year": 1989,
    "price_chf": 8900,
    "price_label": "8 900.-",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 5.8,
+   "width_m": 1.85,
    "engine_type": "N/A",
    "engine_brand": "Suzuki",
-   "engine_model": "N/A",
-   "hp": "N/A",
-   "kw": "N/A",
+   "engine_model": "DF8",
+   "hp": 8.0,
+   "kw": 5.9,
    "fuel": "N/A",
    "hours": "N/A",
    "sail_area_m2": "N/A",
@@ -91465,7 +98017,7 @@ window.__LISTINGS__ = {
    "trailer": "N/A",
    "mooring_included": "N/A",
    "condition": "N/A",
-   "licence_leman": "N/A",
+   "licence_leman": "no (≤10 CV)",
    "town": "Lachen SZ",
    "canton": "SZ",
    "postcode": "8853",
@@ -91493,9 +98045,18 @@ window.__LISTINGS__ = {
      "price_chf": 8900
     }
    ],
-   "also_listed": "N/A",
+   "also_listed": [
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/hensa-variant-580x185-fischerboot-1336502420/"
+    }
+   ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -91503,9 +98064,10 @@ window.__LISTINGS__ = {
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81052428": {
@@ -91567,6 +98129,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-11-12",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -91576,7 +98142,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82938415": {
@@ -91638,6 +98205,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-11-09",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -91647,7 +98218,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 88
+    "score": 88,
+    "non_confirme": false
    }
   },
   "tutti:84042532": {
@@ -91709,6 +98281,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-11-08",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -91718,7 +98294,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82201930": {
@@ -91780,6 +98357,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-11-01",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -91789,7 +98370,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:75006241": {
@@ -91851,6 +98433,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-10-31",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -91860,7 +98446,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83853843": {
@@ -91922,16 +98509,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-10-30",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:83168413": {
@@ -91993,6 +98588,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-10-30",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -92003,7 +98602,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:78400495": {
@@ -92065,6 +98665,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-10-30",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -92074,7 +98678,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83343018": {
@@ -92136,6 +98741,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-10-29",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -92145,7 +98754,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83816575": {
@@ -92207,16 +98817,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-10-27",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:82260478": {
@@ -92278,6 +98896,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-10-25",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -92287,7 +98909,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81092642": {
@@ -92349,6 +98972,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-10-25",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -92358,7 +98985,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83731651": {
@@ -92420,6 +99048,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-10-24",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -92429,7 +99061,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074149241": {
@@ -92491,6 +99124,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de anibis.ch), lu par ScanMarket le 2026-11-23",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -92500,7 +99137,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074145921": {
@@ -92562,6 +99200,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de anibis.ch), lu par ScanMarket le 2026-11-07",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -92571,7 +99213,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074145692": {
@@ -92633,16 +99276,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de anibis.ch), lu par ScanMarket le 2026-11-07",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
-    "lake": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac Léman",
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 15,
+    "non_confirme": false
    }
   },
   "anibis:54503270": {
@@ -92704,6 +99355,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de anibis.ch), lu par ScanMarket le 2026-11-04",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -92713,7 +99368,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073924851": {
@@ -92775,6 +99431,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de anibis.ch), lu par ScanMarket le 2026-10-30",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -92784,7 +99444,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074112836": {
@@ -92846,6 +99507,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de anibis.ch), lu par ScanMarket le 2026-10-29",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -92855,7 +99520,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074096180": {
@@ -92917,6 +99583,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de anibis.ch), lu par ScanMarket le 2026-10-25",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -92926,7 +99596,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755685": {
@@ -92992,6 +99663,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93001,7 +99676,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:757978": {
@@ -93063,6 +99739,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93072,7 +99752,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758539": {
@@ -93134,6 +99815,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93143,7 +99828,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:683832": {
@@ -93205,6 +99891,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93214,7 +99904,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:77603298": {
@@ -93276,6 +99967,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": true,
    "collecte": "ScanMarket (republication de tutti.ch), lu par ScanMarket le 2026-11-24",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93285,7 +99980,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84364282": {
@@ -93347,6 +100043,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93356,7 +100056,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84355610": {
@@ -93372,7 +100073,7 @@ window.__LISTINGS__ = {
    "year": "N/A",
    "price_chf": 1000,
    "price_label": "1 000.-",
-   "length_m": 2.25,
+   "length_m": 6.18,
    "width_m": 2.25,
    "engine_type": "outboard",
    "engine_brand": "Yamaha",
@@ -93419,10 +100120,18 @@ window.__LISTINGS__ = {
     {
      "source": "anibis",
      "url": "https://www.anibis.ch/fr/vi/1074212835"
+    },
+    {
+     "source": "ricardo",
+     "url": "https://www.ricardo.ch/de/a/voilier-borcherts-wanderer-4-%2B-yamaha-4-cv-projet-d%27hiver-1336556888/"
     }
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93432,7 +100141,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84383408": {
@@ -93494,6 +100204,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93503,7 +100217,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84378044": {
@@ -93565,6 +100280,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93574,7 +100293,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84365048": {
@@ -93640,6 +100360,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93649,7 +100373,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:77225733": {
@@ -93711,6 +100436,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93720,7 +100449,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:54263887": {
@@ -93782,6 +100512,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93791,7 +100525,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "lakeboat:voilier-colvic-ardleigh-ufo-31": {
@@ -93853,6 +100588,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93862,7 +100601,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758806": {
@@ -93924,6 +100664,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -93933,7 +100677,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755561": {
@@ -93995,6 +100740,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94004,7 +100753,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758916": {
@@ -94066,6 +100816,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94075,7 +100829,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758906": {
@@ -94137,6 +100892,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -94146,7 +100905,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 80
+    "score": 80,
+    "non_confirme": false
    }
   },
   "bateau24:758903": {
@@ -94208,6 +100968,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94217,7 +100981,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758894": {
@@ -94279,6 +101044,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94288,7 +101057,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758862": {
@@ -94350,6 +101120,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94359,7 +101133,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758818": {
@@ -94421,6 +101196,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94430,7 +101209,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758877": {
@@ -94492,6 +101272,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94501,7 +101285,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81393365": {
@@ -94563,6 +101348,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94572,7 +101361,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84266056": {
@@ -94634,6 +101424,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94643,7 +101437,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074219080": {
@@ -94705,6 +101500,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94714,7 +101513,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073813767": {
@@ -94730,8 +101530,8 @@ window.__LISTINGS__ = {
    "year": 2019,
    "price_chf": 8500,
    "price_label": "8 500.-",
-   "length_m": "N/A",
-   "width_m": "N/A",
+   "length_m": 5.3,
+   "width_m": 2.0,
    "engine_type": "N/A",
    "engine_brand": "N/A",
    "engine_model": "N/A",
@@ -94776,6 +101576,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -94783,11 +101587,10 @@ window.__LISTINGS__ = {
     "lake": "Lac Léman",
     "opportunite": false,
     "reasons": [
-     "engine_type",
-     "width_m",
-     "length_m"
+     "engine_type"
     ],
-    "score": 60
+    "score": 60,
+    "non_confirme": false
    }
   },
   "bateau24:759069": {
@@ -94849,6 +101652,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94858,7 +101665,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:730871": {
@@ -94920,6 +101728,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -94929,7 +101741,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754724": {
@@ -94991,6 +101804,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -95000,7 +101817,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:758714": {
@@ -95062,6 +101880,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -95071,7 +101893,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:741897": {
@@ -95133,6 +101956,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -95142,7 +101969,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:759000": {
@@ -95204,6 +102032,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -95213,7 +102045,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84418808": {
@@ -95275,6 +102108,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -95285,7 +102122,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "description : « bateau pneumatique »"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:81536396": {
@@ -95351,6 +102189,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -95360,7 +102202,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82286754": {
@@ -95422,6 +102265,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -95432,7 +102279,8 @@ window.__LISTINGS__ = {
      "hp",
      "width_m"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "anibis:1074224390": {
@@ -95494,6 +102342,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -95503,7 +102355,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "aquaboat:cobalt-253": {
@@ -95570,6 +102423,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -95579,7 +102436,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:534697": {
@@ -95641,6 +102499,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -95650,7 +102512,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84428428": {
@@ -95712,6 +102575,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -95721,7 +102588,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "category"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84423326": {
@@ -95783,6 +102651,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -95792,7 +102664,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84222708": {
@@ -95854,6 +102727,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "a_verifier",
@@ -95864,7 +102741,8 @@ window.__LISTINGS__ = {
      "width_m",
      "length_m"
     ],
-    "score": 20
+    "score": 20,
+    "non_confirme": false
    }
   },
   "bateau24:758613": {
@@ -95926,6 +102804,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -95935,7 +102817,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:742732": {
@@ -95997,6 +102880,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96006,7 +102893,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82920214": {
@@ -96068,16 +102956,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:84439821": {
@@ -96139,6 +103035,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96148,7 +103048,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:637887": {
@@ -96210,6 +103111,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96219,7 +103124,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:757698": {
@@ -96281,6 +103187,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96290,7 +103200,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:725078": {
@@ -96352,6 +103263,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96361,7 +103276,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:755832": {
@@ -96423,6 +103339,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96432,7 +103352,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:759796": {
@@ -96494,6 +103415,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96503,7 +103428,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84474308": {
@@ -96565,6 +103491,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "excluded",
@@ -96575,7 +103505,8 @@ window.__LISTINGS__ = {
      "pneumatique",
      "catégorie pneumatique / semi-rigide"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84457556": {
@@ -96637,6 +103568,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96646,7 +103581,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074237490": {
@@ -96708,6 +103644,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96717,7 +103657,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074233524": {
@@ -96779,6 +103720,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96788,7 +103733,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "petitesannonces:8824771": {
@@ -96850,6 +103796,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96859,7 +103809,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:543666": {
@@ -96921,6 +103872,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -96930,7 +103885,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:759894": {
@@ -96992,6 +103948,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -97001,7 +103961,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:759962": {
@@ -97063,6 +104024,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -97072,7 +104037,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:759940": {
@@ -97134,6 +104100,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -97143,7 +104113,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "price_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84489280": {
@@ -97205,6 +104176,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -97214,7 +104189,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84486680": {
@@ -97281,6 +104257,10 @@ window.__LISTINGS__ = {
    ],
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -97290,7 +104270,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84477678": {
@@ -97352,16 +104333,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "tutti:81593758": {
@@ -97427,6 +104416,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -97436,7 +104429,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 80
+    "score": 80,
+    "non_confirme": false
    }
   },
   "tutti:82662644": {
@@ -97502,6 +104496,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -97511,7 +104509,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074239585": {
@@ -97573,16 +104572,24 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
-    "version": null,
-    "bucket": "excluded",
-    "zone": null,
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
     "lake": null,
     "opportunite": false,
     "reasons": [
-     "implausible_unknown"
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
     ],
-    "score": 0
+    "score": 5,
+    "non_confirme": false
    }
   },
   "lakeboat:fischer-und-freizeitboot-swiss-cat-18-lehmann": {
@@ -97644,6 +104651,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": 2,
     "bucket": "zone2",
@@ -97653,7 +104664,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "default"
     ],
-    "score": 50
+    "score": 50,
+    "non_confirme": false
    }
   },
   "petitesannonces:8827037": {
@@ -97715,6 +104727,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -97724,7 +104740,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:754380": {
@@ -97786,6 +104803,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -97795,7 +104816,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:680038": {
@@ -97857,6 +104879,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -97866,7 +104892,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "bateau24:738288": {
@@ -97928,6 +104955,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": "N/A",
    "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -97937,7 +104968,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84510234": {
@@ -97999,6 +105031,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -98008,7 +105044,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:84501293": {
@@ -98070,6 +105107,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -98079,7 +105120,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "engine_type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:83066447": {
@@ -98141,6 +105183,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -98150,7 +105196,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "hp_out_of_range"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "tutti:82973864": {
@@ -98212,6 +105259,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (tutti.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -98221,7 +105272,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1074244510": {
@@ -98283,6 +105335,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -98292,7 +105348,8 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
    }
   },
   "anibis:1073885226": {
@@ -98354,6 +105411,10 @@ window.__LISTINGS__ = {
    "also_listed": "N/A",
    "via_scanmarket": false,
    "collecte": "direct (anibis.ch)",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
    "_filtre": {
     "version": null,
     "bucket": "excluded",
@@ -98363,7 +105424,6878 @@ window.__LISTINGS__ = {
     "reasons": [
      "type"
     ],
-    "score": 0
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "bateau24:377424": {
+   "id": "bateau24:377424",
+   "source": "bateau24",
+   "source_listing_id": "377424",
+   "url": "https://www.bateau24.ch/chfr/voiliers/widholms/widholms-beason-31/detail/377424/",
+   "title": "Widholms Beason 31",
+   "category": "sail",
+   "category_label": "Sailboats",
+   "brand": "Widholms",
+   "model": "Beason 31",
+   "year": 1980,
+   "price_chf": 19500,
+   "price_label": "CHF 19'500.-",
+   "length_m": 9.41,
+   "width_m": 3.2,
+   "engine_type": "inboard",
+   "engine_brand": "N/A",
+   "engine_model": "Lombardi LDW 1003 M",
+   "hp": 28.0,
+   "kw": 21.0,
+   "fuel": "Diesel",
+   "hours": 620,
+   "sail_area_m2": "N/A",
+   "berths": 6,
+   "material": "Polyester/Fibre de verre",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "bon état",
+   "licence_leman": "yes (>10 CV)",
+   "town": "Potalban",
+   "canton": "NE",
+   "postcode": "N/A",
+   "region": "Lac de Neuchâtel",
+   "lat": 46.8978306,
+   "lon": 6.840984,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 114,
+   "distance_method": "osrm",
+   "seller_type": "private",
+   "posted_date": "N/A",
+   "photo_url": "https://static.b24.co/fotos/large/377424-91aa5640efb64bdb353f68bdf3e5c0f4-x-4527061-77fa3719ca373496ed0fb4cf21e17399.jpg",
+   "thumb_url": "https://static.b24.co/thumbs/xlarge/377424-1777371234.jpg",
+   "description_excerpt": "Il s'agit du texte dans la langue originale. La traduction automatique n'est malheureusement pas disponible pour ce texte. (max. 2100 caractères) Un instant, s'il vous plaît, nous traduisons le texte pour vous.",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 19500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": "N/A",
+   "collecte": "N/A",
+   "sm_scraped": "N/A",
+   "confirmation": "N/A",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "type"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1337357002": {
+   "id": "ricardo:1337357002",
+   "source": "ricardo",
+   "source_listing_id": "1337357002",
+   "url": "https://www.ricardo.ch/de/a/barca-prosperi-gandria-collaudata-1337357002/",
+   "title": "Barca Prosperi Gandria collaudata",
+   "category": "other",
+   "category_label": "Other",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 5500,
+   "price_label": "CHF 5’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Gentilino",
+   "canton": "TI",
+   "postcode": "6925",
+   "region": "N/A",
+   "lat": 45.991423,
+   "lon": 8.9320613,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 372,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-12-02",
+   "photo_url": "https://img.ricardostatic.ch/images/37f38547-490c-4dea-bff5-450cf6f4601a/t_600/barca-prosperi-gandria-collaudata",
+   "thumb_url": "https://img.ricardostatic.ch/images/37f38547-490c-4dea-bff5-450cf6f4601a/t_600/barca-prosperi-gandria-collaudata",
+   "description_excerpt": "Neu",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 5500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-12-02 ; offre jusqu’au 2026-12-30 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-12-02",
+   "confirmation": "frais",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "category"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1337343314": {
+   "id": "ricardo:1337343314",
+   "source": "ricardo",
+   "source_listing_id": "1337343314",
+   "url": "https://www.ricardo.ch/de/a/motorboot-cranchi-15-runner-%286ps-mit-bodenseezulassung%29-1337343314/",
+   "title": "Motorboot Cranchi 15 Runner (6PS mit Bodenseezulassung)",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Cranchi",
+   "model": "15",
+   "year": "N/A",
+   "price_chf": 8500,
+   "price_label": "CHF 8’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": 6.0,
+   "kw": 4.4,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Winterthur",
+   "canton": "ZH",
+   "postcode": "8400",
+   "region": "N/A",
+   "lat": 47.5004791,
+   "lon": 8.7277704,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 300,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-12-01",
+   "photo_url": "https://img.ricardostatic.ch/images/e83be2d1-76dd-4823-9e7f-4d02924202d3/t_600/motorboot-cranchi-15-runner-6ps-mit-bodenseezulassung",
+   "thumb_url": "https://img.ricardostatic.ch/images/e83be2d1-76dd-4823-9e7f-4d02924202d3/t_600/motorboot-cranchi-15-runner-6ps-mit-bodenseezulassung",
+   "description_excerpt": "Akzeptabel | Marke: Cranchi",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 8500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-12-01 ; offre jusqu’au 2027-03-01 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-12-01",
+   "confirmation": "frais",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1337195970": {
+   "id": "ricardo:1337195970",
+   "source": "ricardo",
+   "source_listing_id": "1337195970",
+   "url": "https://www.ricardo.ch/de/a/pedalo-1337195970/",
+   "title": "Pedalo",
+   "category": "small",
+   "category_label": "Dinghies, rowing & small boats",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 1500,
+   "price_label": "CHF 1’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Faoug",
+   "canton": "BE",
+   "postcode": "1595",
+   "region": "N/A",
+   "lat": 46.9046812,
+   "lon": 7.0757439,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 126,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-30",
+   "photo_url": "https://img.ricardostatic.ch/images/789dfdc8-408c-48a8-8f34-895a2552333f/t_600/pedalo",
+   "thumb_url": "https://img.ricardostatic.ch/images/789dfdc8-408c-48a8-8f34-895a2552333f/t_600/pedalo",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 1500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-30 ; offre jusqu’au 2026-12-07 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-30",
+   "confirmation": "frais",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "type"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1335213964": {
+   "id": "ricardo:1335213964",
+   "source": "ricardo",
+   "source_listing_id": "1335213964",
+   "url": "https://www.ricardo.ch/de/a/boot-runa-gassmann-8ps-1335213964/",
+   "title": "Boot Runa Gassmann 8ps",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 8500,
+   "price_label": "CHF 8’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": 8.0,
+   "kw": 5.9,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Raron",
+   "canton": "VS",
+   "postcode": "3942",
+   "region": "N/A",
+   "lat": 46.3118998,
+   "lon": 7.7893504,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 197,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-10",
+   "photo_url": "https://img.ricardostatic.ch/images/a2d3dcb0-bbe7-4bf1-9821-ac79eb4d0a0d/t_600/boot-runa-gassmann-8ps",
+   "thumb_url": "https://img.ricardostatic.ch/images/a2d3dcb0-bbe7-4bf1-9821-ac79eb4d0a0d/t_600/boot-runa-gassmann-8ps",
+   "description_excerpt": "Akzeptabel | Marke: Bootswerft Gassmann Ag",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 8500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-29 ; offre jusqu’au 2026-12-08 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-29",
+   "confirmation": "frais",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1336878784": {
+   "id": "ricardo:1336878784",
+   "source": "ricardo",
+   "source_listing_id": "1336878784",
+   "url": "https://www.ricardo.ch/de/a/bayliner-mit-fly-und-6-schlafpl%C3%A4tzen-1336878784/",
+   "title": "Bayliner mit Fly und 6 Schlafplätzen",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Bayliner",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 25900,
+   "price_label": "CHF 25’900 (enchère en cours)",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": 6,
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Rheinfelden",
+   "canton": "AG",
+   "postcode": "4310",
+   "region": "N/A",
+   "lat": 47.5522058,
+   "lon": 7.790917,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 244,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-27",
+   "photo_url": "https://img.ricardostatic.ch/images/4cbd1eed-a328-4bdc-a787-351f35a5cffd/t_600/bayliner-mit-fly-und-6-schlafplaetzen",
+   "thumb_url": "https://img.ricardostatic.ch/images/4cbd1eed-a328-4bdc-a787-351f35a5cffd/t_600/bayliner-mit-fly-und-6-schlafplaetzen",
+   "description_excerpt": "Akzeptabel | Marke: Bayliner",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 25900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-27 ; enchère jusqu’au 2026-12-04 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-27",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1332433934": {
+   "id": "ricardo:1332433934",
+   "source": "ricardo",
+   "source_listing_id": "1332433934",
+   "url": "https://www.ricardo.ch/de/a/st%C3%A4mpfli-a-super-vent-blanc-fischerboot-1332433934/",
+   "title": "Stämpfli A Super vent blanc Fischerboot",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Stampfli",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 11000,
+   "price_label": "CHF 11’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Hasliberg Reuti",
+   "canton": "BE",
+   "postcode": "6086",
+   "region": "N/A",
+   "lat": 46.7327562,
+   "lon": 8.2088542,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 251,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-14",
+   "photo_url": "https://img.ricardostatic.ch/images/6d6a71e9-e43c-4924-9abe-3a064e55fb99/t_600/staempfli-a-super-vent-blanc-fischerboot",
+   "thumb_url": "https://img.ricardostatic.ch/images/6d6a71e9-e43c-4924-9abe-3a064e55fb99/t_600/staempfli-a-super-vent-blanc-fischerboot",
+   "description_excerpt": "Akzeptabel | Marke: Staempfli",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 11000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-26 ; offre jusqu’au 2027-01-12 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-26",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1336708186": {
+   "id": "ricardo:1336708186",
+   "source": "ricardo",
+   "source_listing_id": "1336708186",
+   "url": "https://www.ricardo.ch/de/a/bateau-gonflable-intex-excursion-4-%2B-2-gilets-de-sauvetage-1336708186/",
+   "title": "Bateau gonflable INTEX Excursion 4 + 2 gilets de sauvetage",
+   "category": "inflatable",
+   "category_label": "Inflatables & RIBs",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 150,
+   "price_label": "CHF 150",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Lausanne",
+   "canton": "VD",
+   "postcode": "1018",
+   "region": "N/A",
+   "lat": 46.5353395,
+   "lon": 6.6297937,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 68,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-25",
+   "photo_url": "https://img.ricardostatic.ch/images/b96962f6-c7e7-4608-ab3e-7f5fb6d591bb/t_600/bateau-gonflable-intex-excursion-4-2-gilets-de-sauvetage",
+   "thumb_url": "https://img.ricardostatic.ch/images/b96962f6-c7e7-4608-ab3e-7f5fb6d591bb/t_600/bateau-gonflable-intex-excursion-4-2-gilets-de-sauvetage",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 150
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-25 ; offre jusqu’au 2026-12-23 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-25",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "catégorie pneumatique / semi-rigide"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1334917230": {
+   "id": "ricardo:1334917230",
+   "source": "ricardo",
+   "source_listing_id": "1334917230",
+   "url": "https://www.ricardo.ch/de/a/motorboot-bella-561-ht-mit-2021-suzuki-80ps-1334917230/",
+   "title": "Motorboot Bella 561 HT mit 2021 Suzuki 80PS",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": 2021,
+   "price_chf": 14900,
+   "price_label": "CHF 14’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Suzuki",
+   "engine_model": "N/A",
+   "hp": 80.0,
+   "kw": 58.8,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "yes (>10 CV)",
+   "town": "Basel",
+   "canton": "BS",
+   "postcode": "4052",
+   "region": "N/A",
+   "lat": 47.5497059,
+   "lon": 7.6078898,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 250,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-08",
+   "photo_url": "https://img.ricardostatic.ch/images/35a18281-e5cd-40cc-b5fc-5a8d49607494/t_600/motorboot-bella-561-ht-mit-2021-suzuki-80ps",
+   "thumb_url": "https://img.ricardostatic.ch/images/35a18281-e5cd-40cc-b5fc-5a8d49607494/t_600/motorboot-bella-561-ht-mit-2021-suzuki-80ps",
+   "description_excerpt": "Akzeptabel | Marke: Bella",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 14900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-02-06 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "a_verifier",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "width_m",
+     "length_m"
+    ],
+    "score": 20,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1323628272": {
+   "id": "ricardo:1323628272",
+   "source": "ricardo",
+   "source_listing_id": "1323628272",
+   "url": "https://www.ricardo.ch/de/a/wellcraft-scarab-excel-28-offshore-1323628272/",
+   "title": "WELLCRAFT SCARAB EXCEL 28 OFFSHORE",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Wellcraft",
+   "model": "Scarab",
+   "year": "N/A",
+   "price_chf": 19900,
+   "price_label": "CHF 19’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Avenches",
+   "canton": "VD",
+   "postcode": "1580",
+   "region": "N/A",
+   "lat": 46.8800557,
+   "lon": 7.0401814,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 122,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-07-04",
+   "photo_url": "https://img.ricardostatic.ch/images/5bdb7cab-7ff2-4fbb-885e-824d76f3bdf4/t_600/wellcraft-scarab-excel-28-offshore",
+   "thumb_url": "https://img.ricardostatic.ch/images/5bdb7cab-7ff2-4fbb-885e-824d76f3bdf4/t_600/wellcraft-scarab-excel-28-offshore",
+   "description_excerpt": "Akzeptabel | Marke: Wellcraft",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 19900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-02-14 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1329698010": {
+   "id": "ricardo:1329698010",
+   "source": "ricardo",
+   "source_listing_id": "1329698010",
+   "url": "https://www.ricardo.ch/de/a/motorboot-fairline-sun-fury-1329698010/",
+   "title": "Motorboot Fairline Sun Fury",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 17499,
+   "price_label": "CHF 17’499",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Farnern",
+   "canton": "BE",
+   "postcode": "4539",
+   "region": "N/A",
+   "lat": 47.2674009,
+   "lon": 7.6229041,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 203,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-15",
+   "photo_url": "https://img.ricardostatic.ch/images/1eb2e841-0b97-4cc6-8bde-dd87f4dbfa45/t_600/motorboot-fairline-sun-fury",
+   "thumb_url": "https://img.ricardostatic.ch/images/1eb2e841-0b97-4cc6-8bde-dd87f4dbfa45/t_600/motorboot-fairline-sun-fury",
+   "description_excerpt": "Akzeptabel | Marke: Fairline",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 17499
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-14 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1329335220": {
+   "id": "ricardo:1329335220",
+   "source": "ricardo",
+   "source_listing_id": "1329335220",
+   "url": "https://www.ricardo.ch/de/a/sport-boot%2C-correct-craft%2C-ski-nautique%2C-gepflegt-1329335220/",
+   "title": "Sport Boot, Correct Craft, Ski Nautique, gepflegt",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 11800,
+   "price_label": "CHF 11’800",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Männedorf",
+   "canton": "ZH",
+   "postcode": "8708",
+   "region": "N/A",
+   "lat": 47.2542772,
+   "lon": 8.6949185,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 313,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-11",
+   "photo_url": "https://img.ricardostatic.ch/images/c752892a-ce5b-4e02-bb94-e7bbc1d4395e/t_600/sport-boot-correct-craft-ski-nautique-gepflegt",
+   "thumb_url": "https://img.ricardostatic.ch/images/c752892a-ce5b-4e02-bb94-e7bbc1d4395e/t_600/sport-boot-correct-craft-ski-nautique-gepflegt",
+   "description_excerpt": "Akzeptabel | Marke: Correct Craft",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 11800
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-10 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "ski-boat in-bord"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1303101380": {
+   "id": "ricardo:1303101380",
+   "source": "ricardo",
+   "source_listing_id": "1303101380",
+   "url": "https://www.ricardo.ch/de/a/motorboot-powerquest-spectra-222-xl-1303101380/",
+   "title": "Motorboot Powerquest Spectra 222 XL",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 14999,
+   "price_label": "CHF 14’999",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Ersigen",
+   "canton": "BE",
+   "postcode": "3423",
+   "region": "N/A",
+   "lat": 47.0939502,
+   "lon": 7.6003577,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 179,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2025-11-09",
+   "photo_url": "https://img.ricardostatic.ch/images/46a342d1-c4a9-4c29-9682-658894408fc0/t_600/motorboot-powerquest-spectra-222-xl",
+   "thumb_url": "https://img.ricardostatic.ch/images/46a342d1-c4a9-4c29-9682-658894408fc0/t_600/motorboot-powerquest-spectra-222-xl",
+   "description_excerpt": "Akzeptabel | Marke: Powerquest",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 14999
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-03 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1329165038": {
+   "id": "ricardo:1329165038",
+   "source": "ricardo",
+   "source_listing_id": "1329165038",
+   "url": "https://www.ricardo.ch/de/a/motorboot-chris-craft-continental-28-weiss-guter-zustand-1329165038/",
+   "title": "Motorboot Chris-Craft Continental 28 weiss guter Zustand",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 25000,
+   "price_label": "CHF 25’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "good",
+   "licence_leman": "N/A",
+   "town": "St. Gallen",
+   "canton": "SG",
+   "postcode": "9010",
+   "region": "N/A",
+   "lat": 47.4390938,
+   "lon": 9.3773757,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 361,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-09",
+   "photo_url": "https://img.ricardostatic.ch/images/fcd688be-e682-40a9-b67e-53cfedf8e512/t_600/motorboot-chris-craft-continental-28-weiss-guter-zustand",
+   "thumb_url": "https://img.ricardostatic.ch/images/fcd688be-e682-40a9-b67e-53cfedf8e512/t_600/motorboot-chris-craft-continental-28-weiss-guter-zustand",
+   "description_excerpt": "Akzeptabel | Marke: Chris Craft",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 25000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-08 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1325769056": {
+   "id": "ricardo:1325769056",
+   "source": "ricardo",
+   "source_listing_id": "1325769056",
+   "url": "https://www.ricardo.ch/de/a/motorboot-windy-7500-inkl.-trailer-1325769056/",
+   "title": "Motorboot Windy 7500 inkl. Trailer",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 12500,
+   "price_label": "CHF 12’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "yes",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Wiedlisbach",
+   "canton": "BE",
+   "postcode": "4537",
+   "region": "N/A",
+   "lat": 47.2508849,
+   "lon": 7.6462137,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 197,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-08-01",
+   "photo_url": "https://img.ricardostatic.ch/images/57d271ef-91b7-4771-820f-97cc111cbaac/t_600/motorboot-windy-7500-inkl-trailer",
+   "thumb_url": "https://img.ricardostatic.ch/images/57d271ef-91b7-4771-820f-97cc111cbaac/t_600/motorboot-windy-7500-inkl-trailer",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 12500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-27 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1321922538": {
+   "id": "ricardo:1321922538",
+   "source": "ricardo",
+   "source_listing_id": "1321922538",
+   "url": "https://www.ricardo.ch/de/a/motorboot-idea-marine-53-neuwertig-%282022%29-frisch-ab-mfk-1321922538/",
+   "title": "Motorboot IDEA Marine 53 neuwertig (2022) frisch ab MFK",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": 2022,
+   "price_chf": 17900,
+   "price_label": "CHF 17’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Brunnen",
+   "canton": "SZ",
+   "postcode": "6440",
+   "region": "N/A",
+   "lat": 46.9940439,
+   "lon": 8.6054085,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 306,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-06-12",
+   "photo_url": "https://img.ricardostatic.ch/images/2e1e1a8e-5547-425c-84d5-377a0385081d/t_600/motorboot-idea-marine-53-neuwertig-(2022)-frisch-ab-mfk",
+   "thumb_url": "https://img.ricardostatic.ch/images/2e1e1a8e-5547-425c-84d5-377a0385081d/t_600/motorboot-idea-marine-53-neuwertig-(2022)-frisch-ab-mfk",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 17900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-28 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1329300848": {
+   "id": "ricardo:1329300848",
+   "source": "ricardo",
+   "source_listing_id": "1329300848",
+   "url": "https://www.ricardo.ch/de/a/motorboot-cramar-stampy-zum-aufbereiten-1329300848/",
+   "title": "Motorboot Cramar Stampy zum Aufbereiten",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 2900,
+   "price_label": "CHF 2’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Adliswil",
+   "canton": "ZH",
+   "postcode": "8134",
+   "region": "N/A",
+   "lat": 47.3098702,
+   "lon": 8.5266189,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 287,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-10",
+   "photo_url": "https://img.ricardostatic.ch/images/eca76cfe-b30c-403a-b898-d34524541426/t_600/motorboot-cramar-stampy-zum-aufbereiten",
+   "thumb_url": "https://img.ricardostatic.ch/images/eca76cfe-b30c-403a-b898-d34524541426/t_600/motorboot-cramar-stampy-zum-aufbereiten",
+   "description_excerpt": "Marke: Cramar",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 2900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-19 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1328229086": {
+   "id": "ricardo:1328229086",
+   "source": "ricardo",
+   "source_listing_id": "1328229086",
+   "url": "https://www.ricardo.ch/de/a/boot-mit-motor-yamaha-4.4-kw-%286ps%29-gfk-5.8m-l-x-1.55m-b-1328229086/",
+   "title": "Boot mit Motor Yamaha 4.4 KW (6PS) GFK 5.8m L x 1.55m B",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 3000,
+   "price_label": "CHF 3’000",
+   "length_m": 5.8,
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Yamaha",
+   "engine_model": "N/A",
+   "hp": 6.0,
+   "kw": 4.4,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "polyester/GRP",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Illighausen",
+   "canton": "TG",
+   "postcode": "8574",
+   "region": "N/A",
+   "lat": 47.6038963,
+   "lon": 9.2085616,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 347,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-08-29",
+   "photo_url": "https://img.ricardostatic.ch/images/6c786326-cf4e-4667-a84a-785ad1c03280/t_600/boot-mit-motor-yamaha-44-kw-(6ps)-gfk-58m-l-x-155m-b",
+   "thumb_url": "https://img.ricardostatic.ch/images/6c786326-cf4e-4667-a84a-785ad1c03280/t_600/boot-mit-motor-yamaha-44-kw-(6ps)-gfk-58m-l-x-155m-b",
+   "description_excerpt": "Akzeptabel | Marke: Yamaha",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 3000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-08 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1320388754": {
+   "id": "ricardo:1320388754",
+   "source": "ricardo",
+   "source_listing_id": "1320388754",
+   "url": "https://www.ricardo.ch/de/a/motorboot-b%C3%A9n%C3%A9teau-antares-580-1320388754/",
+   "title": "Motorboot Bénéteau Antares 580",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Beneteau",
+   "model": "Antares 580",
+   "year": "N/A",
+   "price_chf": 24900,
+   "price_label": "CHF 24’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Seengen",
+   "canton": "AG",
+   "postcode": "5707",
+   "region": "N/A",
+   "lat": 47.3253329,
+   "lon": 8.2077041,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 250,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-05-25",
+   "photo_url": "https://img.ricardostatic.ch/images/b76209ac-8890-4973-9e59-5de4bcf781a5/t_600/motorboot-beneteau-antares-580",
+   "thumb_url": "https://img.ricardostatic.ch/images/b76209ac-8890-4973-9e59-5de4bcf781a5/t_600/motorboot-beneteau-antares-580",
+   "description_excerpt": "Akzeptabel | Marke: Bénéteau",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 24900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-02-13 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1335754334": {
+   "id": "ricardo:1335754334",
+   "source": "ricardo",
+   "source_listing_id": "1335754334",
+   "url": "https://www.ricardo.ch/de/a/castoldi-jetboot-%C2%ABolivia%C2%BB-%E2%80%93-mfk-08.2026-6-personen-1335754334/",
+   "title": "Castoldi Jetboot «Olivia» – MFK 08.2026 - 6 Personen",
+   "category": "other",
+   "category_label": "Other",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": 2026,
+   "price_chf": 11900,
+   "price_label": "CHF 11’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Ins",
+   "canton": "BE",
+   "postcode": "3232",
+   "region": "N/A",
+   "lat": 47.004847,
+   "lon": 7.1047619,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 139,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-15",
+   "photo_url": "https://img.ricardostatic.ch/images/1fd02da4-4460-4592-b564-c692d49fb4e1/t_600/castoldi-jetboot-olivia-mfk-08-2026-6-personen",
+   "thumb_url": "https://img.ricardostatic.ch/images/1fd02da4-4460-4592-b564-c692d49fb4e1/t_600/castoldi-jetboot-olivia-mfk-08-2026-6-personen",
+   "description_excerpt": "Akzeptabel | Marke: Castoldi",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 11900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-02-13 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "category"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1332516000": {
+   "id": "ricardo:1332516000",
+   "source": "ricardo",
+   "source_listing_id": "1332516000",
+   "url": "https://www.ricardo.ch/de/a/motorboot-1332516000/",
+   "title": "Motorboot",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 2500,
+   "price_label": "CHF 2’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Rümlang",
+   "canton": "ZH",
+   "postcode": "8153",
+   "region": "N/A",
+   "lat": 47.4496039,
+   "lon": 8.5291357,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 281,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-15",
+   "photo_url": "https://img.ricardostatic.ch/images/9acdab64-cb7f-48e9-b7bd-180cfd05764e/t_600/motorboot",
+   "thumb_url": "https://img.ricardostatic.ch/images/9acdab64-cb7f-48e9-b7bd-180cfd05764e/t_600/motorboot",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 2500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-18 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1335490218": {
+   "id": "ricardo:1335490218",
+   "source": "ricardo",
+   "source_listing_id": "1335490218",
+   "url": "https://www.ricardo.ch/de/a/bateau-%C3%A0-moteur-molinari-510-v-moteur-honda-45cv-1335490218/",
+   "title": "Bateau à moteur Molinari 510 V - Moteur Honda 45cv",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 5900,
+   "price_label": "CHF 5’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Honda",
+   "engine_model": "N/A",
+   "hp": 45.0,
+   "kw": 33.1,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "yes (>10 CV)",
+   "town": "LA NEUVEVILLE",
+   "canton": "BE",
+   "postcode": "2520",
+   "region": "N/A",
+   "lat": 47.0663278,
+   "lon": 7.0971694,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 141,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-13",
+   "photo_url": "https://img.ricardostatic.ch/images/74a1fb60-a71d-4504-9512-745ed786d88d/t_600/bateau-a-moteur-molinari-510-v-moteur-honda-45cv",
+   "thumb_url": "https://img.ricardostatic.ch/images/74a1fb60-a71d-4504-9512-745ed786d88d/t_600/bateau-a-moteur-molinari-510-v-moteur-honda-45cv",
+   "description_excerpt": "Akzeptabel | Marke: Honda",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 5900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-11 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "a_verifier",
+    "zone": "zone1",
+    "lake": "Lac de Bienne",
+    "opportunite": false,
+    "reasons": [
+     "width_m",
+     "length_m"
+    ],
+    "score": 60,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1332261156": {
+   "id": "ricardo:1332261156",
+   "source": "ricardo",
+   "source_listing_id": "1332261156",
+   "url": "https://www.ricardo.ch/de/a/lamberti-yama-20.5-konsolenboot-inklusive-ohlmeier-trailer-1332261156/",
+   "title": "Lamberti Yama 20.5 Konsolenboot inklusive Ohlmeier Trailer",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Quicksilver",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 12500,
+   "price_label": "CHF 12’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "yes",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Merlischachen",
+   "canton": "SZ",
+   "postcode": "6402",
+   "region": "N/A",
+   "lat": 47.0655534,
+   "lon": 8.4071994,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 275,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-12",
+   "photo_url": "https://img.ricardostatic.ch/images/bcfb0af3-1884-4084-a309-24f0707ec841/t_600/lamberti-yama-205-konsolenboot-inklusive-ohlmeier-trailer",
+   "thumb_url": "https://img.ricardostatic.ch/images/bcfb0af3-1884-4084-a309-24f0707ec841/t_600/lamberti-yama-205-konsolenboot-inklusive-ohlmeier-trailer",
+   "description_excerpt": "Akzeptabel | Marke: Quicksilver",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 12500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-02-07 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1335334736": {
+   "id": "ricardo:1335334736",
+   "source": "ricardo",
+   "source_listing_id": "1335334736",
+   "url": "https://www.ricardo.ch/de/a/motorboot-spiboot-taifun-familiale-inkl.-anh%C3%A4nger-1335334736/",
+   "title": "Motorboot Spiboot Taifun Familiale inkl. Anhänger",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 5400,
+   "price_label": "CHF 5’400",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "yes",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Wolfwil",
+   "canton": "SO",
+   "postcode": "4628",
+   "region": "N/A",
+   "lat": 47.2695707,
+   "lon": 7.8055056,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 210,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-11",
+   "photo_url": "https://img.ricardostatic.ch/images/a3c0da59-c2a4-415e-82d3-5e74e53a6179/t_600/motorboot-spiboot-taifun-familiale-inkl-anhaenger",
+   "thumb_url": "https://img.ricardostatic.ch/images/a3c0da59-c2a4-415e-82d3-5e74e53a6179/t_600/motorboot-spiboot-taifun-familiale-inkl-anhaenger",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 5400
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-02-09 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1307578208": {
+   "id": "ricardo:1307578208",
+   "source": "ricardo",
+   "source_listing_id": "1307578208",
+   "url": "https://www.ricardo.ch/de/a/imperial-sport-kabinenboot-.-eintausch-m%C3%B6glich-1307578208/",
+   "title": "IMPERIAL SPORT KABINENBOOT . Eintausch möglich",
+   "category": "motor",
+   "category_label": "Motorboats (cabin)",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 9900,
+   "price_label": "CHF 9’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Avenches",
+   "canton": "VD",
+   "postcode": "1580",
+   "region": "N/A",
+   "lat": 46.8800557,
+   "lon": 7.0401814,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 122,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-01-02",
+   "photo_url": "https://img.ricardostatic.ch/images/49673e3a-bf82-4d33-99e1-baf88562b4f6/t_600/imperial-sport-kabinenboot--eintausch-moeglich",
+   "thumb_url": "https://img.ricardostatic.ch/images/49673e3a-bf82-4d33-99e1-baf88562b4f6/t_600/imperial-sport-kabinenboot--eintausch-moeglich",
+   "description_excerpt": "Akzeptabel | Marke: Imperial",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 9900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-01-26 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac de Morat",
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 15,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1329335724": {
+   "id": "ricardo:1329335724",
+   "source": "ricardo",
+   "source_listing_id": "1329335724",
+   "url": "https://www.ricardo.ch/de/a/motorboot-8ps-ohne-pr%C3%BCfung-fahren-1329335724/",
+   "title": "MOTORBOOT 8PS OHNE PRÜFUNG FAHREN",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 1999,
+   "price_label": "CHF 1’999",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": 8.0,
+   "kw": 5.9,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Avenches",
+   "canton": "VD",
+   "postcode": "1580",
+   "region": "N/A",
+   "lat": 46.8800557,
+   "lon": 7.0401814,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 122,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-11",
+   "photo_url": "https://img.ricardostatic.ch/images/d213b4fb-bba3-45ed-a616-e58c1d3c29ea/t_600/motorboot-8ps-ohne-pruefung-fahren",
+   "thumb_url": "https://img.ricardostatic.ch/images/d213b4fb-bba3-45ed-a616-e58c1d3c29ea/t_600/motorboot-8ps-ohne-pruefung-fahren",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 1999
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-10 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1307579642": {
+   "id": "ricardo:1307579642",
+   "source": "ricardo",
+   "source_listing_id": "1307579642",
+   "url": "https://www.ricardo.ch/de/a/windy-22-sport-eintausch-pw-boote-1307579642/",
+   "title": "WINDY 22 SPORT - EINTAUSCH PW BOOTE",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 7999,
+   "price_label": "CHF 7’999",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Avenches",
+   "canton": "VD",
+   "postcode": "1580",
+   "region": "N/A",
+   "lat": 46.8800557,
+   "lon": 7.0401814,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 122,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-01-02",
+   "photo_url": "https://img.ricardostatic.ch/images/22c23394-0475-4b4a-baa9-5abfb5c983af/t_600/windy-22-sport-eintausch-pw-boote",
+   "thumb_url": "https://img.ricardostatic.ch/images/22c23394-0475-4b4a-baa9-5abfb5c983af/t_600/windy-22-sport-eintausch-pw-boote",
+   "description_excerpt": "Akzeptabel | Marke: Windy",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 7999
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-01-07 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac de Morat",
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 15,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1287830304": {
+   "id": "ricardo:1287830304",
+   "source": "ricardo",
+   "source_listing_id": "1287830304",
+   "url": "https://www.ricardo.ch/de/a/draco-2500-christal-1287830304/",
+   "title": "DRACO 2500 CHRISTAL",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Draco",
+   "model": "2500",
+   "year": "N/A",
+   "price_chf": 14900,
+   "price_label": "CHF 14’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Avenches",
+   "canton": "VD",
+   "postcode": "1580",
+   "region": "N/A",
+   "lat": 46.8800557,
+   "lon": 7.0401814,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 122,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2025-04-30",
+   "photo_url": "https://img.ricardostatic.ch/images/43dbf063-71bc-40db-91f9-8d7cdbf61ad5/t_600/draco-2500-christal",
+   "thumb_url": "https://img.ricardostatic.ch/images/43dbf063-71bc-40db-91f9-8d7cdbf61ad5/t_600/draco-2500-christal",
+   "description_excerpt": "Akzeptabel | Marke: Draco",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 14900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-01-09 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac de Morat",
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 15,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1325263204": {
+   "id": "ricardo:1325263204",
+   "source": "ricardo",
+   "source_listing_id": "1325263204",
+   "url": "https://www.ricardo.ch/de/a/draco-2700-sterling-top-gepflegt-1325263204/",
+   "title": "DRACO 2700 STERLING - TOP GEPFLEGT",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Draco",
+   "model": "2700",
+   "year": "N/A",
+   "price_chf": 19900,
+   "price_label": "CHF 19’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Avenches",
+   "canton": "VD",
+   "postcode": "1580",
+   "region": "N/A",
+   "lat": 46.8800557,
+   "lon": 7.0401814,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 122,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-07-26",
+   "photo_url": "https://img.ricardostatic.ch/images/5e76b21d-c298-4a9a-819c-1c3c8c037f52/t_600/draco-2700-sterling-top-gepflegt",
+   "thumb_url": "https://img.ricardostatic.ch/images/5e76b21d-c298-4a9a-819c-1c3c8c037f52/t_600/draco-2700-sterling-top-gepflegt",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 19900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-01-23 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1325782352": {
+   "id": "ricardo:1325782352",
+   "source": "ricardo",
+   "source_listing_id": "1325782352",
+   "url": "https://www.ricardo.ch/de/a/sch%C3%B6nes-motorboot-1325782352/",
+   "title": "Schönes Motorboot",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 17500,
+   "price_label": "CHF 17’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Grellingen",
+   "canton": "BL",
+   "postcode": "4203",
+   "region": "N/A",
+   "lat": 47.4407964,
+   "lon": 7.5866797,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 261,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-08-01",
+   "photo_url": "https://img.ricardostatic.ch/images/1a4fc1ee-4d88-422d-930d-3aa3c6078862/t_600/schoenes-motorboot",
+   "thumb_url": "https://img.ricardostatic.ch/images/1a4fc1ee-4d88-422d-930d-3aa3c6078862/t_600/schoenes-motorboot",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 17500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-01-09 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1327017392": {
+   "id": "ricardo:1327017392",
+   "source": "ricardo",
+   "source_listing_id": "1327017392",
+   "url": "https://www.ricardo.ch/de/a/molinari-am-651-konsolenboot-1327017392/",
+   "title": "MOLINARI AM 651 KONSOLENBOOT",
+   "category": "other",
+   "category_label": "Other",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 12900,
+   "price_label": "CHF 12’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Avenches",
+   "canton": "VD",
+   "postcode": "1580",
+   "region": "N/A",
+   "lat": 46.8800557,
+   "lon": 7.0401814,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 122,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-08-16",
+   "photo_url": "https://img.ricardostatic.ch/images/a4de485b-552a-49dc-afbc-5659f1e8acc2/t_600/molinari-am-651-konsolenboot",
+   "thumb_url": "https://img.ricardostatic.ch/images/a4de485b-552a-49dc-afbc-5659f1e8acc2/t_600/molinari-am-651-konsolenboot",
+   "description_excerpt": "Akzeptabel | Marke: Molinari",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 12900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-02-12 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "category"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1335100400": {
+   "id": "ricardo:1335100400",
+   "source": "ricardo",
+   "source_listing_id": "1335100400",
+   "url": "https://www.ricardo.ch/de/a/draco-crystal-2500-1335100400/",
+   "title": "DRACO CRYSTAL 2500",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Draco",
+   "model": "Crystal 2500",
+   "year": "N/A",
+   "price_chf": 7900,
+   "price_label": "CHF 7’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Avenches",
+   "canton": "VD",
+   "postcode": "1580",
+   "region": "N/A",
+   "lat": 46.8800557,
+   "lon": 7.0401814,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 122,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-09",
+   "photo_url": "https://img.ricardostatic.ch/images/9a845857-5393-45c6-85f5-48c5c0aa49cd/t_600/draco-crystal-2500",
+   "thumb_url": "https://img.ricardostatic.ch/images/9a845857-5393-45c6-85f5-48c5c0aa49cd/t_600/draco-crystal-2500",
+   "description_excerpt": "Akzeptabel | Marke: Draco",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 7900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-02-07 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac de Morat",
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 15,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1333095560": {
+   "id": "ricardo:1333095560",
+   "source": "ricardo",
+   "source_listing_id": "1333095560",
+   "url": "https://www.ricardo.ch/de/a/bateau-moteur-rio-540-cabin-1333095560/",
+   "title": "Bateau moteur RIO 540 Cabin",
+   "category": "motor",
+   "category_label": "Motorboats (cabin)",
+   "brand": "Rio",
+   "model": "540",
+   "year": "N/A",
+   "price_chf": 9500,
+   "price_label": "CHF 9’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Pully",
+   "canton": "VD",
+   "postcode": "1009",
+   "region": "N/A",
+   "lat": 46.5128692,
+   "lon": 6.6595375,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 67,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-20",
+   "photo_url": "https://img.ricardostatic.ch/images/978b9966-2f03-4eb8-b05e-ac49589ccabb/t_600/bateau-moteur-rio-540-cabin",
+   "thumb_url": "https://img.ricardostatic.ch/images/978b9966-2f03-4eb8-b05e-ac49589ccabb/t_600/bateau-moteur-rio-540-cabin",
+   "description_excerpt": "Akzeptabel | Marke: Rio",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 9500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-01-18 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone1",
+    "lake": "Lac Léman",
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 15,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1333498302": {
+   "id": "ricardo:1333498302",
+   "source": "ricardo",
+   "source_listing_id": "1333498302",
+   "url": "https://www.ricardo.ch/de/a/neues-open-boot-mit-8-ps-motor-1333498302/",
+   "title": "Neues Open Boot mit 8 PS motor",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 18850,
+   "price_label": "CHF 18’850",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Selva",
+   "engine_model": "N/A",
+   "hp": 8.0,
+   "kw": 5.9,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Quartino",
+   "canton": "TI",
+   "postcode": "6572",
+   "region": "N/A",
+   "lat": 46.1512996,
+   "lon": 8.8872938,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 329,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-25",
+   "photo_url": "https://img.ricardostatic.ch/images/9d8a68e1-9bb0-4942-906f-0bd7e3adf068/t_600/neues-open-boot-mit-8-ps-motor",
+   "thumb_url": "https://img.ricardostatic.ch/images/9d8a68e1-9bb0-4942-906f-0bd7e3adf068/t_600/neues-open-boot-mit-8-ps-motor",
+   "description_excerpt": "Neu | Marke: Selva",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 18850
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-01-23 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1333514804": {
+   "id": "ricardo:1333514804",
+   "source": "ricardo",
+   "source_listing_id": "1333514804",
+   "url": "https://www.ricardo.ch/de/a/bowrider-mit-115-ps-inkl.-anh%C3%A4nger-1333514804/",
+   "title": "Bowrider mit 115 PS inkl. Anhänger",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Glastron",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 19990,
+   "price_label": "CHF 19’990",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": 115.0,
+   "kw": 84.6,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "yes",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "yes (>10 CV)",
+   "town": "Quartino",
+   "canton": "TI",
+   "postcode": "6572",
+   "region": "N/A",
+   "lat": 46.1512996,
+   "lon": 8.8872938,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 329,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-25",
+   "photo_url": "https://img.ricardostatic.ch/images/ac965ae7-1aaa-4280-8d64-1f4a34cee3be/t_600/bowrider-mit-115-ps-inkl-anhaenger",
+   "thumb_url": "https://img.ricardostatic.ch/images/ac965ae7-1aaa-4280-8d64-1f4a34cee3be/t_600/bowrider-mit-115-ps-inkl-anhaenger",
+   "description_excerpt": "Akzeptabel | Marke: Glastron",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 19990
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-01-23 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1314746312": {
+   "id": "ricardo:1314746312",
+   "source": "ricardo",
+   "source_listing_id": "1314746312",
+   "url": "https://www.ricardo.ch/de/a/sportboot-rio-730-rio-1314746312/",
+   "title": "Sportboot Rio 730 Rio",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Rio",
+   "model": "730",
+   "year": "N/A",
+   "price_chf": 15500,
+   "price_label": "CHF 15’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Büsserach",
+   "canton": "SO",
+   "postcode": "4227",
+   "region": "N/A",
+   "lat": 47.3946798,
+   "lon": 7.5404844,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 233,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-03-23",
+   "photo_url": "https://img.ricardostatic.ch/images/22294452-25ac-4859-a772-8f28c43624a6/t_600/sportboot-rio-730-rio",
+   "thumb_url": "https://img.ricardostatic.ch/images/22294452-25ac-4859-a772-8f28c43624a6/t_600/sportboot-rio-730-rio",
+   "description_excerpt": "Akzeptabel | Marke: Rio",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 15500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-29 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1336445748": {
+   "id": "ricardo:1336445748",
+   "source": "ricardo",
+   "source_listing_id": "1336445748",
+   "url": "https://www.ricardo.ch/de/a/motorboot-f%C3%BCllemann-hf-570-tell-mit-mercury-8-ps-viertakter-1336445748/",
+   "title": "Motorboot Füllemann HF 570 Tell mit Mercury 8 PS Viertakter",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 4500,
+   "price_label": "CHF 4’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Mercury",
+   "engine_model": "N/A",
+   "hp": 8.0,
+   "kw": 5.9,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Ostermundigen",
+   "canton": "BE",
+   "postcode": "3072",
+   "region": "N/A",
+   "lat": 46.9564398,
+   "lon": 7.4937993,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 163,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-22",
+   "photo_url": "https://img.ricardostatic.ch/images/27b0bd81-de03-44cf-afa4-4e31b3bab557/t_600/motorboot-fuellemann-hf-570-tell-mit-mercury-8-ps-viertakter",
+   "thumb_url": "https://img.ricardostatic.ch/images/27b0bd81-de03-44cf-afa4-4e31b3bab557/t_600/motorboot-fuellemann-hf-570-tell-mit-mercury-8-ps-viertakter",
+   "description_excerpt": "Akzeptabel | Marke: Füllemann",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 4500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-02-20 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1335687910": {
+   "id": "ricardo:1335687910",
+   "source": "ricardo",
+   "source_listing_id": "1335687910",
+   "url": "https://www.ricardo.ch/de/a/motorboot-canadian-1335687910/",
+   "title": "Motorboot Canadian",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 1500,
+   "price_label": "CHF 1’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "yes",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Flüelen",
+   "canton": "UR",
+   "postcode": "6454",
+   "region": "N/A",
+   "lat": 46.90711,
+   "lon": 8.6254525,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 305,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-15",
+   "photo_url": "https://img.ricardostatic.ch/images/13176481-e5b2-434a-afc5-1ba15be013d2/t_600/motorboot-canadian",
+   "thumb_url": "https://img.ricardostatic.ch/images/13176481-e5b2-434a-afc5-1ba15be013d2/t_600/motorboot-canadian",
+   "description_excerpt": "Begleitboot &#34;Canadian&#34; mit Anhänger zu verkaufen, selten gebraucht. Inklusive Abgastest 2026 . Zustand: Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 1500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-13 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1336561152": {
+   "id": "ricardo:1336561152",
+   "source": "ricardo",
+   "source_listing_id": "1336561152",
+   "url": "https://www.ricardo.ch/de/a/open-boot-mit-viel-platz-zum-liegen-1336561152/",
+   "title": "Open Boot mit viel platz zum liegen",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 18498,
+   "price_label": "CHF 18’498",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Quartino",
+   "canton": "TI",
+   "postcode": "6572",
+   "region": "N/A",
+   "lat": 46.1512996,
+   "lon": 8.8872938,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 329,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-23",
+   "photo_url": "https://img.ricardostatic.ch/images/ec495d53-d07e-40c0-a951-571e058e5d8f/t_600/open-boot-mit-viel-platz-zum-liegen",
+   "thumb_url": "https://img.ricardostatic.ch/images/ec495d53-d07e-40c0-a951-571e058e5d8f/t_600/open-boot-mit-viel-platz-zum-liegen",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 18498
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-02-21 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1326309292": {
+   "id": "ricardo:1326309292",
+   "source": "ricardo",
+   "source_listing_id": "1326309292",
+   "url": "https://www.ricardo.ch/de/a/alu%2Fholz-f%C3%A4hrboot-forster-diessenhofen-7m-mit-honda-bf20-dk2-1326309292/",
+   "title": "Alu/Holz Fährboot Forster Diessenhofen 7m mit Honda BF20 DK2",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 5000,
+   "price_label": "CHF 5’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Honda",
+   "engine_model": "BF20",
+   "hp": 20.0,
+   "kw": 14.7,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "wood",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "yes (>10 CV)",
+   "town": "N/A",
+   "canton": "N/A",
+   "postcode": "N/A",
+   "region": "N/A",
+   "lat": "N/A",
+   "lon": "N/A",
+   "geo_precision": "N/A",
+   "distance_km_from_geneva": "N/A",
+   "distance_method": "N/A",
+   "seller_type": "N/A",
+   "posted_date": "2026-08-08",
+   "photo_url": "https://img.ricardostatic.ch/images/f720f917-19af-4f36-8131-259cb6a7d05f/t_600/alu-holz-faehrboot-forster-diessenhofen-7m-mit-honda-bf20-dk2",
+   "thumb_url": "https://img.ricardostatic.ch/images/f720f917-19af-4f36-8131-259cb6a7d05f/t_600/alu-holz-faehrboot-forster-diessenhofen-7m-mit-honda-bf20-dk2",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 5000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2027-02-05 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1323551478": {
+   "id": "ricardo:1323551478",
+   "source": "ricardo",
+   "source_listing_id": "1323551478",
+   "url": "https://www.ricardo.ch/de/a/motorboot-mit-hartschale-1323551478/",
+   "title": "Motorboot mit Hartschale",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 2000,
+   "price_label": "CHF 2’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Yamaha",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Stallikon",
+   "canton": "ZH",
+   "postcode": "8143",
+   "region": "N/A",
+   "lat": 47.3319057,
+   "lon": 8.4877413,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 280,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-07-03",
+   "photo_url": "https://img.ricardostatic.ch/images/2ec67324-3aac-4843-90c6-2f3e2b3b0511/t_600/motorboot-mit-hartschale",
+   "thumb_url": "https://img.ricardostatic.ch/images/2ec67324-3aac-4843-90c6-2f3e2b3b0511/t_600/motorboot-mit-hartschale",
+   "description_excerpt": "Akzeptabel | Marke: Yamaha",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 2000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-24 ; offre jusqu’au 2026-12-19 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-24",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1308846222": {
+   "id": "ricardo:1308846222",
+   "source": "ricardo",
+   "source_listing_id": "1308846222",
+   "url": "https://www.ricardo.ch/de/a/top-fischerboot-set-iboat-ib-320-%28mfk-05%2F2025%29-%2B-mercury-4.4-1308846222/",
+   "title": "TOP Fischerboot-Set iBoat IB 320 (MFK 05/2025) + Mercury 4.4",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": 2025,
+   "price_chf": 4900,
+   "price_label": "CHF 4’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Mercury",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Zeiningen",
+   "canton": "AG",
+   "postcode": "4314",
+   "region": "N/A",
+   "lat": 47.5429098,
+   "lon": 7.8726139,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 251,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-01-17",
+   "photo_url": "https://img.ricardostatic.ch/images/741d6b0f-7acb-4242-b5f1-7f51b53ec82b/t_600/top-fischerboot-set-iboat-ib-320-(mfk-05-2025)-mercury-44",
+   "thumb_url": "https://img.ricardostatic.ch/images/741d6b0f-7acb-4242-b5f1-7f51b53ec82b/t_600/top-fischerboot-set-iboat-ib-320-(mfk-05-2025)-mercury-44",
+   "description_excerpt": "Akzeptabel | Marke: Mercury",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 4900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-07 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1333503396": {
+   "id": "ricardo:1333503396",
+   "source": "ricardo",
+   "source_listing_id": "1333503396",
+   "url": "https://www.ricardo.ch/de/a/open-boot-mit-8-ps-motor-1333503396/",
+   "title": "Open Boot mit 8 PS motor",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 22999,
+   "price_label": "CHF 22’999",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": 8.0,
+   "kw": 5.9,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Quartino",
+   "canton": "TI",
+   "postcode": "6572",
+   "region": "N/A",
+   "lat": 46.1512996,
+   "lon": 8.8872938,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 329,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-25",
+   "photo_url": "https://img.ricardostatic.ch/images/7bfb4933-d45a-46a7-815a-3f431531ad45/t_600/open-boot-mit-8-ps-motor",
+   "thumb_url": "https://img.ricardostatic.ch/images/7bfb4933-d45a-46a7-815a-3f431531ad45/t_600/open-boot-mit-8-ps-motor",
+   "description_excerpt": "Neu",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 22999
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-23 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1178599976": {
+   "id": "ricardo:1178599976",
+   "source": "ricardo",
+   "source_listing_id": "1178599976",
+   "url": "https://www.ricardo.ch/de/a/%2Bset-intex-excursion-5-schlauchboot-angel-1178599976/",
+   "title": "+SET INTEX Excursion 5 Schlauchboot Angel",
+   "category": "inflatable",
+   "category_label": "Inflatables & RIBs",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 799,
+   "price_label": "CHF 799",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Amriswil",
+   "canton": "TG",
+   "postcode": "8580",
+   "region": "N/A",
+   "lat": 47.5494338,
+   "lon": 9.2972545,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 351,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2021-07-02",
+   "photo_url": "https://img.ricardostatic.ch/images/de0a89f4-bf93-44a5-ba8a-a53bf8f7ae6d/t_600/set-intex-excursion-5-schlauchboot-angel",
+   "thumb_url": "https://img.ricardostatic.ch/images/de0a89f4-bf93-44a5-ba8a-a53bf8f7ae6d/t_600/set-intex-excursion-5-schlauchboot-angel",
+   "description_excerpt": "Neu",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 799
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-11 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "catégorie pneumatique / semi-rigide"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1292712626": {
+   "id": "ricardo:1292712626",
+   "source": "ricardo",
+   "source_listing_id": "1292712626",
+   "url": "https://www.ricardo.ch/de/a/schlauchboot-takacat-t380lx-%2F%2F-inkl.-torqeedo-6.0-1292712626/",
+   "title": "Schlauchboot Takacat T380LX // inkl. Torqeedo 6.0",
+   "category": "inflatable",
+   "category_label": "Inflatables & RIBs",
+   "brand": "Takacat",
+   "model": "T380Lx",
+   "year": "N/A",
+   "price_chf": 12900,
+   "price_label": "CHF 12’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "electric",
+   "engine_brand": "Torqeedo",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "electric",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Reinach AG",
+   "canton": "AG",
+   "postcode": "5734",
+   "region": "N/A",
+   "lat": 47.2568791,
+   "lon": 8.1818995,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 249,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2025-07-03",
+   "photo_url": "https://img.ricardostatic.ch/images/68ccc897-20a9-463f-a62f-5af3eaa52872/t_600/schlauchboot-takacat-t380lx-inkl-torqeedo-60",
+   "thumb_url": "https://img.ricardostatic.ch/images/68ccc897-20a9-463f-a62f-5af3eaa52872/t_600/schlauchboot-takacat-t380lx-inkl-torqeedo-60",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 12900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-28 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "catégorie pneumatique / semi-rigide"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1334899006": {
+   "id": "ricardo:1334899006",
+   "source": "ricardo",
+   "source_listing_id": "1334899006",
+   "url": "https://www.ricardo.ch/de/a/motore-elettrico-barca-minn-kota-traxxis-55-42%22-1334899006/",
+   "title": "Motore Elettrico barca Minn Kota Traxxis 55 42\"",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 800,
+   "price_label": "CHF 800",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "electric",
+   "engine_brand": "Minn Kota",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "electric",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Brusino Arsizio",
+   "canton": "TI",
+   "postcode": "6827",
+   "region": "N/A",
+   "lat": 45.9256424,
+   "lon": 8.9354684,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 346,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-07",
+   "photo_url": "https://img.ricardostatic.ch/images/422d290a-1191-480e-9cb4-53f8cdad8ba3/t_600/motore-elettrico-barca-minn-kota-traxxis-55-42",
+   "thumb_url": "https://img.ricardostatic.ch/images/422d290a-1191-480e-9cb4-53f8cdad8ba3/t_600/motore-elettrico-barca-minn-kota-traxxis-55-42",
+   "description_excerpt": "Neu | Marke: Minn Kota",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 800
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-05 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "type"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1317433524": {
+   "id": "ricardo:1317433524",
+   "source": "ricardo",
+   "source_listing_id": "1317433524",
+   "url": "https://www.ricardo.ch/de/a/voilier-joker-%28santarelli%29-1317433524/",
+   "title": "Voilier JOKER (Santarelli)",
+   "category": "sail",
+   "category_label": "Sailboats",
+   "brand": "Joker",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 17500,
+   "price_label": "CHF 17’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Vionnaz",
+   "canton": "VS",
+   "postcode": "1895",
+   "region": "N/A",
+   "lat": 46.3104489,
+   "lon": 6.902651,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 111,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-04-22",
+   "photo_url": "https://img.ricardostatic.ch/images/34531b09-e46f-49d5-90e3-3faea66e21ff/t_600/voilier-joker-(santarelli)",
+   "thumb_url": "https://img.ricardostatic.ch/images/34531b09-e46f-49d5-90e3-3faea66e21ff/t_600/voilier-joker-(santarelli)",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 17500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-24 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "marque : Joker"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1302977782": {
+   "id": "ricardo:1302977782",
+   "source": "ricardo",
+   "source_listing_id": "1302977782",
+   "url": "https://www.ricardo.ch/de/a/ilka-400-motorboot-neu-1302977782/",
+   "title": "Ilka 400 Motorboot Neu",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 8290,
+   "price_label": "CHF 8’290",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Gutenburg",
+   "canton": "BE",
+   "postcode": "4932",
+   "region": "N/A",
+   "lat": 47.1818091,
+   "lon": 7.7933012,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 201,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2025-11-08",
+   "photo_url": "https://img.ricardostatic.ch/images/28ea59eb-9cd3-459a-aac2-bb39551dc81f/t_600/ilka-400-motorboot-neu",
+   "thumb_url": "https://img.ricardostatic.ch/images/28ea59eb-9cd3-459a-aac2-bb39551dc81f/t_600/ilka-400-motorboot-neu",
+   "description_excerpt": "N/A",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 8290
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-18 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1329710168": {
+   "id": "ricardo:1329710168",
+   "source": "ricardo",
+   "source_listing_id": "1329710168",
+   "url": "https://www.ricardo.ch/de/a/segelboot-jeanneau-sun-fast-20-mit-honda-motor-gebraucht-1329710168/",
+   "title": "Segelboot Jeanneau Sun Fast 20 mit Honda Motor gebraucht",
+   "category": "sail",
+   "category_label": "Sailboats",
+   "brand": "Jeanneau",
+   "model": "SUN",
+   "year": "N/A",
+   "price_chf": 9500,
+   "price_label": "CHF 9’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Honda",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Künten",
+   "canton": "AG",
+   "postcode": "5444",
+   "region": "N/A",
+   "lat": 47.3879555,
+   "lon": 8.3295231,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 259,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-15",
+   "photo_url": "https://img.ricardostatic.ch/images/2a89c92c-b338-435a-a480-eca242d29be7/t_600/segelboot-jeanneau-sun-fast-20-mit-honda-motor-gebraucht",
+   "thumb_url": "https://img.ricardostatic.ch/images/2a89c92c-b338-435a-a480-eca242d29be7/t_600/segelboot-jeanneau-sun-fast-20-mit-honda-motor-gebraucht",
+   "description_excerpt": "Akzeptabel | Marke: Jeanneau",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 9500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-12 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "type"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1335764362": {
+   "id": "ricardo:1335764362",
+   "source": "ricardo",
+   "source_listing_id": "1335764362",
+   "url": "https://www.ricardo.ch/de/a/schlauchboot-paddelboot-mit-aluboden-sitzb%C3%A4nke-zolldokumente-1335764362/",
+   "title": "Schlauchboot Paddelboot mit Aluboden Sitzbänke Zolldokumente",
+   "category": "inflatable",
+   "category_label": "Inflatables & RIBs",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 579,
+   "price_label": "CHF 579",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Wallenwil",
+   "canton": "TG",
+   "postcode": "8360",
+   "region": "N/A",
+   "lat": 47.4571148,
+   "lon": 8.956479,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 331,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-15",
+   "photo_url": "https://img.ricardostatic.ch/images/8bae2ad5-142e-4f1c-83c2-d4e0764bf84e/t_600/schlauchboot-paddelboot-mit-aluboden-sitzbaenke-zolldokumente",
+   "thumb_url": "https://img.ricardostatic.ch/images/8bae2ad5-142e-4f1c-83c2-d4e0764bf84e/t_600/schlauchboot-paddelboot-mit-aluboden-sitzbaenke-zolldokumente",
+   "description_excerpt": "Neu",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 579
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-02-13 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "catégorie pneumatique / semi-rigide"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1335459160": {
+   "id": "ricardo:1335459160",
+   "source": "ricardo",
+   "source_listing_id": "1335459160",
+   "url": "https://www.ricardo.ch/de/a/schlauchboot-paddelboot-aluboden-3%2C80m-verzollungsnachweiss-1335459160/",
+   "title": "Schlauchboot Paddelboot Aluboden 3,80m Verzollungsnachweiss",
+   "category": "inflatable",
+   "category_label": "Inflatables & RIBs",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 899,
+   "price_label": "CHF 899",
+   "length_m": 3.8,
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Wallenwil",
+   "canton": "TG",
+   "postcode": "8360",
+   "region": "N/A",
+   "lat": 47.4571148,
+   "lon": 8.956479,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 331,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-13",
+   "photo_url": "https://img.ricardostatic.ch/images/1c609183-9c3a-4b24-920d-aa439896878c/t_600/schlauchboot-paddelboot-aluboden-3-80m-verzollungsnachweiss",
+   "thumb_url": "https://img.ricardostatic.ch/images/1c609183-9c3a-4b24-920d-aa439896878c/t_600/schlauchboot-paddelboot-aluboden-3-80m-verzollungsnachweiss",
+   "description_excerpt": "Neu",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 899
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-02-11 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "catégorie pneumatique / semi-rigide"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1328680318": {
+   "id": "ricardo:1328680318",
+   "source": "ricardo",
+   "source_listing_id": "1328680318",
+   "url": "https://www.ricardo.ch/de/a/alu%2Fholz-f%C3%A4hrboot-forster-diessenhofen-7m-1328680318/",
+   "title": "Alu/Holz Fährboot Forster Diessenhofen 7m",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 2500,
+   "price_label": "CHF 2’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "wood",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "N/A",
+   "canton": "N/A",
+   "postcode": "N/A",
+   "region": "N/A",
+   "lat": "N/A",
+   "lon": "N/A",
+   "geo_precision": "N/A",
+   "distance_km_from_geneva": "N/A",
+   "distance_method": "N/A",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-03",
+   "photo_url": "https://img.ricardostatic.ch/images/f720f917-19af-4f36-8131-259cb6a7d05f/t_600/alu-holz-faehrboot-forster-diessenhofen-7m",
+   "thumb_url": "https://img.ricardostatic.ch/images/f720f917-19af-4f36-8131-259cb6a7d05f/t_600/alu-holz-faehrboot-forster-diessenhofen-7m",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 2500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-02 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1334291070": {
+   "id": "ricardo:1334291070",
+   "source": "ricardo",
+   "source_listing_id": "1334291070",
+   "url": "https://www.ricardo.ch/de/a/bootspartner-f%C3%BCr-segeljacht-varianta-60-mit-anh%C3%A4nger-1334291070/",
+   "title": "Bootspartner für Segeljacht Varianta 60 mit Anhänger",
+   "category": "sail",
+   "category_label": "Sailboats",
+   "brand": "Varianta",
+   "model": "60",
+   "year": "N/A",
+   "price_chf": 2000,
+   "price_label": "CHF 2’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "yes",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Horgen",
+   "canton": "ZH",
+   "postcode": "8810",
+   "region": "N/A",
+   "lat": 47.2549484,
+   "lon": 8.6005757,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 299,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-01",
+   "photo_url": "https://img.ricardostatic.ch/images/0afefa80-91a8-44cd-83cc-818b23bb54df/t_600/bootspartner-fuer-segeljacht-varianta-60-mit-anhaenger",
+   "thumb_url": "https://img.ricardostatic.ch/images/0afefa80-91a8-44cd-83cc-818b23bb54df/t_600/bootspartner-fuer-segeljacht-varianta-60-mit-anhaenger",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 2000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-30 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "type"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1319446862": {
+   "id": "ricardo:1319446862",
+   "source": "ricardo",
+   "source_listing_id": "1319446862",
+   "url": "https://www.ricardo.ch/de/a/motorboot-6ps-seehofer-gfk-1319446862/",
+   "title": "Motorboot 6PS Seehofer GFK",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 2950,
+   "price_label": "CHF 2’950",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Yamaha",
+   "engine_model": "N/A",
+   "hp": 6.0,
+   "kw": 4.4,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "polyester/GRP",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Salmsach",
+   "canton": "TG",
+   "postcode": "8599",
+   "region": "N/A",
+   "lat": 47.5533238,
+   "lon": 9.36788,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 356,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-05-15",
+   "photo_url": "https://img.ricardostatic.ch/images/76abecfe-0056-41f9-82c4-224873865df2/t_600/motorboot-6ps-seehofer-gfk",
+   "thumb_url": "https://img.ricardostatic.ch/images/76abecfe-0056-41f9-82c4-224873865df2/t_600/motorboot-6ps-seehofer-gfk",
+   "description_excerpt": "Akzeptabel | Marke: Yamaha",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 2950
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-07 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1331817174": {
+   "id": "ricardo:1331817174",
+   "source": "ricardo",
+   "source_listing_id": "1331817174",
+   "url": "https://www.ricardo.ch/de/a/witti-holzf%C3%A4hrboot-mit-honda-bf30-1331817174/",
+   "title": "Witti Holzfährboot mit Honda BF30",
+   "category": "other",
+   "category_label": "Other",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 8400,
+   "price_label": "CHF 8’400",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Honda",
+   "engine_model": "BF30",
+   "hp": 30.0,
+   "kw": 22.1,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "yes (>10 CV)",
+   "town": "N/A",
+   "canton": "N/A",
+   "postcode": "N/A",
+   "region": "N/A",
+   "lat": "N/A",
+   "lon": "N/A",
+   "geo_precision": "N/A",
+   "distance_km_from_geneva": "N/A",
+   "distance_method": "N/A",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-08",
+   "photo_url": "https://img.ricardostatic.ch/images/791090ea-7125-4fdd-bea4-69a808f69f88/t_600/witti-holzfaehrboot-mit-honda-bf30",
+   "thumb_url": "https://img.ricardostatic.ch/images/791090ea-7125-4fdd-bea4-69a808f69f88/t_600/witti-holzfaehrboot-mit-honda-bf30",
+   "description_excerpt": "Akzeptabel | Marke: Witti",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 8400
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-06 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "category"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1315612528": {
+   "id": "ricardo:1315612528",
+   "source": "ricardo",
+   "source_listing_id": "1315612528",
+   "url": "https://www.ricardo.ch/de/a/motorboot-6-ps-mit-bodenseezulassung%2C-pr%C3%BCfungsfrei-1315612528/",
+   "title": "Motorboot 6 PS Mit Bodenseezulassung, Prüfungsfrei",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Terhi",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 4950,
+   "price_label": "CHF 4’950",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": 6.0,
+   "kw": 4.4,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Dotnacht",
+   "canton": "TG",
+   "postcode": "8566",
+   "region": "N/A",
+   "lat": 47.5997962,
+   "lon": 9.1412792,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 338,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-04-01",
+   "photo_url": "https://img.ricardostatic.ch/images/ae875bad-1e1a-4225-8450-a7e0d463b678/t_600/motorboot-6-ps-mit-bodenseezulassung-pruefungsfrei",
+   "thumb_url": "https://img.ricardostatic.ch/images/ae875bad-1e1a-4225-8450-a7e0d463b678/t_600/motorboot-6-ps-mit-bodenseezulassung-pruefungsfrei",
+   "description_excerpt": "Akzeptabel | Marke: Terhi",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 4950
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-28 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1334639610": {
+   "id": "ricardo:1334639610",
+   "source": "ricardo",
+   "source_listing_id": "1334639610",
+   "url": "https://www.ricardo.ch/de/a/barca-linder-fishing-440-con-posto-barca-1334639610/",
+   "title": "Barca Linder Fishing 440 con posto barca",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Linder",
+   "model": "Fishing 440",
+   "year": "N/A",
+   "price_chf": 5000,
+   "price_label": "CHF 5’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Savosa",
+   "canton": "TI",
+   "postcode": "6942",
+   "region": "N/A",
+   "lat": 46.0193817,
+   "lon": 8.9452125,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 373,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-05",
+   "photo_url": "https://img.ricardostatic.ch/images/b911e81a-8b0b-4e37-b152-fc0c5ac031ff/t_600/barca-linder-fishing-440-con-posto-barca",
+   "thumb_url": "https://img.ricardostatic.ch/images/b911e81a-8b0b-4e37-b152-fc0c5ac031ff/t_600/barca-linder-fishing-440-con-posto-barca",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 5000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-03 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1225692740": {
+   "id": "ricardo:1225692740",
+   "source": "ricardo",
+   "source_listing_id": "1225692740",
+   "url": "https://www.ricardo.ch/de/a/quicksilver-250-airdeck-mit-neuem-yamaha-6ps-1225692740/",
+   "title": "Quicksilver 250 Airdeck mit neuem Yamaha 6PS",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Quicksilver",
+   "model": "250",
+   "year": "N/A",
+   "price_chf": 2590,
+   "price_label": "CHF 2’590",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Yamaha",
+   "engine_model": "N/A",
+   "hp": 6.0,
+   "kw": 4.4,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Biel/Bienne",
+   "canton": "BE",
+   "postcode": "2503",
+   "region": "N/A",
+   "lat": 47.1326057,
+   "lon": 7.2570206,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 157,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2023-02-15",
+   "photo_url": "https://img.ricardostatic.ch/images/b25d4896-bc17-44f9-b436-9a067833e8ef/t_600/quicksilver-250-airdeck-mit-neuem-yamaha-6ps",
+   "thumb_url": "https://img.ricardostatic.ch/images/b25d4896-bc17-44f9-b436-9a067833e8ef/t_600/quicksilver-250-airdeck-mit-neuem-yamaha-6ps",
+   "description_excerpt": "Akzeptabel | Marke: Quicksilver",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 2590
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-07 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "titre : « airdeck »"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1327866816": {
+   "id": "ricardo:1327866816",
+   "source": "ricardo",
+   "source_listing_id": "1327866816",
+   "url": "https://www.ricardo.ch/de/a/r%C3%A4ss-angelboot-ohne-aussenborder-motor-1327866816/",
+   "title": "Räss Angelboot ohne Aussenborder Motor",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 4700,
+   "price_label": "CHF 4’700",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "outboard",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Burgdorf",
+   "canton": "BE",
+   "postcode": "3400",
+   "region": "N/A",
+   "lat": 47.057997,
+   "lon": 7.6196005,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 180,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-08-25",
+   "photo_url": "https://img.ricardostatic.ch/images/3ddb4f2c-70d2-497b-8f24-e7ac908eadd9/t_600/raess-angelboot-ohne-aussenborder-motor",
+   "thumb_url": "https://img.ricardostatic.ch/images/3ddb4f2c-70d2-497b-8f24-e7ac908eadd9/t_600/raess-angelboot-ohne-aussenborder-motor",
+   "description_excerpt": "Akzeptabel | Marke: Räss",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 4700
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-02 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "type"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1328906446": {
+   "id": "ricardo:1328906446",
+   "source": "ricardo",
+   "source_listing_id": "1328906446",
+   "url": "https://www.ricardo.ch/de/a/top-gepflegtes-schlauchboot-mit-steuerstand-1328906446/",
+   "title": "Top gepflegtes Schlauchboot mit Steuerstand",
+   "category": "inflatable",
+   "category_label": "Inflatables & RIBs",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 5500,
+   "price_label": "CHF 5’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Bad Ragaz",
+   "canton": "SG",
+   "postcode": "7310",
+   "region": "N/A",
+   "lat": 47.0052315,
+   "lon": 9.5021774,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 377,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-06",
+   "photo_url": "https://img.ricardostatic.ch/images/e6cb3035-1097-4e65-a9b4-fb99016c3e69/t_600/top-gepflegtes-schlauchboot-mit-steuerstand",
+   "thumb_url": "https://img.ricardostatic.ch/images/e6cb3035-1097-4e65-a9b4-fb99016c3e69/t_600/top-gepflegtes-schlauchboot-mit-steuerstand",
+   "description_excerpt": "Akzeptabel | Marke: Lodestar",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 5500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-09 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "catégorie pneumatique / semi-rigide"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1330047096": {
+   "id": "ricardo:1330047096",
+   "source": "ricardo",
+   "source_listing_id": "1330047096",
+   "url": "https://www.ricardo.ch/de/a/boot-m%C3%A4ndli-k-480%2C-fischerboot-inkl-trailer-1330047096/",
+   "title": "Boot Mändli K 480, Fischerboot inkl Trailer",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Mändli",
+   "model": "K 480",
+   "year": "N/A",
+   "price_chf": 5300,
+   "price_label": "CHF 5’300",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "yes",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Eglisau",
+   "canton": "ZH",
+   "postcode": "8193",
+   "region": "N/A",
+   "lat": 47.5759965,
+   "lon": 8.5240238,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 298,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-19",
+   "photo_url": "https://img.ricardostatic.ch/images/a60fb865-4c8d-4e44-bc57-cb299ace8bd8/t_600/boot-maendli-k-480-fischerboot-inkl-trailer",
+   "thumb_url": "https://img.ricardostatic.ch/images/a60fb865-4c8d-4e44-bc57-cb299ace8bd8/t_600/boot-maendli-k-480-fischerboot-inkl-trailer",
+   "description_excerpt": "Akzeptabel | Marke: Mändli",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 5300
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-18 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1329699472": {
+   "id": "ricardo:1329699472",
+   "source": "ricardo",
+   "source_listing_id": "1329699472",
+   "url": "https://www.ricardo.ch/de/a/saga-batsmann-14-fischerboot-1329699472/",
+   "title": "Saga Batsmann 14 Fischerboot",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 1800,
+   "price_label": "CHF 1’800",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Farnern",
+   "canton": "BE",
+   "postcode": "4539",
+   "region": "N/A",
+   "lat": 47.2674009,
+   "lon": 7.6229041,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 203,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-15",
+   "photo_url": "https://img.ricardostatic.ch/images/2373665c-2081-4ddf-a3b8-d074fe187f60/t_600/saga-batsmann-14-fischerboot",
+   "thumb_url": "https://img.ricardostatic.ch/images/2373665c-2081-4ddf-a3b8-d074fe187f60/t_600/saga-batsmann-14-fischerboot",
+   "description_excerpt": "Akzeptabel | Marke: Saga",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 1800
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-14 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1328947082": {
+   "id": "ricardo:1328947082",
+   "source": "ricardo",
+   "source_listing_id": "1328947082",
+   "url": "https://www.ricardo.ch/de/a/segelboot-kelt-marine-8m-1328947082/",
+   "title": "Segelboot Kelt Marine 8M",
+   "category": "sail",
+   "category_label": "Sailboats",
+   "brand": "Kelt",
+   "model": "Marine 8M",
+   "year": "N/A",
+   "price_chf": 12800,
+   "price_label": "CHF 12’800",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Obergösgen",
+   "canton": "SO",
+   "postcode": "4653",
+   "region": "N/A",
+   "lat": 47.3630425,
+   "lon": 7.9529177,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 228,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-06",
+   "photo_url": "https://img.ricardostatic.ch/images/a121ef52-73df-4f04-b29c-1220b81b97ab/t_600/segelboot-kelt-marine-8m",
+   "thumb_url": "https://img.ricardostatic.ch/images/a121ef52-73df-4f04-b29c-1220b81b97ab/t_600/segelboot-kelt-marine-8m",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 12800
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-05 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "type"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1335858828": {
+   "id": "ricardo:1335858828",
+   "source": "ricardo",
+   "source_listing_id": "1335858828",
+   "url": "https://www.ricardo.ch/de/a/vendo-barca-prosperi-gandria-1335858828/",
+   "title": "Vendo Barca Prosperi Gandria",
+   "category": "other",
+   "category_label": "Other",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 6500,
+   "price_label": "CHF 6’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "porza",
+   "canton": "TI",
+   "postcode": "6948",
+   "region": "N/A",
+   "lat": 46.0273143,
+   "lon": 8.9543327,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 375,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-16",
+   "photo_url": "https://img.ricardostatic.ch/images/abe2cd73-ec28-414b-bfb8-a607bc9ecf1b/t_600/vendo-barca-prosperi-gandria",
+   "thumb_url": "https://img.ricardostatic.ch/images/abe2cd73-ec28-414b-bfb8-a607bc9ecf1b/t_600/vendo-barca-prosperi-gandria",
+   "description_excerpt": "Akzeptabel | Marke: Prosperi",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 6500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-14 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "category"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1331939484": {
+   "id": "ricardo:1331939484",
+   "source": "ricardo",
+   "source_listing_id": "1331939484",
+   "url": "https://www.ricardo.ch/de/a/frauscher-h-boot-1331939484/",
+   "title": "Frauscher H-Boot",
+   "category": "sail",
+   "category_label": "Sailboats",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 6000,
+   "price_label": "CHF 6’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Uetendorf",
+   "canton": "BE",
+   "postcode": "3661",
+   "region": "N/A",
+   "lat": 46.7740633,
+   "lon": 7.5796096,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 187,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-09",
+   "photo_url": "https://img.ricardostatic.ch/images/de1815d1-ac53-4d20-a554-4a2015884eb2/t_600/frauscher-h-boot",
+   "thumb_url": "https://img.ricardostatic.ch/images/de1815d1-ac53-4d20-a554-4a2015884eb2/t_600/frauscher-h-boot",
+   "description_excerpt": "Akzeptabel | Marke: Frauscher",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 6000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-07 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "type"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1333497072": {
+   "id": "ricardo:1333497072",
+   "source": "ricardo",
+   "source_listing_id": "1333497072",
+   "url": "https://www.ricardo.ch/de/a/kleines-boot-mit-aussenbord-motor-8-ps-1333497072/",
+   "title": "Kleines Boot mit Aussenbord motor 8 PS",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 10900,
+   "price_label": "CHF 10’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "outboard",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": 8.0,
+   "kw": 5.9,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Quartino",
+   "canton": "TI",
+   "postcode": "6572",
+   "region": "N/A",
+   "lat": 46.1512996,
+   "lon": 8.8872938,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 329,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-25",
+   "photo_url": "https://img.ricardostatic.ch/images/9f53a757-e963-4694-905c-b73ee34227d4/t_600/kleines-boot-mit-aussenbord-motor-8-ps",
+   "thumb_url": "https://img.ricardostatic.ch/images/9f53a757-e963-4694-905c-b73ee34227d4/t_600/kleines-boot-mit-aussenbord-motor-8-ps",
+   "description_excerpt": "Akzeptabel | Marke: Karel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 10900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-23 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1334993848": {
+   "id": "ricardo:1334993848",
+   "source": "ricardo",
+   "source_listing_id": "1334993848",
+   "url": "https://www.ricardo.ch/de/a/archambault-surprise-barca-a-vela-barca-da-regata-daysailer-1334993848/",
+   "title": "Archambault Surprise Barca a vela Barca da regata Daysailer",
+   "category": "sail",
+   "category_label": "Sailboats",
+   "brand": "Archambault",
+   "model": "Surprise",
+   "year": "N/A",
+   "price_chf": 25000,
+   "price_label": "CHF 25’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Ronco sopra Ascona",
+   "canton": "TI",
+   "postcode": "6622",
+   "region": "N/A",
+   "lat": 46.1470946,
+   "lon": 8.7277981,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 320,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-08",
+   "photo_url": "https://img.ricardostatic.ch/images/cb9f2bca-9edf-44cf-a53e-2ec41a4bbc16/t_600/archambault-surprise-barca-a-vela-barca-da-regata-daysailer",
+   "thumb_url": "https://img.ricardostatic.ch/images/cb9f2bca-9edf-44cf-a53e-2ec41a4bbc16/t_600/archambault-surprise-barca-a-vela-barca-da-regata-daysailer",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 25000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-06 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "type"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1322325774": {
+   "id": "ricardo:1322325774",
+   "source": "ricardo",
+   "source_listing_id": "1322325774",
+   "url": "https://www.ricardo.ch/de/a/schlauchboot-1322325774/",
+   "title": "Schlauchboot",
+   "category": "inflatable",
+   "category_label": "Inflatables & RIBs",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 5000,
+   "price_label": "CHF 5’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Allschwil",
+   "canton": "BL",
+   "postcode": "4123",
+   "region": "N/A",
+   "lat": 47.5514727,
+   "lon": 7.5459615,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 254,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-06-17",
+   "photo_url": "https://img.ricardostatic.ch/images/7db273dd-ff49-42a4-b966-4ef873e68a46/t_600/schlauchboot",
+   "thumb_url": "https://img.ricardostatic.ch/images/7db273dd-ff49-42a4-b966-4ef873e68a46/t_600/schlauchboot",
+   "description_excerpt": "Akzeptabel | Marke: Lodestar",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 5000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-13 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "catégorie pneumatique / semi-rigide"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1331685978": {
+   "id": "ricardo:1331685978",
+   "source": "ricardo",
+   "source_listing_id": "1331685978",
+   "url": "https://www.ricardo.ch/de/a/voilier-contest-35-%22sloop%22-1331685978/",
+   "title": "Voilier Contest 35 \"Sloop\"",
+   "category": "sail",
+   "category_label": "Sailboats",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 28000,
+   "price_label": "CHF 28’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Champlan",
+   "canton": "VS",
+   "postcode": "1971",
+   "region": "N/A",
+   "lat": 46.246295,
+   "lon": 7.370919,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 166,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-07",
+   "photo_url": "https://img.ricardostatic.ch/images/79370ec3-05bc-4208-8a2d-cd8be4a52da9/t_600/voilier-contest-35-'sloop'",
+   "thumb_url": "https://img.ricardostatic.ch/images/79370ec3-05bc-4208-8a2d-cd8be4a52da9/t_600/voilier-contest-35-'sloop'",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 28000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-08 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "type"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1288718258": {
+   "id": "ricardo:1288718258",
+   "source": "ricardo",
+   "source_listing_id": "1288718258",
+   "url": "https://www.ricardo.ch/de/a/schlauchboot-mit-benzinmotor-6ps-und-elektromotor-1288718258/",
+   "title": "Schlauchboot mit Benzinmotor 6PS und Elektromotor",
+   "category": "inflatable",
+   "category_label": "Inflatables & RIBs",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 2800,
+   "price_label": "CHF 2’800",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "electric",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": 6.0,
+   "kw": 4.4,
+   "fuel": "electric",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Stallikon",
+   "canton": "ZH",
+   "postcode": "8143",
+   "region": "N/A",
+   "lat": 47.3319057,
+   "lon": 8.4877413,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 280,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2025-05-11",
+   "photo_url": "https://img.ricardostatic.ch/images/548251ae-cdb9-4797-8acd-079b31d0f92a/t_600/schlauchboot-mit-benzinmotor-6ps-und-elektromotor",
+   "thumb_url": "https://img.ricardostatic.ch/images/548251ae-cdb9-4797-8acd-079b31d0f92a/t_600/schlauchboot-mit-benzinmotor-6ps-und-elektromotor",
+   "description_excerpt": "Akzeptabel | Marke: Yam",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 2800
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-02-06 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "catégorie pneumatique / semi-rigide"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1324406972": {
+   "id": "ricardo:1324406972",
+   "source": "ricardo",
+   "source_listing_id": "1324406972",
+   "url": "https://www.ricardo.ch/de/a/schlauchboot-bodenseezulassung-4ps-fox-eos-250-yamaha-motor-1324406972/",
+   "title": "Schlauchboot Bodenseezulassung 4Ps FOX EOS 250 Yamaha Motor",
+   "category": "inflatable",
+   "category_label": "Inflatables & RIBs",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 1348,
+   "price_label": "CHF 1’348",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Yamaha",
+   "engine_model": "N/A",
+   "hp": 4.0,
+   "kw": 2.9,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Hallau",
+   "canton": "SH",
+   "postcode": "8215",
+   "region": "N/A",
+   "lat": 47.698412,
+   "lon": 8.4587051,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 293,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-07-14",
+   "photo_url": "https://img.ricardostatic.ch/images/1b8848e3-ddf4-4981-9117-5b41a5c46618/t_600/schlauchboot-bodenseezulassung-4ps-fox-eos-250-yamaha-motor",
+   "thumb_url": "https://img.ricardostatic.ch/images/1b8848e3-ddf4-4981-9117-5b41a5c46618/t_600/schlauchboot-bodenseezulassung-4ps-fox-eos-250-yamaha-motor",
+   "description_excerpt": "Akzeptabel | Marke: Yamaha",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 1348
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-18 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "catégorie pneumatique / semi-rigide"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1328781312": {
+   "id": "ricardo:1328781312",
+   "source": "ricardo",
+   "source_listing_id": "1328781312",
+   "url": "https://www.ricardo.ch/de/a/rarit%C3%A4t-von-1959-schweizer-holzboot-inkl.anh%C3%A4nger-1328781312/",
+   "title": "Rarität von 1959 Schweizer Holzboot inkl.Anhänger",
+   "category": "other",
+   "category_label": "Other",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": 1959,
+   "price_chf": 2290,
+   "price_label": "CHF 2’290",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "yes",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Thunstetten",
+   "canton": "BE",
+   "postcode": "4922",
+   "region": "N/A",
+   "lat": 47.2101852,
+   "lon": 7.7486293,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 198,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-04",
+   "photo_url": "https://img.ricardostatic.ch/images/d08c42b2-68a4-4da2-9bee-127f2d899db9/t_600/raritaet-von-1959-schweizer-holzboot-inklanhaenger",
+   "thumb_url": "https://img.ricardostatic.ch/images/d08c42b2-68a4-4da2-9bee-127f2d899db9/t_600/raritaet-von-1959-schweizer-holzboot-inklanhaenger",
+   "description_excerpt": "Akzeptabel | Marke: Schweizer",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 2290
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-03 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "category"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1329821812": {
+   "id": "ricardo:1329821812",
+   "source": "ricardo",
+   "source_listing_id": "1329821812",
+   "url": "https://www.ricardo.ch/de/a/fischerboot-1329821812/",
+   "title": "Fischerboot",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Linder",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 12000,
+   "price_label": "CHF 12’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Baar",
+   "canton": "ZG",
+   "postcode": "6340",
+   "region": "N/A",
+   "lat": 47.1945457,
+   "lon": 8.5283318,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 289,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-16",
+   "photo_url": "https://img.ricardostatic.ch/images/534ffc5e-bd4f-4cbf-bb9a-6658d24ab088/t_600/fischerboot",
+   "thumb_url": "https://img.ricardostatic.ch/images/534ffc5e-bd4f-4cbf-bb9a-6658d24ab088/t_600/fischerboot",
+   "description_excerpt": "Akzeptabel | Marke: Linder",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 12000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-15 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1293583960": {
+   "id": "ricardo:1293583960",
+   "source": "ricardo",
+   "source_listing_id": "1293583960",
+   "url": "https://www.ricardo.ch/de/a/m%C3%A4ndli-k-520-zander-1-motorboot%21-inkl.20ps-motor-1293583960/",
+   "title": "Mändli K 520 Zander 1 Motorboot! Inkl.20PS Motor",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Mändli",
+   "model": "K 520",
+   "year": "N/A",
+   "price_chf": 12000,
+   "price_label": "CHF 12’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": 20.0,
+   "kw": 14.7,
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "yes (>10 CV)",
+   "town": "Meilen",
+   "canton": "ZH",
+   "postcode": "8706",
+   "region": "N/A",
+   "lat": 47.2729328,
+   "lon": 8.642544,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 294,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2025-07-15",
+   "photo_url": "https://img.ricardostatic.ch/images/0b2643f6-8ac4-4fc3-93bc-736430832f29/t_600/maendli-k-520-zander-1-motorboot!-inkl20ps-motor",
+   "thumb_url": "https://img.ricardostatic.ch/images/0b2643f6-8ac4-4fc3-93bc-736430832f29/t_600/maendli-k-520-zander-1-motorboot!-inkl20ps-motor",
+   "description_excerpt": "Akzeptabel | Marke: Mändli",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 12000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-29 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "hp_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1330921500": {
+   "id": "ricardo:1330921500",
+   "source": "ricardo",
+   "source_listing_id": "1330921500",
+   "url": "https://www.ricardo.ch/de/a/lamberti-yama-open-20.5-mercury-4.3-sportboot-1330921500/",
+   "title": "Lamberti Yama Open 20.5 Mercury 4.3 Sportboot",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 9999,
+   "price_label": "CHF 9’999",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "Mercury",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Merlischachen",
+   "canton": "SZ",
+   "postcode": "6402",
+   "region": "N/A",
+   "lat": 47.0655534,
+   "lon": 8.4071994,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 275,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-28",
+   "photo_url": "https://img.ricardostatic.ch/images/8d38e95d-2cf6-479b-a933-0421c640f267/t_600/lamberti-yama-open-205-mercury-43-sportboot",
+   "thumb_url": "https://img.ricardostatic.ch/images/8d38e95d-2cf6-479b-a933-0421c640f267/t_600/lamberti-yama-open-205-mercury-43-sportboot",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 9999
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-27 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1327009206": {
+   "id": "ricardo:1327009206",
+   "source": "ricardo",
+   "source_listing_id": "1327009206",
+   "url": "https://www.ricardo.ch/de/a/zodiac-motorboot-1327009206/",
+   "title": "Zodiac Motorboot",
+   "category": "inflatable",
+   "category_label": "Inflatables & RIBs",
+   "brand": "Zodiac",
+   "model": "Motorboot",
+   "year": "N/A",
+   "price_chf": 1200,
+   "price_label": "CHF 1’200",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "electric",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": 1.0,
+   "kw": 0.7,
+   "fuel": "electric",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "no (≤10 CV)",
+   "town": "Gontenschwil",
+   "canton": "AG",
+   "postcode": "5728",
+   "region": "N/A",
+   "lat": 47.2705892,
+   "lon": 8.1447858,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 246,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-08-16",
+   "photo_url": "https://img.ricardostatic.ch/images/15a998a1-c2f1-4d05-be23-f7b7a44d6f65/t_600/zodiac-motorboot",
+   "thumb_url": "https://img.ricardostatic.ch/images/15a998a1-c2f1-4d05-be23-f7b7a44d6f65/t_600/zodiac-motorboot",
+   "description_excerpt": "4 Pers Zodiac Motor Boot mit 1ps Elektromotor mit allem Zubehör als wanderBoot eingelöst kann auf vielen Seen gefahren werden.Paddel Anker Motor Sitzkissen als Schwimmweste 2 Batterien Badeleiter 2 Räder für einfsche bewegung usw Besichtigung erwünscht Ort Hallwil Preis verhandelbar . Zustand: Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 1200
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-31 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "pneumatique",
+     "catégorie pneumatique / semi-rigide"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1333510272": {
+   "id": "ricardo:1333510272",
+   "source": "ricardo",
+   "source_listing_id": "1333510272",
+   "url": "https://www.ricardo.ch/de/a/fischerboot-scout-sportfish-205-mit-2-motoren-1333510272/",
+   "title": "Fischerboot Scout Sportfish 205 mit 2 Motoren",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 19990,
+   "price_label": "CHF 19’990",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Quartino",
+   "canton": "TI",
+   "postcode": "6572",
+   "region": "N/A",
+   "lat": 46.1512996,
+   "lon": 8.8872938,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 329,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-25",
+   "photo_url": "https://img.ricardostatic.ch/images/6549b16f-b9da-459b-9c47-05355288064d/t_600/fischerboot-scout-sportfish-205-mit-2-motoren",
+   "thumb_url": "https://img.ricardostatic.ch/images/6549b16f-b9da-459b-9c47-05355288064d/t_600/fischerboot-scout-sportfish-205-mit-2-motoren",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 19990
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-23 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1322114922": {
+   "id": "ricardo:1322114922",
+   "source": "ricardo",
+   "source_listing_id": "1322114922",
+   "url": "https://www.ricardo.ch/de/a/fischerboot-swisscat-pilotina-fish-650-1322114922/",
+   "title": "Fischerboot Swisscat PILOTINA FISH 650",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 14900,
+   "price_label": "CHF 14’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Derendingen",
+   "canton": "SO",
+   "postcode": "4552",
+   "region": "N/A",
+   "lat": 47.1937626,
+   "lon": 7.5880215,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 189,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-06-14",
+   "photo_url": "https://img.ricardostatic.ch/images/161b79c4-0896-4d29-a3ee-59d30515f845/t_600/fischerboot-swisscat-pilotina-fish-650",
+   "thumb_url": "https://img.ricardostatic.ch/images/161b79c4-0896-4d29-a3ee-59d30515f845/t_600/fischerboot-swisscat-pilotina-fish-650",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 14900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-14 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1335059114": {
+   "id": "ricardo:1335059114",
+   "source": "ricardo",
+   "source_listing_id": "1335059114",
+   "url": "https://www.ricardo.ch/de/a/steiner-fischerboot-k80-1335059114/",
+   "title": "Steiner Fischerboot K80",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 7800,
+   "price_label": "CHF 7’800",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Oberriet SG",
+   "canton": "SG",
+   "postcode": "9463",
+   "region": "N/A",
+   "lat": 47.3215758,
+   "lon": 9.5607165,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 404,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-09",
+   "photo_url": "https://img.ricardostatic.ch/images/76ab24c5-cf92-43cb-b0d1-fe1372f792d2/t_600/steiner-fischerboot-k80",
+   "thumb_url": "https://img.ricardostatic.ch/images/76ab24c5-cf92-43cb-b0d1-fe1372f792d2/t_600/steiner-fischerboot-k80",
+   "description_excerpt": "Akzeptabel | Marke: Steiner",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 7800
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-02-07 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1286172526": {
+   "id": "ricardo:1286172526",
+   "source": "ricardo",
+   "source_listing_id": "1286172526",
+   "url": "https://www.ricardo.ch/de/a/motorboot-vesuvio-1286172526/",
+   "title": "Motorboot Vesuvio",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 12500,
+   "price_label": "CHF 12’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Kriens",
+   "canton": "LU",
+   "postcode": "6010",
+   "region": "N/A",
+   "lat": 47.0318673,
+   "lon": 8.2818401,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 268,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2025-04-11",
+   "photo_url": "https://img.ricardostatic.ch/images/64ef78ca-21ca-4024-8dbd-5a1464fdedd2/t_600/motorboot-vesuvio",
+   "thumb_url": "https://img.ricardostatic.ch/images/64ef78ca-21ca-4024-8dbd-5a1464fdedd2/t_600/motorboot-vesuvio",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 12500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-12 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1332611112": {
+   "id": "ricardo:1332611112",
+   "source": "ricardo",
+   "source_listing_id": "1332611112",
+   "url": "https://www.ricardo.ch/de/a/witti-holzf%C3%A4hrboot-7m-1332611112/",
+   "title": "Witti Holzfährboot 7m",
+   "category": "other",
+   "category_label": "Other",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 5500,
+   "price_label": "CHF 5’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "N/A",
+   "canton": "N/A",
+   "postcode": "N/A",
+   "region": "N/A",
+   "lat": "N/A",
+   "lon": "N/A",
+   "geo_precision": "N/A",
+   "distance_km_from_geneva": "N/A",
+   "distance_method": "N/A",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-16",
+   "photo_url": "https://img.ricardostatic.ch/images/791090ea-7125-4fdd-bea4-69a808f69f88/t_600/witti-holzfaehrboot-7m",
+   "thumb_url": "https://img.ricardostatic.ch/images/791090ea-7125-4fdd-bea4-69a808f69f88/t_600/witti-holzfaehrboot-7m",
+   "description_excerpt": "Akzeptabel | Marke: Witti",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 5500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-14 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "category"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1331635446": {
+   "id": "ricardo:1331635446",
+   "source": "ricardo",
+   "source_listing_id": "1331635446",
+   "url": "https://www.ricardo.ch/de/a/motorboot-der-marke-libella-mit-trailer-1331635446/",
+   "title": "Motorboot der Marke Libella mit Trailer",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 1999,
+   "price_label": "CHF 1’999",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "yes",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Wangen b. Olten",
+   "canton": "SO",
+   "postcode": "4612",
+   "region": "N/A",
+   "lat": 47.343217,
+   "lon": 7.87096,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 217,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-10-06",
+   "photo_url": "https://img.ricardostatic.ch/images/08ab8608-fc98-4483-bba9-694a8dcbca66/t_600/motorboot-der-marke-libella-mit-trailer",
+   "thumb_url": "https://img.ricardostatic.ch/images/08ab8608-fc98-4483-bba9-694a8dcbca66/t_600/motorboot-der-marke-libella-mit-trailer",
+   "description_excerpt": "Akzeptabel | Marke: Libella",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 1999
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-04 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1303932224": {
+   "id": "ricardo:1303932224",
+   "source": "ricardo",
+   "source_listing_id": "1303932224",
+   "url": "https://www.ricardo.ch/de/a/mitmieter-motorboot-bielersee-2027-1303932224/",
+   "title": "Mitmieter Motorboot Bielersee 2027",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 2500,
+   "price_label": "CHF 2’500",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Arch",
+   "canton": "BE",
+   "postcode": "3296",
+   "region": "N/A",
+   "lat": 47.1654339,
+   "lon": 7.4292681,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 174,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2025-11-19",
+   "photo_url": "https://img.ricardostatic.ch/images/a6ad4fd2-0838-4db5-a93e-506c1bcadfd4/t_600/mitmieter-motorboot-bielersee-2027",
+   "thumb_url": "https://img.ricardostatic.ch/images/a6ad4fd2-0838-4db5-a93e-506c1bcadfd4/t_600/mitmieter-motorboot-bielersee-2027",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 2500
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-07 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1269900016": {
+   "id": "ricardo:1269900016",
+   "source": "ricardo",
+   "source_listing_id": "1269900016",
+   "url": "https://www.ricardo.ch/de/a/cranchi-holiday-21-1269900016/",
+   "title": "CRANCHI HOLIDAY 21",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Cranchi",
+   "model": "Holiday 21",
+   "year": "N/A",
+   "price_chf": 9900,
+   "price_label": "CHF 9’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Barbengo",
+   "canton": "TI",
+   "postcode": "6917",
+   "region": "N/A",
+   "lat": 45.9599995,
+   "lon": 8.9138165,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 373,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2024-09-25",
+   "photo_url": "https://img.ricardostatic.ch/images/9958d0fd-4837-4acd-a47b-36685d856d2c/t_600/cranchi-holiday-21",
+   "thumb_url": "https://img.ricardostatic.ch/images/9958d0fd-4837-4acd-a47b-36685d856d2c/t_600/cranchi-holiday-21",
+   "description_excerpt": "Akzeptabel | Marke: Cranchi",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 9900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-27 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1325377108": {
+   "id": "ricardo:1325377108",
+   "source": "ricardo",
+   "source_listing_id": "1325377108",
+   "url": "https://www.ricardo.ch/de/a/motorboot-draco-1900-st-inkl.-trailer%2C-frisch-ab-mfk-1325377108/",
+   "title": "Motorboot Draco 1900 ST inkl. Trailer, frisch ab MFK",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Draco",
+   "model": "1900",
+   "year": "N/A",
+   "price_chf": 9900,
+   "price_label": "CHF 9’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "yes",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Schachen LU",
+   "canton": "LU",
+   "postcode": "6105",
+   "region": "N/A",
+   "lat": 47.0379322,
+   "lon": 8.1432808,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 271,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-07-27",
+   "photo_url": "https://img.ricardostatic.ch/images/5bf2c7c0-6fa7-4956-85c6-363e841e5ae1/t_600/motorboot-draco-1900-st-inkl-trailer-frisch-ab-mfk",
+   "thumb_url": "https://img.ricardostatic.ch/images/5bf2c7c0-6fa7-4956-85c6-363e841e5ae1/t_600/motorboot-draco-1900-st-inkl-trailer-frisch-ab-mfk",
+   "description_excerpt": "Akzeptabel | Marke: Draco",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 9900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2027-01-25 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1329675684": {
+   "id": "ricardo:1329675684",
+   "source": "ricardo",
+   "source_listing_id": "1329675684",
+   "url": "https://www.ricardo.ch/de/a/moomba-outback-2010-sportboot%2C-wakeboard-wakesurf-boot-1329675684/",
+   "title": "Moomba Outback 2010 Sportboot, Wakeboard- Wakesurf-Boot",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": 2010,
+   "price_chf": 26900,
+   "price_label": "CHF 26’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Wyssachen",
+   "canton": "BE",
+   "postcode": "4954",
+   "region": "N/A",
+   "lat": 47.0762288,
+   "lon": 7.824111,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 207,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-14",
+   "photo_url": "https://img.ricardostatic.ch/images/dd2ac1fd-452a-46bd-9070-c8a9de7eb3b8/t_600/moomba-outback-2010-sportboot-wakeboard-wakesurf-boot",
+   "thumb_url": "https://img.ricardostatic.ch/images/dd2ac1fd-452a-46bd-9070-c8a9de7eb3b8/t_600/moomba-outback-2010-sportboot-wakeboard-wakesurf-boot",
+   "description_excerpt": "Akzeptabel | Marke: Moomba",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 26900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-13 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "ski-boat in-bord"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1330296976": {
+   "id": "ricardo:1330296976",
+   "source": "ricardo",
+   "source_listing_id": "1330296976",
+   "url": "https://www.ricardo.ch/de/a/cranchi-hobby-190-inkl.-anh%C3%A4nger-1330296976/",
+   "title": "Cranchi Hobby 190 inkl. Anhänger",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "Cranchi",
+   "model": "Hobby 190",
+   "year": "N/A",
+   "price_chf": 8900,
+   "price_label": "CHF 8’900",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "yes",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Meisterschwanden",
+   "canton": "AG",
+   "postcode": "5616",
+   "region": "N/A",
+   "lat": 47.2944211,
+   "lon": 8.2285854,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 254,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-09-21",
+   "photo_url": "https://img.ricardostatic.ch/images/fa232d21-9878-43e0-9ef7-3382f9c50e17/t_600/cranchi-hobby-190-inkl-anhaenger",
+   "thumb_url": "https://img.ricardostatic.ch/images/fa232d21-9878-43e0-9ef7-3382f9c50e17/t_600/cranchi-hobby-190-inkl-anhaenger",
+   "description_excerpt": "Akzeptabel | Marke: Cranchi",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 8900
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-14 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": 2,
+    "bucket": "peu_infos",
+    "zone": "zone2",
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "engine_type",
+     "hp",
+     "width_m",
+     "length_m"
+    ],
+    "score": 5,
+    "non_confirme": true
+   }
+  },
+  "ricardo:1335907098": {
+   "id": "ricardo:1335907098",
+   "source": "ricardo",
+   "source_listing_id": "1335907098",
+   "url": "https://www.ricardo.ch/de/a/sch%C3%B6nes-motorboot-zum-verkaufen-1335907098/",
+   "title": "Schönes Motorboot zum Verkaufen",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 800,
+   "price_label": "CHF 800",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Bern",
+   "canton": "BE",
+   "postcode": "3018",
+   "region": "N/A",
+   "lat": 46.9364274,
+   "lon": 7.3906298,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 154,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-17",
+   "photo_url": "https://img.ricardostatic.ch/images/67b54815-8c5c-46e0-9d03-5dca78f2d558/t_600/schoenes-motorboot-zum-verkaufen",
+   "thumb_url": "https://img.ricardostatic.ch/images/67b54815-8c5c-46e0-9d03-5dca78f2d558/t_600/schoenes-motorboot-zum-verkaufen",
+   "description_excerpt": "Akzeptabel | Marke: Schweizer",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 800
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-15 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "type"
+    ],
+    "score": 0,
+    "non_confirme": false
+   }
+  },
+  "ricardo:1335968890": {
+   "id": "ricardo:1335968890",
+   "source": "ricardo",
+   "source_listing_id": "1335968890",
+   "url": "https://www.ricardo.ch/de/a/motorboot-1335968890/",
+   "title": "Motorboot",
+   "category": "open",
+   "category_label": "Open boats & day-cruisers",
+   "brand": "N/A",
+   "model": "N/A",
+   "year": "N/A",
+   "price_chf": 21000,
+   "price_label": "CHF 21’000",
+   "length_m": "N/A",
+   "width_m": "N/A",
+   "engine_type": "N/A",
+   "engine_brand": "N/A",
+   "engine_model": "N/A",
+   "hp": "N/A",
+   "kw": "N/A",
+   "fuel": "N/A",
+   "hours": "N/A",
+   "sail_area_m2": "N/A",
+   "berths": "N/A",
+   "material": "N/A",
+   "trailer": "N/A",
+   "mooring_included": "N/A",
+   "condition": "N/A",
+   "licence_leman": "N/A",
+   "town": "Bremgarten b. Bern",
+   "canton": "BE",
+   "postcode": "3047",
+   "region": "N/A",
+   "lat": 46.9776165,
+   "lon": 7.4352613,
+   "geo_precision": "town",
+   "distance_km_from_geneva": 160,
+   "distance_method": "osrm",
+   "seller_type": "N/A",
+   "posted_date": "2026-11-18",
+   "photo_url": "https://img.ricardostatic.ch/images/99509874-7e39-421b-9f12-943ef2529597/t_600/motorboot",
+   "thumb_url": "https://img.ricardostatic.ch/images/99509874-7e39-421b-9f12-943ef2529597/t_600/motorboot",
+   "description_excerpt": "Akzeptabel",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "status": "active",
+   "removed_on": "N/A",
+   "sent_in_digest": "N/A",
+   "price_changed_on": "N/A",
+   "previous_price_chf": "N/A",
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "price_chf": 21000
+    }
+   ],
+   "also_listed": "N/A",
+   "via_scanmarket": true,
+   "collecte": "ScanMarket (republication de ricardo.ch), lu par ScanMarket le 2026-11-23 ; offre jusqu’au 2026-12-16 ; à vérifier sur Ricardo",
+   "sm_scraped": "2026-11-23",
+   "confirmation": "non confirmé",
+   "via_alert": "N/A",
+   "alert_seen": "N/A",
+   "_filtre": {
+    "version": null,
+    "bucket": "excluded",
+    "zone": null,
+    "lake": null,
+    "opportunite": false,
+    "reasons": [
+     "price_out_of_range"
+    ],
+    "score": 0,
+    "non_confirme": false
    }
   }
  }
