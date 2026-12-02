@@ -10,7 +10,7 @@ any build that will NOT be sent (rebuilds, tests), otherwise tomorrow's digest w
 import argparse, json, shutil, subprocess, sys
 from datetime import date
 from pathlib import Path
-import store, digest, digest_fr, filtre
+import store, digest, digest_fr, filtre, health
 
 REPORT = Path(__file__).resolve().parent
 PROJECT = REPORT.parent
@@ -48,7 +48,7 @@ def main():
     import collect   # re-apply the current keyword rules so rule fixes take effect without re-scraping
     kept = []
     for r in rows:
-        if r["source"] in ("tutti", "anibis"):
+        if r["source"] in ("tutti", "anibis", "ricardo"):
             c = collect.classify_text(r["title"], r.get("snippet") or "")
             if c is None: continue
             r["category"] = c
@@ -58,6 +58,10 @@ def main():
             for k, v in collect.rich_fields(r["title"], r.get("snippet") or "").items(): r.setdefault(k, v)
             y = collect.year_from(r["title"] + " . " + (r.get("snippet") or ""))
             if y: r["year"] = y
+            if r.get("hp") is None and not r.get("engine"):        # re-apply engine-code / dimension rules without re-scraping
+                sp = collect.extract_specs(r["title"] + " . " + (r.get("snippet") or ""))
+                for k in ("engine", "engine_model", "engine_type", "length_m", "width_m"):
+                    if k in sp and r.get(k) in (None, ""): r[k] = sp[k]
         elif r["source"] == "bateau24":
             c = collect.b24_keep(r)
             if c is None: continue
@@ -74,7 +78,7 @@ def main():
     rows = collect.merge_duplicates(kept, collect.known_ids())   # idempotent; re-applies duplicate rules on --no-collect
     for s_ in status.values():
         if "kept" in s_: s_["kept"] = None
-    for src in ("tutti", "anibis", "bateau24", "lakeboat", "petitesannonces", "aquaboat"):
+    for src in ("tutti", "anibis", "bateau24", "lakeboat", "petitesannonces", "aquaboat", "ricardo"):
         if src in status: status[src]["kept"] = sum(1 for r in rows if r["source"] == src)
     st = store.load()
     changes, removed = store.merge(st, rows, status, today)
@@ -83,7 +87,11 @@ def main():
     if not a.no_enrich:
         filtre.enrich_records(active, fetch_missing=True, limit_fetches=40, cfg=cfg)
     daily = filtre.daily_candidates(active, today, cfg)
-    htm = digest_fr.render_filtre(daily, active, status, today, mode="daily")
+    kept_counts = {src: status[src].get("kept") for src in status if isinstance(status[src], dict) and "kept" in status[src]}
+    fund = None if a.no_collect else health.fundorama_status()
+    hdoc = health.build(today, status, kept_counts, fundorama=fund)
+    health.save(hdoc)
+    htm = digest_fr.render_filtre(daily, active, status, today, mode="daily", health=hdoc)
     out = REPORT / "digest" / f"{today}.html"
     out.parent.mkdir(exist_ok=True)
     out.write_text(htm)
@@ -127,7 +135,7 @@ def main():
         shot(out, pv / f"{today}-mobile.png", 390)
     print(json.dumps({"digest": str(out), "bytes": len(htm.encode()), "in_digest": len(daily),
                       "active": len(active), "price_changes": len(changes), "removed": len(removed),
-                      "filtre": filtre.counts(daily), "selection_initiale": sel_info,
+                      "filtre": filtre.counts(daily), "selection_initiale": sel_info, "health_flags": hdoc.get("flags_text"),
                       "status": {k: (v.get("ok"), v.get("error")) for k, v in status.items()}}, indent=1))
 
 if __name__ == "__main__":

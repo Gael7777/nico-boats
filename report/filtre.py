@@ -212,6 +212,11 @@ def classify(record, cfg=None, peers=None):
     cr = cfg["criteria"]
     reasons = []
     cat = record.get("category")
+    def finish(info):
+        # ScanMarket-origin ad last read by ScanMarket more than 3 days ago (or no longer listed by its site read directly):
+        # classified normally (visible on the site, tagged "non confirmé") but never put in the daily digest.
+        info["non_confirme"] = record.get("confirmation") == "non confirmé"
+        return info
     if cr.get("exclude_inflatables") and inflatable_reason(record, cfg):
         return {"bucket": "excluded", "zone": None, "lake": None, "opportunite": False,
                 "reasons": ["pneumatique", inflatable_reason(record, cfg)], "score": 0, "config_version": cfg.get("version")}
@@ -263,6 +268,11 @@ def classify(record, cfg=None, peers=None):
             or (length is not None and length >= 4.2 and (price is None or price >= 3000) and engine not in ("inboard", "electric", "none"))
         )
         if not plausible:
+            # Sparse ad (no power, size or engine type): not hidden any more, unless it is clearly junk (price < CHF 1'000).
+            # It goes to the compact "À vérifier (peu d'infos)" block of the digest and the site, never to the main sections.
+            if price is None or price >= 1000:
+                return finish({"bucket": "peu_infos", "zone": zone, "lake": lake, "opportunite": False, "reasons": unknown,
+                               "score": 5 + (10 if zone == "zone1" else 0), "config_version": cfg.get("version")})
             return {"bucket": "excluded", "zone": None, "lake": None, "opportunite": False, "reasons": ["implausible_unknown"], "score": 0}
         bucket = "a_verifier"
         reasons = unknown
@@ -273,7 +283,7 @@ def classify(record, cfg=None, peers=None):
         score = (100 if zone == "zone1" else 50) + (30 if opportunite else 0)
         if record.get("trailer") == "yes":
             score += 8
-    return {
+    return finish({
         "bucket": bucket,
         "zone": zone,
         "lake": lake,
@@ -281,7 +291,7 @@ def classify(record, cfg=None, peers=None):
         "reasons": reasons,
         "score": score,
         "config_version": cfg.get("version"),
-    }
+    })
 
 def is_opportunite(record, peers, cfg):
     ocfg = (cfg or {}).get("opportunite") or {}
@@ -350,6 +360,8 @@ def daily_candidates(records, today, cfg=None):
         info = classified[r["id"]]
         if info["bucket"] == "excluded":
             continue
+        if info.get("non_confirme"):
+            continue       # ScanMarket-only and not fresh: never in the digest, never counted as "new" until fresh again
         sent = r.get("sent_in_digest")
         if sent in (NA, None, ""):
             kept.append((r, info))
@@ -365,9 +377,11 @@ def selection_candidates(records, cfg=None):
     return [(r, classified[r["id"]]) for r in records if classified[r["id"]]["bucket"] != "excluded"]
 
 def counts(pairs):
-    c = {"zone1": 0, "zone2": 0, "a_verifier": 0, "opportunite": 0, "total": len(pairs)}
+    c = {"zone1": 0, "zone2": 0, "a_verifier": 0, "peu_infos": 0, "opportunite": 0, "total": len(pairs)}
     for r, info in pairs:
-        if info["bucket"] == "a_verifier":
+        if info["bucket"] == "peu_infos":
+            c["peu_infos"] += 1
+        elif info["bucket"] == "a_verifier":
             c["a_verifier"] += 1
         elif info["zone"] == "zone1":
             c["zone1"] += 1
@@ -478,13 +492,37 @@ def needs_enrich(record, cfg=None):
         return False
     return (hp is None or width is None or length is None or engine in (NA, None, "", "N/A"))
 
+def text_enrich(record):
+    """Fill hp / engine type / length / width from the ad's own text when only the NEW patterns can find them: outboard
+    model codes (BF90, DF70, E-TEC 60, Mercury 60 ELPT, F60...) and dimension pairs ("580x185", "5.80 x 1.85").
+    Returns True if something was filled."""
+    import collect
+    text = " . ".join(str(record.get(k) or "") for k in ("title", "description_excerpt") if record.get(k) not in (None, NA))
+    changed = False
+    if num(record.get("hp")) is None and num(record.get("kw")) is None:
+        ec = collect.engine_from_code(text)
+        if ec:
+            record["hp"], record["kw"] = ec[0], round(ec[0] * 0.7355, 1)
+            if record.get("engine_model") in (None, "", NA): record["engine_model"] = ec[1]
+            if record.get("engine_type") in (None, "", NA): record["engine_type"] = "outboard"
+            if record.get("licence_leman") in (None, "", NA): record["licence_leman"] = "yes (>10 CV)" if ec[0] > 10 else "no (≤10 CV)"
+            changed = True
+    if num(record.get("length_m")) is None and num(record.get("width_m")) is None:
+        dm = collect.dims_from_text(text)
+        if dm:
+            record["length_m"], record["width_m"] = dm; changed = True
+    return changed
+
 def enrich_records(records, fetch_missing=True, limit_fetches=40, cfg=None):
     """Fill missing hp/width/length/engine from cached (or, if few, fetched) detail pages.
     Mutates records in place. Returns the count of records updated."""
     cfg = cfg or load_config()
     updated = 0
     fetches = 0
+    text_filled = 0
     for r in records:
+        if r.get("category") in (cfg["criteria"].get("include_categories") or []) and text_enrich(r):
+            text_filled += 1
         if not needs_enrich(r, cfg):
             continue
         import collect
@@ -511,7 +549,7 @@ def enrich_records(records, fetch_missing=True, limit_fetches=40, cfg=None):
             r["kw"] = round(num(r["hp"]) * 0.7355, 1)
         if changed:
             updated += 1
-    log(f"enrich: updated {updated} records, fetches {fetches}")
+    log(f"enrich: updated {updated} records, fetches {fetches}, filled from text codes/dimensions {text_filled}")
     return updated
 
 def attach(record, info):
@@ -525,5 +563,6 @@ def attach(record, info):
         "opportunite": bool(info.get("opportunite")),
         "reasons": info.get("reasons") or [],
         "score": info.get("score") or 0,
+        "non_confirme": bool(info.get("non_confirme")),
     }
     return o

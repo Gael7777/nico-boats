@@ -54,3 +54,5 @@ td.na{color:#B5BFCA}.thumb{width:64px;height:48px;object-fit:cover;border-radius
 .tag.zone1{background:var(--teal)}.tag.zone2{background:var(--navy)}.tag.opp{background:var(--green)}.tag.check{background:var(--orange)}
 #f-zone{min-width:200px}
 @media (max-width:900px){.filtre-help{flex:1 1 100%}}
+
+.tag.sparse{background:#7B5EA7}.tag.sm{background:#5B6B84}.tag.unconf{background:#9AA5B1}

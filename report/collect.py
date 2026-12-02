@@ -3,7 +3,7 @@
 
 Sources that work from the box (2026-11-15): tutti.ch, anibis.ch (Next.js __NEXT_DATA__ JSON; since 2026-11-21 both
 answer the box with an interactive Cloudflare Turnstile page, see report/README.md; when blocked, their ads are read once a day
-through scanmarket.ch, which republishes them: collect_smg_via_scanmarket()),
+through scanmarket.ch, which republishes them: collect_via_scanmarket()),
 bateau24.ch = boat24.com Swiss site (server-rendered HTML; boot24.ch is the same site in German),
 lakeboat.ch (sitemap + MyListing detail pages), petitesannonces.ch (rubric lists), aquaboat.ch (dealer, public boats.json). Blocked: ricardo.ch (Cloudflare captcha /
 error 1015), boat24.com international domain (Cloudflare challenge; bateau24.ch works).
@@ -157,6 +157,48 @@ def year_from(text):
     if m and int(m.group(1)) <= cur: return int(m.group(1))
     return None
 
+# Outboard model codes -> power. Only used when the text gives no explicit "<n> CV/PS/HP/kW" (see extract_specs).
+# Honda BF90 / BF9.9D, Suzuki DF70 / DT40, Evinrude "E-TEC 60", Tohatsu MFS30, Yamaha F60 / F70AETL ("yamaha ... F60"),
+# Mercury "Mercury 60 ELPT" / "Mercury F 40 EFI" / "60 ELPT", "Honda 50" (brand + bare number).
+_NOT_UNIT = r"(?!\s*(?:cm|mm|m\b|kg|l\b|x\b|h\b|heures|std|ans\b|jahre|bar\b|volt|v\b|mph|kn\b|knoten|noeuds|places|personen|pers\b))"
+ENGINE_CODE_PATTERNS = [
+    (r"\bbf\s?-?(\d{1,3}(?:\.\d)?)(?:[a-z]{1,4}|\s[a-z])?\b", "BF"),
+    (r"\bd[ft]\s?-?(\d{1,3}(?:\.\d)?)(?:[a-z]{1,5})?\b", "DF"),
+    (r"\be-?tec\s*(?:g2\s*)?(\d{2,3})\b", "E-TEC"),
+    (r"\b(\d{2,3})\s?(?:hp\s?|ps\s?|cv\s?)?e-?tec\b", "E-TEC"),
+    (r"\bmfs?\s?-?(\d{1,3}(?:\.\d)?)[a-z]{0,5}\b", "MFS"),
+    (r"\byamaha\b[^.]{0,30}?\bf\s?-?(\d{2,3}(?:\.\d)?)[a-z]{0,6}\b", "F"),
+    (r"\bf\s?-?(\d{2,3}(?:\.\d)?)(?:aetl|aetx|fetl|fetx|eetl|eetx|aet|eet|fet|aelh|fetl)\b", "F"),
+    (r"\b(?:mercury|mariner)\s+(?:(?:verado|optimax|seapro|sea pro|four ?stroke|4t|pro xs)\s+)?(?:f\s?-?)?(\d{2,3}(?:\.\d)?)\s?(?:elpt|elhpt|exlpt|elpto|elh|el\b|xl|xxl|mlh|mh|efi|4t|cmh)?\b" + _NOT_UNIT, "Mercury"),
+    (r"\b(\d{2,3})\s?(?:elpt|elhpt|exlpt|elpto)\b", "Mercury"),
+    (r"\b(?:honda|suzuki|yamaha|tohatsu|johnson|evinrude|parsun|selva)\s+(\d{2,3}(?:\.\d)?)\b" + _NOT_UNIT, "brand"),
+]
+
+def engine_from_code(text):
+    """(hp, code) from an outboard model code in free text, else None. text may be raw; it is normalised here."""
+    t = norm(text).replace(",", ".")
+    for pat, kind in ENGINE_CODE_PATTERNS:
+        m = re.search(pat, t)
+        if not m: continue
+        hp = float(m.group(1))
+        if not (2 <= hp <= 350): continue
+        if kind == "brand" and hp < 5: continue
+        return hp, re.sub(r"\s+", " ", m.group(0).strip().upper())[:20]
+    return None
+
+def dims_from_text(text):
+    """(length_m, width_m) from "580x185" (cm), "5.80 x 1.85" or "5,80m x 1,85m"; None if not found."""
+    t = norm(text).replace(",", ".")
+    m = re.search(r"\b(\d{3,4})\s?(?:cm)?\s?[x×*]\s?(\d{3})\s?(?:cm)?\b(?!\s?[x×*]\s?\d)", t)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        if 300 <= a <= 1600 and 120 <= b <= 400 and a > b: return a / 100, b / 100
+    m = re.search(r"\b(\d{1,2}\.\d{1,2})\s*m?\s*[x×*]\s*(\d\.\d{1,2})\s*m?\b(?!\s?[x×*]\s?\d)", t)
+    if m:
+        a, b = float(m.group(1)), float(m.group(2))
+        if 1.8 <= a <= 16 and 0.8 <= b <= 6 and a > b: return a, b
+    return None
+
 def extract_specs(text):
     t = norm(text).replace(",", ".")
     out = {}
@@ -167,6 +209,10 @@ def extract_specs(text):
     else:
         m = re.search(r"(\d{1,3}(?:\.\d+)?)\s*kw\b", t)
         if m and 0.2 <= float(m.group(1)) <= 900: out["engine"] = f"{float(m.group(1)):g} kW"
+        if "engine" not in out:
+            ec = engine_from_code(text)
+            if ec:
+                out["engine"] = f"{ec[0]:g} CV"; out["engine_model"] = ec[1]; out["engine_type"] = "outboard"
     m = re.search(r"(?:longueur|lange|laenge|length|lunghezza|loa)\D{0,12}(\d{1,2}(?:\.\d{1,2})?)\s*m\b", t) or \
         re.search(r"\b(\d{1,2}\.\d{1,2})\s*m\b", t) or re.search(r"\b(\d{1,2}(?:\.\d{1,2})?)\s*(?:m|meter|metres|metre|mètres)\s*(?:x|lang|long)", t)
     if m and 1.8 <= float(m.group(1)) <= 16: out["length_m"] = float(m.group(1))
@@ -174,6 +220,8 @@ def extract_specs(text):
         # "Länge 475, Breite 200" / "longueur 520 cm": centimetres without a unit or with "cm"
         m = re.search(r"(?:longueur|lange|laenge|length|lunghezza|loa)\s*:?\s*(\d{3,4})\s*(?:cm\b)?(?!\d|\.\d)", t)
         if m and 180 <= int(m.group(1)) <= 1600: out["length_m"] = int(m.group(1)) / 100
+    dm = dims_from_text(text)       # an explicit "L x W" pair is more reliable than a stray "x.xx m" elsewhere in the text
+    if dm: out["length_m"], out["width_m"] = dm
     return out
 
 ENGINE_BRANDS = ["volvo penta", "mercruiser", "mercury", "yamaha", "honda", "suzuki", "tohatsu", "evinrude", "johnson", "mariner", "torqeedo", "selva", "yanmar", "nanni", "vetus", "nissan", "parsun", "minn kota", "epropulsion", "bukh", "bmw", "pleasurecraft", "indmar", "ilmor", "craftsman"]
@@ -190,6 +238,9 @@ def rich_fields(title, text):
         if mm and not re.match(r"^(avec|mit|with|en|in|et|und|a|de|du|pour|fur|sans|ohne)$", mm.group(1)): o["model"] = mm.group(1).upper() if len(mm.group(1)) <= 4 else mm.group(1).title()
     m = re.search(r"\b(\d{1,2}(?:\.\d{1,2})?)\s*(?:m)?\s*x\s*(\d(?:\.\d{1,2})?)\s*m\b", t)
     if m and 1.8 <= float(m.group(1)) <= 16 and 0.8 <= float(m.group(2)) <= 6: o["length_m"] = float(m.group(1)); o["width_m"] = float(m.group(2))
+    if "width_m" not in o:
+        dm = dims_from_text(title + " . " + text)
+        if dm: o["length_m"], o["width_m"] = dm
     m = re.search(r"(?:largeur|breite|width|larghezza)\D{0,10}(\d(?:\.\d{1,2})?)\s*m\b", t)
     if m and "width_m" not in o and 0.8 <= float(m.group(1)) <= 6: o["width_m"] = float(m.group(1))
     m = re.search(r"(?:largeur|breite|width|larghezza)\s*:?\s*(\d{2,3})\s*(?:cm\b)?(?!\d|\.\d)", t)
@@ -307,10 +358,12 @@ SCANMARKET_API = "https://scanmarket.ch/api/search"
 SCANMARKET_UA = "nico-boats-digest/1.0 (+https://github.com/Gael7777/nico-boats; one read per day)"
 SCANMARKET_PAGE_SIZE = 50
 SCANMARKET_CACHE = CACHE / "scanmarket"
+SM_SOURCES = ("tutti", "anibis", "ricardo")
+SM_FRESH_DAYS = 3        # ScanMarket re-reads an ad only now and then: older than this = "non confirmé" (never in the digest)
 
-def _scanmarket_page(sess, page, tries=4):
+def _scanmarket_page(sess, page, source, tries=4):
     url = SCANMARKET_API + "?" + "&".join(f"{k}={v}" for k, v in
-                                          [("q", ""), ("category", "boats"), ("sources", "tutti,anibis"), ("page", page), ("page_size", SCANMARKET_PAGE_SIZE)])
+                                          [("q", ""), ("category", "boats"), ("sources", source), ("page", page), ("page_size", SCANMARKET_PAGE_SIZE)])
     last = None
     for i in range(tries):
         try:
@@ -330,22 +383,12 @@ def _scanmarket_page(sess, page, tries=4):
             last = str(e)[:160]; log("scanmarket ERR", last, url); time.sleep(5 * 2 ** i)
     raise RuntimeError(f"ScanMarket page {page}: {last}")
 
-def fetch_scanmarket(today=None, max_pages=30, delay=1.5):
-    """One pass over ScanMarket's boats category (tutti + anibis). Returns (items, meta). Reuses today's cached pass."""
-    import datetime
-    today = today or datetime.date.today().isoformat()
-    SCANMARKET_CACHE.mkdir(exist_ok=True)
-    f = SCANMARKET_CACHE / f"{today}.json"
-    if f.exists():
-        d = json.loads(f.read_text())
-        if d.get("meta", {}).get("complete"):
-            log("scanmarket: reusing today's pass", f.name); d["meta"]["reused_cache"] = True
-            return d["items"], d["meta"]
-    sess = requests.Session(); sess.headers.update({"User-Agent": SCANMARKET_UA, "Accept": "application/json"})
+def _scanmarket_pass(sess, source, max_pages=30, delay=1.5):
+    """One complete read of ScanMarket's boats category for ONE source. Returns (items, per-source meta)."""
     items, seen, total, pages, err, has_more = [], set(), None, 0, None, True
     for page in range(1, max_pages + 1):
         try:
-            d = _scanmarket_page(sess, page)
+            d = _scanmarket_page(sess, page, source)
         except Exception as e:
             err = str(e)[:200]; log("scanmarket stop:", err); break
         pages += 1
@@ -354,41 +397,97 @@ def fetch_scanmarket(today=None, max_pages=30, delay=1.5):
         new = 0
         for it in batch:
             k = (str(it.get("source") or "").lower(), str(it.get("source_listing_id") or ""))
-            if k[0] not in ("tutti", "anibis") or not k[1] or k in seen: continue
+            if k[0] != source or not k[1] or k in seen: continue
             seen.add(k); items.append(it); new += 1
         has_more = bool(d.get("has_more"))
-        log(f"scanmarket page {page}: +{new} (total {total})")
+        log(f"scanmarket {source} page {page}: +{new} (total {total})")
         if not has_more or not batch: break
         time.sleep(delay)
     complete = err is None and not has_more and total is not None and len(items) >= 0.97 * total
-    meta = {"fetched_at": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "pages": pages, "total_reported": total, "unique": len(items),
-            "complete": complete, "error": err,
-            "by_source": {s: sum(1 for it in items if str(it.get("source")).lower() == s) for s in ("tutti", "anibis")}}
-    f.write_text(json.dumps({"meta": meta, "items": items}, ensure_ascii=False))
-    return items, meta
+    return items, {"pages": pages, "total_reported": total, "unique": len(items), "complete": complete, "error": err,
+                   "fetched_at": time.strftime("%Y-%m-%dT%H:%M:%S%z")}
 
-def scanmarket_rows(items, wanted=("tutti", "anibis")):
+def fetch_scanmarket(sources=("tutti", "anibis"), today=None, max_pages=30, delay=1.5):
+    """One pass per day and per source over ScanMarket's boats category (pages cached in cache/scanmarket/<date>.json;
+    a rerun the same day reuses every source already read and only fetches the missing ones).
+    Returns (items, meta); meta["per_source"][src] holds each source's own pass information."""
+    import datetime
+    today = today or datetime.date.today().isoformat()
+    SCANMARKET_CACHE.mkdir(exist_ok=True)
+    f = SCANMARKET_CACHE / f"{today}.json"
+    items, per = [], {}
+    if f.exists():
+        d = json.loads(f.read_text()); items = d.get("items", [])
+        per = d.get("meta", {}).get("per_source")
+        if per is None:     # cache written before Ricardo was added: one tutti + anibis pass
+            m0 = d.get("meta", {})
+            per = {s: {"pages": m0.get("pages"), "total_reported": m0.get("by_source", {}).get(s), "unique": m0.get("by_source", {}).get(s),
+                       "complete": bool(m0.get("complete")), "error": m0.get("error"), "fetched_at": m0.get("fetched_at")} for s in ("tutti", "anibis")}
+    todo = [s for s in sources if not (per.get(s) or {}).get("complete")]
+    reused = [s for s in sources if s not in todo]
+    if reused: log("scanmarket: reusing today's pass for", ",".join(reused))
+    if todo:
+        sess = requests.Session(); sess.headers.update({"User-Agent": SCANMARKET_UA, "Accept": "application/json"})
+        for i, src in enumerate(todo):
+            if i: time.sleep(delay)
+            new_items, m = _scanmarket_pass(sess, src, max_pages, delay)
+            items = [it for it in items if str(it.get("source") or "").lower() != src] + new_items
+            per[src] = m
+    meta = {"per_source": per, "reused": reused,
+            "fetched_at": max((per[s].get("fetched_at") or "") for s in sources),
+            "pages": sum((per[s].get("pages") or 0) for s in sources if s in todo),
+            "total_reported": sum((per[s].get("total_reported") or 0) for s in sources),
+            "unique": sum((per[s].get("unique") or 0) for s in sources),
+            "complete": all(per[s].get("complete") for s in sources),
+            "error": "; ".join(f"{s}: {per[s]['error']}" for s in sources if per[s].get("error")) or None,
+            "by_source": {s: sum(1 for it in items if str(it.get("source")).lower() == s) for s in SM_SOURCES}}
+    if todo:
+        f.write_text(json.dumps({"meta": meta, "items": items}, ensure_ascii=False))
+    return [it for it in items if str(it.get("source") or "").lower() in sources], meta
+
+def sm_age_days(sm_day, today=None):
+    """Whole days between ScanMarket's own scrape date and today (None if unknown)."""
+    import datetime
+    try:
+        t = datetime.date.fromisoformat(today) if today else datetime.date.today()
+        return (t - datetime.date.fromisoformat(str(sm_day)[:10])).days
+    except Exception:
+        return None
+
+def scanmarket_rows(items, wanted=("tutti", "anibis"), today=None):
     """ScanMarket items -> collector rows in the same shape as collect_smg(). Accessories / engines / trailers / parts
-    (classify_text None), unpriced ads and ads above PRICE_CAP are dropped like for the direct tutti / anibis scrape."""
+    (classify_text None), unpriced ads and ads above PRICE_CAP are dropped like for the direct tutti / anibis scrape.
+    Every row carries sm_scraped = the day ScanMarket itself read the ad; store.merge turns that into
+    confirmation = "frais" (<= SM_FRESH_DAYS days) or "non confirmé" (older: shown on the site, never put in the digest).
+    Ricardo ads (no direct reader: Cloudflare captcha) keep their original ricardo.ch link."""
+    import datetime
     try:
         old = json.loads((ROOT.parent / "data" / "listings.json").read_text())["records"]
     except Exception:
         old = {}
-    res, dropped = [], {"not_boat": 0, "price": 0, "stale": 0}
+    now_iso = (today or datetime.date.today().isoformat()) + "T00:00:00"
+    res, dropped = [], {"not_boat": 0, "price": 0, "stale": 0, "ended": 0}
     for it in items:
         src = str(it.get("source") or "").lower()
         if src not in wanted: continue
         lid = str(it.get("source_listing_id")).strip()
         title = re.sub(r"\s+", " ", it.get("title") or "").strip()
         body = (it.get("description") or "").strip()
+        if src == "ricardo":
+            if (it.get("condition") or "") and norm(it["condition"]) not in norm(body): body = (body + " . Zustand: " + it["condition"]).strip(" .")
+            if it.get("end_at") and str(it["end_at"]) < now_iso: dropped["ended"] += 1; continue
         o = old.get(f"{src}:{lid}")
-        if o and o.get("title") not in (None, "", "N/A"):
+        if o and src in ("tutti", "anibis") and o.get("title") not in (None, "", "N/A"):
             # known ad: keep the French title / text read on the French site; ScanMarket's German text is added for specs
             fr = o.get("description_excerpt") if o.get("description_excerpt") not in (None, "", "N/A") else ""
             title, body = o["title"], (fr + " . " + body).strip(" .")
         cat = classify_text(title, body)
         if cat is None: dropped["not_boat"] += 1; continue
-        p = it.get("price_chf")
+        if src == "ricardo":
+            p = it.get("price_chf")
+            if not isinstance(p, (int, float)): p = it.get("buy_now_price") if isinstance(it.get("buy_now_price"), (int, float)) else it.get("bid_price")
+        else:
+            p = it.get("price_chf")
         price = int(round(float(p))) if isinstance(p, (int, float)) else None
         # ScanMarket re-reads an ad only now and then (scraped_at from 24 Oct to today on 2026-11-23). Data older than
         # what we already hold must not win: no price "change" back to an old price, no resurrection of an ad we saw go.
@@ -399,40 +498,109 @@ def scanmarket_rows(items, wanted=("tutti", "anibis")):
                 price = int(o["price_chf"])
         if price is None or price > PRICE_CAP or 0 < price < 150: dropped["price"] += 1; continue
         rid = f"{src}:{lid}"
-        r = {"id": rid, "source": src, "title": title, "category": cat, "price_chf": price,
-             "price_label": f"CHF {price:,}".replace(",", "’") if price else "gratuit",
+        if src == "ricardo":
+            url = it.get("listing_url") or ""
+            if not url.startswith("https://www.ricardo.ch/"): url = f"https://www.ricardo.ch/de/a/{lid}/"
+            auction = (it.get("sale_type") or "") == "Auktion"
+            label = (f"CHF {price:,}".replace(",", "’") + (" (enchère en cours)" if auction else "")) if price else "gratuit"
+            end = str(it.get("end_at") or "")[:10]
+            note = (f"ScanMarket (republication de ricardo.ch), lu par ScanMarket le {sm_day or 'N/A'}"
+                    + (f" ; {'enchère' if auction else 'offre'} jusqu’au {end}" if end else "") + " ; à vérifier sur Ricardo")
+        else:
+            url = f"https://www.{src}.ch/fr/vi/{lid}"
+            label = f"CHF {price:,}".replace(",", "’") if price else "gratuit"
+            note = f"ScanMarket (republication de {src}.ch), lu par ScanMarket le {sm_day or 'N/A'}"
+        r = {"id": rid, "source": src, "title": title, "category": cat, "price_chf": price, "price_label": label,
              "postcode": it.get("postal_code"), "town": it.get("city"), "canton": (it.get("canton") or None),
-             "url": f"https://www.{src}.ch/fr/vi/{lid}", "thumb": it.get("image_url"), "photo": it.get("image_url"),
+             "url": url, "thumb": it.get("image_url"), "photo": it.get("image_url"),
              "posted": (it.get("posted_at") or "")[:10] or None, "snippet": body[:1500], "lat": None, "lon": None,
-             "via_scanmarket": True, "collecte": f"ScanMarket (republication de {src}.ch), lu par ScanMarket le {sm_day or 'N/A'}"}
+             "via_scanmarket": True, "sm_scraped": sm_day or None, "collecte": note}
         if r["canton"] and r["canton"] not in CH_CANTONS: r["canton"] = None
         if o and o.get("geo_precision") == "listing coordinates" and isinstance(o.get("lat"), (int, float)):
             r["lat"], r["lon"] = o["lat"], o["lon"]          # keep the exact coordinates tutti / anibis gave us earlier
         r.update(extract_specs(title + " . " + body))
         for k, v in rich_fields(title, body).items(): r.setdefault(k, v)
         res.append(r)
-    STATUS.setdefault("_scanmarket", {}).update({"dropped_not_boat": dropped["not_boat"], "dropped_price": dropped["price"], "skipped_stale": dropped["stale"]})
+    st = STATUS.setdefault("_scanmarket", {})
+    st["dropped_not_boat"] = st.get("dropped_not_boat", 0) + dropped["not_boat"]
+    st["dropped_price"] = st.get("dropped_price", 0) + dropped["price"]
+    st["skipped_stale"] = st.get("skipped_stale", 0) + dropped["stale"]
+    st["dropped_ended"] = st.get("dropped_ended", 0) + dropped["ended"]
+    fresh = sum(1 for r in res if (sm_age_days(r.get("sm_scraped"), today) or 99) <= SM_FRESH_DAYS)
+    st["rows"] = st.get("rows", 0) + len(res); st["rows_fresh"] = st.get("rows_fresh", 0) + fresh
     return res
 
-def collect_smg_via_scanmarket(sources):
-    """Fallback for blocked tutti / anibis. Sets STATUS[src] per source; ok=True only after a COMPLETE pass
-    (store.merge marks absent ads removed only for ok sources)."""
-    items, meta = fetch_scanmarket()
-    STATUS["_scanmarket"] = {k: meta.get(k) for k in ("fetched_at", "pages", "total_reported", "unique", "complete", "error", "by_source", "reused_cache")}
-    rows = scanmarket_rows(items, sources)
+def collect_via_scanmarket(sources, today=None):
+    """One ScanMarket read per day. sources = ["ricardo"] normally, plus "tutti" / "anibis" when their direct scrape is
+    blocked. Sets STATUS[src] per source; ok=True only after a COMPLETE pass (store.merge marks absent ScanMarket-origin
+    ads removed only for ok sources)."""
+    items, meta = fetch_scanmarket(tuple(sources), today=today)
+    STATUS["_scanmarket"] = {k: meta.get(k) for k in ("fetched_at", "pages", "total_reported", "unique", "complete", "error", "by_source")}
+    STATUS["_scanmarket"]["reused_cache"] = bool(meta.get("reused"))
+    STATUS["_scanmarket"]["per_source"] = {s: meta["per_source"].get(s) for s in sources}
+    rows = scanmarket_rows(items, sources, today=today)
     try:
         stored = json.loads((ROOT.parent / "data" / "listings.json").read_text())["records"].values()
     except Exception:
         stored = []
     for src in sources:
+        pm = meta["per_source"].get(src) or {}
         n_items = meta["by_source"].get(src, 0)
         n_active = sum(1 for v in stored if v.get("source") == src and v.get("status") == "active")
-        complete = bool(meta["complete"]) and n_items > 0 and n_items >= 0.5 * n_active   # sanity guard against a mass "removed"
+        complete = bool(pm.get("complete")) and n_items > 0 and n_items >= 0.5 * n_active   # sanity guard against a mass "removed"
         prev = STATUS.get(src) or {}
-        STATUS[src] = {"ok": complete, "via": "scanmarket", "partial": not complete and n_items > 0, "raw": n_items,
+        STATUS[src] = {**{k: v for k, v in prev.items() if k in ("probe_http", "attempts", "blocked_attempts")},
+                       "ok": complete, "via": "scanmarket", "partial": not complete and n_items > 0, "raw": n_items,
                        "direct_error": prev.get("error"), "error": None if complete else
-                       ("passage ScanMarket incomplet" + (f" : {meta['error']}" if meta.get("error") else "") if n_items else
-                        (meta.get("error") or "ScanMarket sans annonce"))}
+                       ("passage ScanMarket incomplet" + (f" : {pm.get('error')}" if pm.get("error") else "") if n_items else
+                        (pm.get("error") or "ScanMarket sans annonce"))}
+    return rows
+
+def apply_alerts(rows, today=None):
+    """Ricardo saved-search alert e-mails (report/alerts.py reads the text dumps kept outside the repo). An ad that ScanMarket
+    already returned gets via_alert + alert_seen (the alert counts as a fresh sighting); an ad ScanMarket does not know yet
+    becomes an alert-only ricardo row (clean ricardo.ch link, title / price from the mail when present, no specs but the ones
+    in the title). NOT checked against a real alert e-mail yet: see the docstring of report/alerts.py."""
+    import datetime
+    import alerts as A
+    today = today or datetime.date.today().isoformat()
+    try:
+        ads, st = A.read_alerts(today)
+    except Exception as e:
+        ads, st = [], {"error": str(e)[:200]}
+    by_id = {r["id"]: r for r in rows}
+    n_new = n_known = n_ended = 0
+    try:
+        old = json.loads((ROOT.parent / "data" / "listings.json").read_text())["records"]
+    except Exception:
+        old = {}
+    for a in ads:
+        rid = f"ricardo:{a['id']}"
+        r = by_id.get(rid)
+        if r is not None:
+            r["via_alert"], r["alert_seen"] = True, a["alert_seen"]
+            if r.get("price_chf") in (None, "N/A") and a.get("price_chf"):
+                r["price_chf"], r["price_label"] = a["price_chf"], f"CHF {a['price_chf']:,}".replace(",", "’")
+            r["collecte"] = (r.get("collecte") or "") + f" ; vu dans une alerte Ricardo le {a['alert_seen']}"
+            n_known += 1; continue
+        o = old.get(rid)
+        if o and o.get("status") == "removed" and a["alert_seen"] <= str(o.get("removed_on") or ""):
+            n_ended += 1; continue
+        title = a["title"]
+        if o and a.get("title_from_slug") and o.get("title") not in (None, "", "N/A"): title = o["title"]
+        price = a.get("price_chf")
+        if price is not None and (price > PRICE_CAP or 0 < price < 150): continue
+        label = f"CHF {price:,}".replace(",", "’") if price else "prix à vérifier"
+        r = {"id": rid, "source": "ricardo", "title": title, "category": classify_text(title, "") or "open",
+             "price_chf": price, "price_label": label, "postcode": None, "town": None, "canton": None, "url": a["url"],
+             "thumb": None, "photo": None, "posted": a["alert_seen"], "snippet": "", "lat": None, "lon": None,
+             "via_scanmarket": False, "via_alert": True, "alert_seen": a["alert_seen"],
+             "collecte": f"alerte Ricardo (e-mail) du {a['alert_seen']} ; titre et prix lus dans l’e-mail, à vérifier sur Ricardo"}
+        r.update(extract_specs(title))
+        for k, v in rich_fields(title, "").items(): r.setdefault(k, v)
+        rows.append(r); by_id[rid] = r; n_new += 1
+    STATUS["_alerts"] = {**st, "ads_in_alerts": len(ads), "matched_scanmarket": n_known, "alert_only_rows": n_new, "skipped_removed": n_ended}
+    if st.get("files_in_window"): log(f"ricardo alerts: {len(ads)} ads ({n_known} also in ScanMarket, {n_new} alert-only)")
     return rows
 
 # ---------------------------------------------------------------- bateau24.ch (boat24 Swiss site)
@@ -763,7 +931,7 @@ def collect_aquaboat():
     return res
 
 # ---------------------------------------------------------------- cross-source duplicates
-SOURCE_PRIORITY = ["bateau24", "tutti", "anibis", "lakeboat", "petitesannonces", "aquaboat"]
+SOURCE_PRIORITY = ["bateau24", "tutti", "anibis", "lakeboat", "petitesannonces", "aquaboat", "ricardo"]
 STOP = set("bateau bateaux boat boot a de du la le les avec mit und et en au aux pour fur vends vendre verkaufe zu verkaufen moteur motor motorboot bateau-moteur occasion cv ps hp ch chf the of sur from sport sports peche plaisance".split())
 
 def title_tokens(t):
@@ -902,35 +1070,75 @@ def add_geo(r):
     r["distance_km"], r["distance_method"] = road_km(r["lat"], r["lon"])
     return r
 
+# Cloudflare blocks of tutti / anibis are intermittent (blocked 17, 21, 23, 24 Nov; direct again from 25 Nov). A blocked
+# direct read is retried in-process before the ScanMarket fallback: after the first attempt the other sources are collected
+# (a few minutes), then up to DIRECT_RETRIES more attempts, each at least DIRECT_RETRY_WAIT seconds after the previous one.
+# Worst case on a blocked day: about 2 x DIRECT_RETRY_WAIT extra minutes (default 2 x 5 min). Override with the environment
+# variables NICO_DIRECT_RETRIES / NICO_DIRECT_RETRY_WAIT (seconds; 0 disables the wait, e.g. for tests).
+import os
+DIRECT_RETRIES = int(os.environ.get("NICO_DIRECT_RETRIES", "2"))
+DIRECT_RETRY_WAIT = int(os.environ.get("NICO_DIRECT_RETRY_WAIT", "300"))
+SMG_DIRECT = ("tutti", "anibis")
+
 def main():
     all_rows = []
-    for name, fn in [("tutti", lambda: collect_smg("tutti")), ("anibis", lambda: collect_smg("anibis")), ("bateau24", collect_b24),
-                     ("lakeboat", collect_lakeboat), ("petitesannonces", collect_petitesannonces), ("aquaboat", collect_aquaboat)]:
+    attempts = {s: 0 for s in SMG_DIRECT}; blocked_n = {s: 0 for s in SMG_DIRECT}
+
+    def try_direct(name, fn):
+        attempts[name] += 1
+        try:
+            all_rows.extend(fn()); return True
+        except Blocked as e:
+            blocked_n[name] += 1
+            STATUS[name] = {"ok": False, "blocked": True, "error": str(e)[:300]}; log("SOURCE BLOCKED", name, e)
+        except Exception as e:
+            STATUS[name] = {"ok": False, "error": str(e)[:200]}; log("SOURCE FAILED", name, e)
+        return False
+
+    t_last = time.time()
+    for name in SMG_DIRECT:
+        try_direct(name, lambda n=name: collect_smg(n))
+    for name, fn in [("bateau24", collect_b24), ("lakeboat", collect_lakeboat), ("petitesannonces", collect_petitesannonces), ("aquaboat", collect_aquaboat)]:
         try:
             all_rows += fn()
         except Blocked as e:
             STATUS[name] = {"ok": False, "blocked": True, "error": str(e)[:300]}; log("SOURCE BLOCKED", name, e)
         except Exception as e:
             STATUS[name] = {"ok": False, "error": str(e)[:200]}; log("SOURCE FAILED", name, e)
-    # tutti / anibis blocked or failing -> their ads through ScanMarket (one pass per day)
-    fallback = [s for s in ("tutti", "anibis") if not (STATUS.get(s) or {}).get("ok")]
-    if fallback:
-        try:
-            all_rows += collect_smg_via_scanmarket(fallback)
-        except Exception as e:
-            STATUS["_scanmarket"] = {"error": str(e)[:200]}; log("SCANMARKET FAILED", e)
-    for r in all_rows:
-        if r["source"] in ("tutti", "anibis") and not r.get("via_scanmarket"):
-            r["via_scanmarket"] = False; r["collecte"] = "direct (" + r["source"] + ".ch)"
-    # Ricardo: try once; record status honestly (Cloudflare captcha from the box; no captcha solving, no borrowed cookies)
+    for k in range(DIRECT_RETRIES):
+        todo = [s for s in SMG_DIRECT if not (STATUS.get(s) or {}).get("ok")]
+        if not todo: break
+        wait = max(0, DIRECT_RETRY_WAIT - (time.time() - t_last))
+        log(f"direct retry {k + 1}/{DIRECT_RETRIES} for {','.join(todo)} in {wait:.0f}s")
+        time.sleep(wait); t_last = time.time()
+        for name in todo:
+            try_direct(name, lambda n=name: collect_smg(n))
+    for name in SMG_DIRECT:
+        STATUS.setdefault(name, {}).update({"attempts": attempts[name], "blocked_attempts": blocked_n[name]})
+    # Ricardo: always read through ScanMarket (no direct reader: Cloudflare captcha, never bypassed). tutti / anibis too if
+    # their direct read still failed after the retries. One ScanMarket pass per day and per source (cached).
+    fallback = [s for s in SMG_DIRECT if not (STATUS.get(s) or {}).get("ok")]
+    # Ricardo direct probe first (one request, to keep the status honest); the ScanMarket read then fills STATUS["ricardo"]
     try:
         r = S.get("https://www.ricardo.ch/fr/s/bateau", timeout=30)
         blocked = r.status_code != 200 or "Captcha" in r.text[:3000] or "Just a moment" in r.text[:3000]
         STATUS["ricardo"] = {"ok": False, "kept": 0, "probe_http": r.status_code,
                              "error": f"HTTP {r.status_code}, page captcha / contrôle Cloudflare" if blocked else
-                                      "page joignable ce jour (HTTP 200), mais Ricardo est d’habitude derrière un captcha ; pas encore de lecteur"}
+                                      "page joignable ce jour (HTTP 200), mais Ricardo est d’habitude derrière un captcha ; pas de lecteur direct"}
     except Exception as e:
         STATUS["ricardo"] = {"ok": False, "error": str(e)[:200], "kept": 0}
+    try:
+        all_rows += collect_via_scanmarket(["ricardo"] + fallback)
+    except Exception as e:
+        STATUS["_scanmarket"] = {"error": str(e)[:200]}; log("SCANMARKET FAILED", e)
+        STATUS["ricardo"].setdefault("error", str(e)[:200])
+    try:
+        apply_alerts(all_rows)
+    except Exception as e:
+        log("ALERTS FAILED", e); STATUS["_alerts"] = {"error": str(e)[:200]}
+    for r in all_rows:
+        if r["source"] in SMG_DIRECT and not r.get("via_scanmarket"):
+            r["via_scanmarket"] = False; r["collecte"] = "direct (" + r["source"] + ".ch)"
     STATUS["facebook_marketplace"] = {"ok": False, "error": "nécessite une session Facebook connectée ; non collecté", "kept": 0}
     STATUS["swissboat.ch"] = {"ok": False, "error": "mur anti-robot (Anubis) ; non collecté", "kept": 0}
     # geo

@@ -2,7 +2,8 @@
 """Master store: /workspace/projects/nico-boats/data/listings.json (+ listings.csv).
 One record per boat, stable id "<source>:<listing id>". Missing values are the string "N/A".
 Merging rules: new id -> first_seen=today; known id -> fields refreshed, last_seen=today, price change
-appended to price_history; active id not seen today (and its source succeeded today) -> status=removed."""
+appended to price_history; active id not seen today (and its source succeeded today) -> status=removed, except ScanMarket-origin tutti/anibis ads when
+their site is read directly again (-> confirmation = non confirmé). ScanMarket-origin ads carry sm_scraped + confirmation (frais / non confirmé)."""
 import csv, json, re
 from pathlib import Path
 
@@ -18,7 +19,31 @@ FIELDS = ["id", "source", "source_listing_id", "url", "title", "category", "cate
           "licence_leman", "town", "canton", "postcode", "region", "lat", "lon", "geo_precision",
           "distance_km_from_geneva", "distance_method", "seller_type", "posted_date", "photo_url", "thumb_url",
           "description_excerpt", "first_seen", "last_seen", "status", "removed_on", "sent_in_digest",
-          "price_changed_on", "previous_price_chf", "price_history", "also_listed", "via_scanmarket", "collecte"]
+          "price_changed_on", "previous_price_chf", "price_history", "also_listed", "via_scanmarket", "collecte",
+          "sm_scraped", "confirmation", "via_alert", "alert_seen"]
+
+ALERT_FRESH_DAYS = 7      # Ricardo alert e-mails (report/alerts.py)
+SM_FRESH_DAYS = 3    # keep in step with collect.SM_FRESH_DAYS
+FRESH, UNCONFIRMED = "frais", "non confirmé"
+
+def _age(day, today):
+    import datetime
+    try:
+        return (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(str(day)[:10])).days
+    except Exception:
+        return None
+
+def confirmation_for(rec, today):
+    """ScanMarket-origin or alert-origin ads only: "frais" if ScanMarket itself read the ad within the last SM_FRESH_DAYS
+    days, or a Ricardo alert e-mail mentioned it within ALERT_FRESH_DAYS days; else "non confirmé" (shown on the site, never
+    in the digest). Ads read directly: N/A."""
+    sm, al = rec.get("via_scanmarket") is True, rec.get("via_alert") is True
+    if not sm and not al: return NA
+    a = _age(rec.get("sm_scraped"), today) if sm else None
+    b = _age(rec.get("alert_seen"), today) if al else None
+    if a is not None and a <= SM_FRESH_DAYS: return FRESH
+    if b is not None and b <= ALERT_FRESH_DAYS: return FRESH
+    return UNCONFIRMED
 
 def _num(v):
     try:
@@ -34,7 +59,7 @@ def normalise(r):
               "price_chf": r.get("price_chf"), "price_label": r.get("price_label")})
     for k in ["brand", "model", "year", "length_m", "width_m", "engine_type", "engine_brand", "engine_model", "fuel", "hours",
               "sail_area_m2", "berths", "material", "trailer", "mooring_included", "condition", "town", "canton", "postcode",
-              "region", "lat", "lon", "geo_precision", "distance_method", "seller_type", "via_scanmarket", "collecte"]:
+              "region", "lat", "lon", "geo_precision", "distance_method", "seller_type", "via_scanmarket", "collecte", "sm_scraped", "via_alert", "alert_seen"]:
         if r.get(k) not in (None, "", []): o[k] = r[k]
     if r.get("distance_km") is not None: o["distance_km_from_geneva"] = r["distance_km"]
     o["posted_date"] = r.get("posted") or NA
@@ -84,6 +109,7 @@ def merge(store, rows, status, today):
         if old is None:
             n.update({"first_seen": today, "last_seen": today, "status": "active", "removed_on": NA, "sent_in_digest": NA,
                       "price_changed_on": NA, "previous_price_chf": NA, "price_history": [{"date": today, "price_chf": n["price_chf"]}]})
+            n["confirmation"] = confirmation_for(n, today)
             recs[n["id"]] = n
         else:
             keep = {k: old.get(k, NA) for k in ["first_seen", "sent_in_digest", "price_history", "price_changed_on", "previous_price_chf"]}
@@ -95,6 +121,9 @@ def merge(store, rows, status, today):
             for k in FIELDS:
                 if n.get(k) == NA and old.get(k, NA) != NA and k not in ("removed_on",): n[k] = old[k]
             n.update(keep); n.update({"last_seen": today, "status": "active", "removed_on": NA})
+            if n.get("via_scanmarket") is not True:      # read directly now: no ScanMarket caveat any more
+                n["sm_scraped"] = NA
+            n["confirmation"] = confirmation_for(n, today)
             recs[n["id"]] = n
     ok_sources = {s for s, v in status.items() if v.get("ok")}
     # Through ScanMarket (tutti / anibis fallback) a complete pass only covers what ScanMarket indexes (~550 of the
@@ -104,7 +133,17 @@ def merge(store, rows, status, today):
     for k, v in recs.items():
         if k not in seen and v["status"] == "active" and v["source"] in ok_sources:
             if v["source"] in via_sm and v.get("via_scanmarket") is not True: continue
+            if v.get("via_alert") is True and v.get("via_scanmarket") is not True:
+                continue          # known only from an alert e-mail: absence from today's files proves nothing; it just ages (non confirmé)
+            if v.get("via_scanmarket") is True and v["source"] not in via_sm:
+                # ScanMarket-origin ad whose site (tutti / anibis) is read directly again today and does not list it: ScanMarket
+                # often keeps ads that are already deleted. Do not flip it to "removed" on that evidence alone; mark it
+                # "non confirmé" (hidden from the digest) so it is neither counted as new nor lost.
+                v["confirmation"] = UNCONFIRMED; continue
             v["status"], v["removed_on"] = "removed", today; removed.append(k)
+    for k, v in recs.items():
+        if v.get("status") == "active" and (v.get("via_scanmarket") is True or v.get("via_alert") is True) and k not in seen and v.get("confirmation") != UNCONFIRMED:
+            v["confirmation"] = confirmation_for(v, today)      # not read today: ages with the date ScanMarket last read it
     store["updated"] = today; store["sources"] = status
     return changes, removed
 

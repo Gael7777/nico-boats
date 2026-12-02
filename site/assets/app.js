@@ -68,8 +68,11 @@
       const f = filtreOf(r);
       if (filtreOn && f.bucket === "excluded") return false;
       if (filtreOn && !f.bucket) return false;
+      if (filtreOn && f.bucket === "peu_infos" && zone !== "peu_infos") return false;   // sparse ads: only through their own filter
       if (zone === "opportunite" && !f.opportunite) return false;
       else if (zone === "a_verifier" && f.bucket !== "a_verifier") return false;
+      else if (zone === "peu_infos" && f.bucket !== "peu_infos") return false;
+      else if (zone === "non_confirme" && !(f.non_confirme || r.confirmation === "non confirmé")) return false;
       else if (zone === "zone1" && !(f.zone === "zone1" && f.bucket !== "excluded")) return false;
       else if (zone === "zone2" && !(f.zone === "zone2" && f.bucket !== "excluded")) return false;
       if (!cats.has(r.category)) return false;
@@ -98,9 +101,13 @@
   const tags = (r) => {
     const f = filtreOf(r);
     let s = (daysSince(r.first_seen) < 1 && r.status === "active" ? '<span class="tag new">nouveau</span> ' : "") + (r.status === "removed" ? '<span class="tag removed">retiré</span> ' : "");
-    if (f.bucket === "a_verifier") s += '<span class="tag check">à vérifier</span> ';
+    if (f.bucket === "peu_infos") s += '<span class="tag sparse">à vérifier (peu d’infos)</span> ';
+    else if (f.bucket === "a_verifier") s += '<span class="tag check">à vérifier</span> ';
     else if (f.zone === "zone1") s += `<span class="tag zone1">Zone 1${f.lake ? " · " + esc(f.lake) : ""}</span> `;
     else if (f.zone === "zone2" && f.bucket !== "excluded") s += '<span class="tag zone2">Zone 2</span> ';
+    if (r.via_scanmarket === true) s += `<span class="tag sm" title="${esc(r.collecte || "")}">via ScanMarket${r.source === "ricardo" ? ", à vérifier sur Ricardo" : ""}</span> `;
+    if (r.via_alert === true && r.via_scanmarket !== true) s += `<span class="tag sm" title="${esc(r.collecte || "")}">alerte Ricardo, à vérifier sur Ricardo</span> `;
+    if (f.non_confirme || r.confirmation === "non confirmé") s += '<span class="tag unconf" title="Lue par ScanMarket il y a plus de 3 jours (ou alerte Ricardo de plus de 7 jours), ou plus listée par le site : jamais envoyée dans le digest">non confirmé</span> ';
     if (f.opportunite) s += '<span class="tag opp">Très bonne opportunité</span> ';
     if (typeof r.price_chf === "number" && r.price_chf < 10000) s += '<span class="tag cheap">&lt;10k</span> ';
     if (typeof r.distance_km_from_geneva === "number" && r.distance_km_from_geneva <= 80) s += '<span class="tag near">près de GE</span>';
@@ -114,7 +121,7 @@
     if (k === "category") return `<td>${catHtml(v)}</td>`;
     if (k === "price_chf") return `<td class="num"><span class="price ${typeof v === "number" && v < 10000 ? "cheap" : ""}">${chf(v)}</span>${has(r.previous_price_chf) ? `<div class="na">avant ${chf(r.previous_price_chf)}</div>` : ""}</td>`;
     if (k === "url") return `<td><a class="btn small" href="${esc(v)}" target="_blank" rel="noopener">Voir l’annonce →</a></td>`;
-    if (k === "source") return `<td>${esc(SRC[v] || v)}</td>`;
+    if (k === "source") return `<td>${esc(SRC[v] || v)}${r.via_scanmarket === true ? " (via ScanMarket)" : r.via_alert === true ? " (alerte)" : ""}</td>`;
     if (k === "engine_type") return `<td>${esc({ outboard: "hors-bord", inboard: "in-bord", electric: "électrique", none: "sans moteur" }[v] || v)}</td>`;
     if (k === "trailer") return `<td>${v === "yes" ? "oui" : v === "no" ? "non" : "N/A"}</td>`;
     if (k === "status") return `<td>${v === "active" ? "actif" : v === "removed" ? "retiré" : esc(v)}</td>`;
@@ -161,8 +168,9 @@
     setTimeout(() => map.invalidateSize(), 50);
   }
   function renderKpis() {
-    const pool = filtreOn ? ALL.filter((r) => filtreOf(r).bucket && filtreOf(r).bucket !== "excluded") : ALL.filter((r) => r.status === "active");
+    const pool = filtreOn ? ALL.filter((r) => filtreOf(r).bucket && filtreOf(r).bucket !== "excluded" && filtreOf(r).bucket !== "peu_infos") : ALL.filter((r) => r.status === "active");
     const act = pool.filter((r) => r.status === "active");
+    const pi = ALL.filter((r) => r.status === "active" && filtreOf(r).bucket === "peu_infos").length;
     const z1 = act.filter((r) => filtreOf(r).zone === "zone1" && filtreOf(r).bucket !== "a_verifier").length;
     const av = act.filter((r) => filtreOf(r).bucket === "a_verifier").length;
     const opp = act.filter((r) => filtreOf(r).opportunite).length;
@@ -171,7 +179,7 @@
       $("#kpis").innerHTML = k(act.length, "Retenus par le filtre", "hors-bord rigide 40–90 CV, sans pneumatiques, max. 15’000", "")
         + k(z1, "Zone 1", "Léman, Neuchâtel, Morat, Bienne", "teal")
         + k(act.length - z1 - av, "Zone 2", "reste de la Suisse", "orange")
-        + k(av, "À vérifier", "une donnée manque encore", "purple")
+        + k(av, "À vérifier", "une donnée manque encore" + (pi ? " · + " + pi + " peu d’infos (menu Zone)" : ""), "purple")
         + k(opp, "Très bonnes opportunités", "prix ou équipement vraiment intéressants", "green");
     } else {
       const pr = act.map((r) => r.price_chf).filter((v) => typeof v === "number").sort((a, b) => a - b);
@@ -220,7 +228,7 @@
     $("#foot").innerHTML = "<b>Sources.</b> " + Object.entries(s).filter(([k]) => !k.startsWith("_")).map(([k, v]) => `${esc(SRC[k] || k)}${v.via === "scanmarket" ? " (via ScanMarket)" : ""} : ${v.ok ? "ok" + (typeof v.kept === "number" ? " (" + v.kept + " annonces)" : "") : "non inclus (" + esc(v.error || "échec") + ")"}`).join(" · ")
       + ". Distance = distance routière depuis le centre de Genève via OSRM (OpenStreetMap), ligne droite × 1,25 en secours. "
       + "Le filtre global (version " + esc(String((data.filtre_global || {}).version || "")) + " : hors-bord à coque rigide 40–90 CV, sans pneumatiques ni semi-rigides, 2,30 × 7,00 m, CHF 15’000, priorité aux lacs Léman, de Neuchâtel, de Morat et de Bienne) est actif par défaut ; le bouton permet de voir toutes les annonces. "
-      + "Les valeurs manquantes s’affichent en N/A et, si le reste correspond, le bateau reste visible sous « À vérifier ». Prix et détails sont ceux des vendeurs ; toujours vérifier l’annonce.";
+      + "Les valeurs manquantes s’affichent en N/A et, si le reste correspond, le bateau reste visible sous « À vérifier » ; les annonces trop pauvres en informations sont sous « À vérifier (peu d’infos) » (menu Zone). Les annonces Ricardo viennent de ScanMarket : « non confirmé » = relue par ScanMarket il y a plus de 3 jours, à vérifier sur Ricardo, jamais envoyée dans le digest. Prix et détails sont ceux des vendeurs ; toujours vérifier l’annonce.";
     setFiltre(true);
   }
   load().then(init).catch((e) => { document.querySelector("main").insertAdjacentHTML("afterbegin", "<p class='panel'>Impossible de charger data/listings.json.</p>"); console.error(e); });
