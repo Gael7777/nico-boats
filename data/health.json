@@ -1,48 +1,48 @@
 {
- "date": "2026-12-03",
- "generated": "2026-12-03T06:57:49+0100",
+ "date": "2026-12-04",
+ "generated": "2026-12-04T06:56:43+0100",
  "sources": {
   "tutti": {
    "ok": true,
    "mode": "direct",
    "blocked": false,
-   "raw": 1021,
-   "kept": 199,
+   "raw": 1020,
+   "kept": 193,
    "attempts": 1,
    "blocked_attempts": 0,
    "error": null,
    "fallback": false,
    "direct_error": null,
-   "change_raw_pct": -0.9,
-   "change_kept_pct": 0.5,
+   "change_raw_pct": -0.1,
+   "change_kept_pct": -3.0,
    "flags": []
   },
   "anibis": {
    "ok": true,
    "mode": "direct",
    "blocked": false,
-   "raw": 330,
-   "kept": 75,
+   "raw": 320,
+   "kept": 73,
    "attempts": 1,
    "blocked_attempts": 0,
    "error": null,
    "fallback": false,
    "direct_error": null,
-   "change_raw_pct": -0.6,
-   "change_kept_pct": 1.4,
+   "change_raw_pct": -3.0,
+   "change_kept_pct": -2.7,
    "flags": []
   },
   "bateau24": {
    "ok": true,
    "mode": "direct",
    "blocked": false,
-   "raw": 1372,
-   "kept": 565,
+   "raw": 1367,
+   "kept": 566,
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
-   "change_raw_pct": -0.3,
-   "change_kept_pct": -1.2,
+   "change_raw_pct": -0.4,
+   "change_kept_pct": 0.2,
    "flags": []
   },
   "lakeboat": {
@@ -67,7 +67,7 @@
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
-   "change_raw_pct": -0.2,
+   "change_raw_pct": 0.0,
    "change_kept_pct": 0.0,
    "flags": []
   },
@@ -81,21 +81,21 @@
    "blocked_attempts": null,
    "error": null,
    "change_raw_pct": 0.0,
-   "change_kept_pct": 33.3,
+   "change_kept_pct": 0.0,
    "flags": []
   },
   "ricardo": {
    "ok": true,
    "mode": "scanmarket",
    "blocked": false,
-   "raw": 234,
-   "kept": 87,
+   "raw": 228,
+   "kept": 85,
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
    "probe_http": 403,
-   "change_raw_pct": -0.4,
-   "change_kept_pct": -1.1,
+   "change_raw_pct": -2.6,
+   "change_kept_pct": -2.3,
    "flags": []
   },
   "facebook_marketplace": {
@@ -124,38 +124,38 @@
  "flags": [],
  "flags_text": [],
  "scanmarket": {
-  "fetched_at": "2026-12-03T06:57:40+0100",
+  "fetched_at": "2026-12-04T06:56:29+0100",
   "complete": true,
   "error": null,
   "by_source": {
    "tutti": 0,
    "anibis": 0,
-   "ricardo": 234
+   "ricardo": 228
   },
   "per_source": {
    "ricardo": {
     "pages": 5,
-    "total_reported": 234,
-    "unique": 234,
+    "total_reported": 228,
+    "unique": 228,
     "complete": true,
     "error": null,
-    "fetched_at": "2026-12-03T06:57:40+0100"
+    "fetched_at": "2026-12-04T06:56:29+0100"
    }
   },
   "reused_cache": false,
-  "rows": 107,
+  "rows": 104,
   "rows_fresh": 3,
   "skipped_stale": 0,
   "dropped_ended": 0,
-  "dropped_not_boat": 98,
-  "dropped_price": 29
+  "dropped_not_boat": 96,
+  "dropped_price": 28
  },
  "ricardo_alerts": {
-  "dir_exists": false,
-  "files": 0,
-  "files_in_window": 0,
+  "dir_exists": true,
+  "files": 1,
+  "files_in_window": 1,
   "ads": 0,
-  "files_without_ad": 0,
+  "files_without_ad": 1,
   "ads_in_alerts": 0,
   "matched_scanmarket": 0,
   "alert_only_rows": 0,
@@ -165,10 +165,10 @@
   "ok": true,
   "status": "ok",
   "fresh": true,
-  "data_age_min": 12,
-  "last_crawl": "2026-12-03T05:45:40+00:00",
+  "data_age_min": 11,
+  "last_crawl": "2026-12-04T05:45:56+00:00",
   "egress": "ok",
-  "total": 683034
+  "total": 679790
  },
  "thresholds": {
   "fresh_days_scanmarket": 3,
@@ -1065,6 +1065,53 @@
      "mode": "scanmarket",
      "raw": 234,
      "kept": 87
+    }
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1020,
+     "kept": 193
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 320,
+     "kept": 73
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1367,
+     "kept": 566
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 191,
+     "kept": 74
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 559,
+     "kept": 199
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 4
+    },
+    "ricardo": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 228,
+     "kept": 85
     }
    }
   }
