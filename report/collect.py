@@ -810,7 +810,7 @@ def collect_lakeboat():
             except Exception:
                 continue
             if isinstance(j, dict) and j.get("@type") == "LocalBusiness": ld = j
-        heads = [H.unescape(x).strip() for x in re.findall(r'<div class="title-style-1">\s*<i[^>]*></i>\s*<h5>([^<]+)</h5>', h)]
+        heads = [H.unescape(x).strip() for x in re.findall(r'<div class="title-style-1">\s*<i[^>]*></i>\s*<h[1-6][^>]*>([^<]+)</h[1-6]>', h)]
         kv = {}
         for k, v in re.findall(r'<div class="item-attr">([^<]+)</div>\s*<div class="item-property">(.*?)</div>', h, re.S):
             kv[H.unescape(k).strip()] = html_text(v)
