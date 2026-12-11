@@ -1,48 +1,56 @@
 {
- "date": "2026-12-10",
- "generated": "2026-12-10T07:04:01+0100",
+ "date": "2026-12-11",
+ "generated": "2026-12-11T07:04:27+0100",
  "sources": {
   "tutti": {
    "ok": true,
    "mode": "scanmarket",
    "blocked": false,
-   "raw": 236,
-   "kept": 61,
+   "raw": 134,
+   "kept": 24,
    "attempts": 3,
    "blocked_attempts": 3,
    "error": null,
    "fallback": true,
    "direct_error": "HTTP 403 Cloudflare challenge (cf-mitigated: challenge, page « Vous y êtes presque » / Turnstile « Vérifiez que vous êtes humain ») on https://www.tutti.ch/fr/q/bateaux-accessoires/Ak8ClYm9hdHOUwMDAwA?sorting=newest&page=1",
+   "change_raw_pct": -43.2,
+   "prev_raw": 236,
+   "change_kept_pct": -60.7,
    "flags": [
-    "fallback"
+    "fallback",
+    "drop_gt30"
    ]
   },
   "anibis": {
    "ok": true,
    "mode": "scanmarket",
    "blocked": false,
-   "raw": 158,
-   "kept": 39,
+   "raw": 100,
+   "kept": 24,
    "attempts": 3,
    "blocked_attempts": 3,
    "error": null,
    "fallback": true,
    "direct_error": "HTTP 403 Cloudflare challenge (cf-mitigated: challenge, page « Vous y êtes presque » / Turnstile « Vérifiez que vous êtes humain ») on https://www.anibis.ch/fr/q/bateaux-accessoires/Ak8ClYm9hdHOUwMDAwA?sorting=newest&page=1",
+   "change_raw_pct": -36.7,
+   "prev_raw": 158,
+   "change_kept_pct": -38.5,
    "flags": [
-    "fallback"
+    "fallback",
+    "drop_gt30"
    ]
   },
   "bateau24": {
    "ok": true,
    "mode": "direct",
    "blocked": false,
-   "raw": 1353,
+   "raw": 1348,
    "kept": 554,
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
-   "change_raw_pct": -0.1,
-   "change_kept_pct": -0.5,
+   "change_raw_pct": -0.4,
+   "change_kept_pct": 0.0,
    "flags": []
   },
   "lakeboat": {
@@ -62,13 +70,13 @@
    "ok": true,
    "mode": "direct",
    "blocked": false,
-   "raw": 563,
+   "raw": 558,
    "kept": 217,
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
-   "change_raw_pct": 0.5,
-   "change_kept_pct": 0.9,
+   "change_raw_pct": -0.9,
+   "change_kept_pct": 0.0,
    "flags": []
   },
   "aquaboat": {
@@ -88,14 +96,14 @@
    "ok": true,
    "mode": "scanmarket",
    "blocked": false,
-   "raw": 187,
-   "kept": 80,
+   "raw": 312,
+   "kept": 98,
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
    "probe_http": 403,
-   "change_raw_pct": -4.6,
-   "change_kept_pct": 0.0,
+   "change_raw_pct": 66.8,
+   "change_kept_pct": 22.5,
    "flags": []
   },
   "facebook_marketplace": {
@@ -127,63 +135,73 @@
    "flag": "fallback"
   },
   {
+   "source": "tutti",
+   "flag": "drop_gt30"
+  },
+  {
    "source": "anibis",
    "flag": "fallback"
+  },
+  {
+   "source": "anibis",
+   "flag": "drop_gt30"
   }
  ],
  "flags_text": [
   "tutti.ch : lecture directe bloquée, repli ScanMarket",
-  "anibis.ch : lecture directe bloquée, repli ScanMarket"
+  "tutti.ch : −43 % par rapport à hier (236 → 134)",
+  "anibis.ch : lecture directe bloquée, repli ScanMarket",
+  "anibis.ch : −37 % par rapport à hier (158 → 100)"
  ],
  "scanmarket": {
-  "fetched_at": "2026-12-10T07:03:47+0100",
+  "fetched_at": "2026-12-11T07:02:33+0100",
   "complete": true,
   "error": null,
   "by_source": {
-   "tutti": 236,
-   "anibis": 158,
-   "ricardo": 187
+   "tutti": 134,
+   "anibis": 100,
+   "ricardo": 312
   },
   "per_source": {
    "ricardo": {
-    "pages": 4,
-    "total_reported": 187,
-    "unique": 187,
+    "pages": 7,
+    "total_reported": 313,
+    "unique": 312,
     "complete": true,
     "error": null,
-    "fetched_at": "2026-12-10T07:03:32+0100"
+    "fetched_at": "2026-12-11T07:02:25+0100"
    },
    "tutti": {
-    "pages": 5,
-    "total_reported": 236,
-    "unique": 236,
+    "pages": 3,
+    "total_reported": 134,
+    "unique": 134,
     "complete": true,
     "error": null,
-    "fetched_at": "2026-12-10T07:03:40+0100"
+    "fetched_at": "2026-12-11T07:02:30+0100"
    },
    "anibis": {
-    "pages": 4,
-    "total_reported": 158,
-    "unique": 158,
+    "pages": 2,
+    "total_reported": 100,
+    "unique": 100,
     "complete": true,
     "error": null,
-    "fetched_at": "2026-12-10T07:03:47+0100"
+    "fetched_at": "2026-12-11T07:02:33+0100"
    }
   },
   "reused_cache": false,
-  "rows": 193,
-  "rows_fresh": 8,
-  "skipped_stale": 29,
+  "rows": 154,
+  "rows_fresh": 109,
+  "skipped_stale": 7,
   "dropped_ended": 0,
-  "dropped_not_boat": 311,
-  "dropped_price": 48
+  "dropped_not_boat": 320,
+  "dropped_price": 65
  },
  "ricardo_alerts": {
   "dir_exists": true,
-  "files": 5,
-  "files_in_window": 5,
+  "files": 6,
+  "files_in_window": 6,
   "ads": 0,
-  "files_without_ad": 5,
+  "files_without_ad": 6,
   "ads_in_alerts": 0,
   "matched_scanmarket": 0,
   "alert_only_rows": 0,
@@ -194,9 +212,9 @@
   "status": "ok",
   "fresh": true,
   "data_age_min": 19,
-  "last_crawl": "2026-12-10T05:45:12+00:00",
+  "last_crawl": "2026-12-11T05:45:18+00:00",
   "egress": "ok",
-  "total": 659938
+  "total": 652170
  },
  "thresholds": {
   "fresh_days_scanmarket": 3,
@@ -1422,6 +1440,53 @@
      "mode": "scanmarket",
      "raw": 187,
      "kept": 80
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 134,
+     "kept": 24
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 100,
+     "kept": 24
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1348,
+     "kept": 554
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 195,
+     "kept": 77
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 558,
+     "kept": 217
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 4
+    },
+    "ricardo": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 312,
+     "kept": 98
     }
    }
   }
