@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated": "2026-12-12T07:03:09+0100",
+ "generated": "2026-12-12T07:17:17+0100",
  "sources": {
   "tutti": {
    "ok": true,
@@ -40,13 +40,13 @@
    "ok": true,
    "mode": "direct",
    "blocked": false,
-   "raw": 1344,
-   "kept": 552,
+   "raw": 1340,
+   "kept": 553,
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
-   "change_raw_pct": -0.3,
-   "change_kept_pct": -0.4,
+   "change_raw_pct": -0.6,
+   "change_kept_pct": -0.2,
    "flags": []
   },
   "lakeboat": {
@@ -66,17 +66,14 @@
    "ok": true,
    "mode": "direct",
    "blocked": false,
-   "raw": 560,
-   "kept": 0,
+   "raw": 559,
+   "kept": 215,
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
-   "change_kept_pct": -100.0,
-   "prev_kept": 217,
-   "change_raw_pct": 0.4,
-   "flags": [
-    "drop_gt30"
-   ]
+   "change_raw_pct": 0.2,
+   "change_kept_pct": -0.9,
+   "flags": []
   },
   "aquaboat": {
    "ok": true,
@@ -96,13 +93,13 @@
    "mode": "scanmarket",
    "blocked": false,
    "raw": 284,
-   "kept": 94,
+   "kept": 95,
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
    "probe_http": 403,
    "change_raw_pct": -9.0,
-   "change_kept_pct": -4.1,
+   "change_kept_pct": -3.1,
    "flags": []
   },
   "facebook_marketplace": {
@@ -136,16 +133,11 @@
   {
    "source": "anibis",
    "flag": "fallback"
-  },
-  {
-   "source": "petitesannonces",
-   "flag": "drop_gt30"
   }
  ],
  "flags_text": [
   "tutti.ch : lecture directe bloquée, repli ScanMarket",
-  "anibis.ch : lecture directe bloquée, repli ScanMarket",
-  "petitesannonces.ch : −100 % par rapport à hier (217 → 0)"
+  "anibis.ch : lecture directe bloquée, repli ScanMarket"
  ],
  "scanmarket": {
   "fetched_at": "2026-12-12T07:03:02+0100",
@@ -182,7 +174,7 @@
     "fetched_at": "2026-12-12T07:03:02+0100"
    }
   },
-  "reused_cache": false,
+  "reused_cache": true,
   "rows": 148,
   "rows_fresh": 103,
   "skipped_stale": 5,
@@ -205,8 +197,8 @@
   "ok": true,
   "status": "ok",
   "fresh": true,
-  "data_age_min": 17,
-  "last_crawl": "2026-12-12T05:45:56+00:00",
+  "data_age_min": 11,
+  "last_crawl": "2026-12-12T06:05:54+00:00",
   "egress": "ok",
   "total": 648448
  },
@@ -1502,8 +1494,8 @@
     "bateau24": {
      "ok": true,
      "mode": "direct",
-     "raw": 1344,
-     "kept": 552
+     "raw": 1340,
+     "kept": 553
     },
     "lakeboat": {
      "ok": true,
@@ -1514,8 +1506,8 @@
     "petitesannonces": {
      "ok": true,
      "mode": "direct",
-     "raw": 560,
-     "kept": 0
+     "raw": 559,
+     "kept": 215
     },
     "aquaboat": {
      "ok": true,
@@ -1527,7 +1519,7 @@
      "ok": true,
      "mode": "scanmarket",
      "raw": 284,
-     "kept": 94
+     "kept": 95
     }
    }
   }
