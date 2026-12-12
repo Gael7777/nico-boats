@@ -755,8 +755,13 @@ def collect_petitesannonces(max_pages=30):
     STATUS["petitesannonces"] = {"ok": True, "raw": len(items)}
     res = []
     for it in items:
-        town, _, cc = it["loc"].rpartition(",")
-        cc = cc.strip()
+        # Location format changed on 12 Dec 2026 from "Town, VD" to "Town (VD)".
+        mloc = re.match(r"^(.*?)\s*\(([A-Za-z]{2})\)\s*$", it["loc"])
+        if mloc:
+            town, cc = mloc.group(1).strip().rstrip(",").strip(), mloc.group(2)
+        else:
+            town, _, cc = it["loc"].rpartition(",")
+        cc = cc.strip().upper()
         if cc not in CH_CANTONS: continue                     # France, Italie, ...
         price = parse_price(it["price_label"]) if it["price_label"] not in ("-", "") else None
         if price is None or price > PRICE_CAP or 0 < price < 150: continue
