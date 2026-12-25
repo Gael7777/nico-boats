@@ -1,48 +1,48 @@
 {
- "date": "2026-12-24",
- "generated": "2026-12-24T06:53:54+0100",
+ "date": "2026-12-25",
+ "generated": "2026-12-25T07:02:16+0100",
  "sources": {
   "tutti": {
    "ok": true,
-   "mode": "direct",
+   "mode": "scanmarket",
    "blocked": false,
-   "raw": 939,
-   "kept": 169,
-   "attempts": 1,
-   "blocked_attempts": 0,
+   "raw": 114,
+   "kept": 26,
+   "attempts": 3,
+   "blocked_attempts": 3,
    "error": null,
-   "fallback": false,
-   "direct_error": null,
-   "change_raw_pct": -0.6,
-   "change_kept_pct": 0.0,
-   "flags": []
+   "fallback": true,
+   "direct_error": "HTTP 403 Cloudflare challenge (cf-mitigated: challenge, page « Vous y êtes presque » / Turnstile « Vérifiez que vous êtes humain ») on https://www.tutti.ch/fr/q/bateaux-accessoires/Ak8ClYm9hdHOUwMDAwA?sorting=newest&page=1",
+   "flags": [
+    "fallback"
+   ]
   },
   "anibis": {
    "ok": true,
-   "mode": "direct",
+   "mode": "scanmarket",
    "blocked": false,
-   "raw": 293,
-   "kept": 60,
-   "attempts": 1,
-   "blocked_attempts": 0,
+   "raw": 78,
+   "kept": 17,
+   "attempts": 3,
+   "blocked_attempts": 3,
    "error": null,
-   "fallback": false,
-   "direct_error": null,
-   "change_raw_pct": 0.0,
-   "change_kept_pct": -1.6,
-   "flags": []
+   "fallback": true,
+   "direct_error": "HTTP 403 Cloudflare challenge (cf-mitigated: challenge, page « Vous y êtes presque » / Turnstile « Vérifiez que vous êtes humain ») on https://www.anibis.ch/fr/q/bateaux-accessoires/Ak8ClYm9hdHOUwMDAwA?sorting=newest&page=1",
+   "flags": [
+    "fallback"
+   ]
   },
   "bateau24": {
    "ok": true,
    "mode": "direct",
    "blocked": false,
-   "raw": 1362,
-   "kept": 539,
+   "raw": 1350,
+   "kept": 538,
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
-   "change_raw_pct": -1.1,
-   "change_kept_pct": 0.0,
+   "change_raw_pct": -0.9,
+   "change_kept_pct": -0.2,
    "flags": []
   },
   "lakeboat": {
@@ -62,12 +62,12 @@
    "ok": true,
    "mode": "direct",
    "blocked": false,
-   "raw": 553,
+   "raw": 554,
    "kept": 216,
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
-   "change_raw_pct": -0.7,
+   "change_raw_pct": 0.2,
    "change_kept_pct": 0.0,
    "flags": []
   },
@@ -88,14 +88,14 @@
    "ok": true,
    "mode": "scanmarket",
    "blocked": false,
-   "raw": 70,
-   "kept": 24,
+   "raw": 69,
+   "kept": 25,
    "attempts": null,
    "blocked_attempts": null,
    "error": null,
    "probe_http": 403,
-   "change_raw_pct": 2.9,
-   "change_kept_pct": 4.3,
+   "change_raw_pct": -1.4,
+   "change_kept_pct": 4.2,
    "flags": []
   },
   "facebook_marketplace": {
@@ -121,41 +121,69 @@
    "flags": []
   }
  },
- "flags": [],
- "flags_text": [],
+ "flags": [
+  {
+   "source": "tutti",
+   "flag": "fallback"
+  },
+  {
+   "source": "anibis",
+   "flag": "fallback"
+  }
+ ],
+ "flags_text": [
+  "tutti.ch : lecture directe bloquée, repli ScanMarket",
+  "anibis.ch : lecture directe bloquée, repli ScanMarket"
+ ],
  "scanmarket": {
-  "fetched_at": "2026-12-24T06:53:43+0100",
+  "fetched_at": "2026-12-25T07:02:06+0100",
   "complete": true,
   "error": null,
   "by_source": {
-   "tutti": 0,
-   "anibis": 0,
-   "ricardo": 70
+   "tutti": 114,
+   "anibis": 78,
+   "ricardo": 69
   },
   "per_source": {
    "ricardo": {
     "pages": 2,
-    "total_reported": 70,
-    "unique": 70,
+    "total_reported": 69,
+    "unique": 69,
     "complete": true,
     "error": null,
-    "fetched_at": "2026-12-24T06:53:43+0100"
+    "fetched_at": "2026-12-25T07:01:57+0100"
+   },
+   "tutti": {
+    "pages": 3,
+    "total_reported": 114,
+    "unique": 114,
+    "complete": true,
+    "error": null,
+    "fetched_at": "2026-12-25T07:02:02+0100"
+   },
+   "anibis": {
+    "pages": 2,
+    "total_reported": 78,
+    "unique": 78,
+    "complete": true,
+    "error": null,
+    "fetched_at": "2026-12-25T07:02:06+0100"
    }
   },
   "reused_cache": false,
-  "rows": 25,
-  "rows_fresh": 2,
-  "skipped_stale": 0,
+  "rows": 69,
+  "rows_fresh": 9,
+  "skipped_stale": 7,
   "dropped_ended": 0,
-  "dropped_not_boat": 32,
-  "dropped_price": 13
+  "dropped_not_boat": 148,
+  "dropped_price": 37
  },
  "ricardo_alerts": {
   "dir_exists": true,
   "files": 17,
-  "files_in_window": 11,
+  "files_in_window": 10,
   "ads": 0,
-  "files_without_ad": 11,
+  "files_without_ad": 10,
   "ads_in_alerts": 0,
   "matched_scanmarket": 0,
   "alert_only_rows": 0,
@@ -165,63 +193,16 @@
   "ok": true,
   "status": "ok",
   "fresh": true,
-  "data_age_min": 9,
-  "last_crawl": "2026-12-24T05:45:19+00:00",
+  "data_age_min": 16,
+  "last_crawl": "2026-12-25T05:45:55+00:00",
   "egress": "ok",
-  "total": 716295
+  "total": 724906
  },
  "thresholds": {
   "fresh_days_scanmarket": 3,
   "drop_flag_pct": 30
  },
  "history": [
-  {
-   "date": "2026-11-15",
-   "sources": {
-    "tutti": {
-     "ok": true,
-     "mode": "direct",
-     "raw": 1075,
-     "kept": 213
-    },
-    "anibis": {
-     "ok": true,
-     "mode": "direct",
-     "raw": 356,
-     "kept": 78
-    },
-    "bateau24": {
-     "ok": true,
-     "mode": "direct",
-     "raw": 1445,
-     "kept": 620
-    },
-    "lakeboat": {
-     "ok": true,
-     "mode": "direct",
-     "raw": 192,
-     "kept": 72
-    },
-    "petitesannonces": {
-     "ok": true,
-     "mode": "direct",
-     "raw": 562,
-     "kept": 199
-    },
-    "aquaboat": {
-     "ok": true,
-     "mode": "direct",
-     "raw": 141,
-     "kept": 2
-    },
-    "ricardo": {
-     "ok": false,
-     "mode": "direct",
-     "raw": null,
-     "kept": null
-    }
-   }
-  },
   {
    "date": "2026-11-16",
    "sources": {
@@ -2052,6 +2033,53 @@
      "mode": "scanmarket",
      "raw": 70,
      "kept": 24
+    }
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "sources": {
+    "tutti": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 114,
+     "kept": 26
+    },
+    "anibis": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 78,
+     "kept": 17
+    },
+    "bateau24": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 1350,
+     "kept": 538
+    },
+    "lakeboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 198,
+     "kept": 77
+    },
+    "petitesannonces": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 554,
+     "kept": 216
+    },
+    "aquaboat": {
+     "ok": true,
+     "mode": "direct",
+     "raw": 141,
+     "kept": 4
+    },
+    "ricardo": {
+     "ok": true,
+     "mode": "scanmarket",
+     "raw": 69,
+     "kept": 25
     }
    }
   }
