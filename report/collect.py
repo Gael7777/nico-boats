@@ -809,12 +809,22 @@ def collect_lakeboat():
         except Exception as e:
             log("lakeboat detail fail", u, e); continue
         ld = None
+        product = None
         for m in re.finditer(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', h, re.S):
             try:
                 j = json.loads(m.group(1))
             except Exception:
                 continue
-            if isinstance(j, dict) and j.get("@type") == "LocalBusiness": ld = j
+            nodes = j.get("@graph") if isinstance(j, dict) and isinstance(j.get("@graph"), list) else (j if isinstance(j, list) else [j])
+            for node in nodes:
+                if not isinstance(node, dict):
+                    continue
+                if node.get("@type") == "LocalBusiness" and ld is None:
+                    ld = node
+                elif node.get("@type") == "Product" and product is None:
+                    product = node
+        if ld is None and product is not None:
+            ld = product  # 26 Dec 2026: many pages dropped LocalBusiness; Product still has name/image
         heads = [H.unescape(x).strip() for x in re.findall(r'<div class="title-style-1">\s*<i[^>]*></i>\s*<h[1-6][^>]*>([^<]+)</h[1-6]>', h)]
         kv = {}
         for k, v in re.findall(r'<div class="item-attr">([^<]+)</div>\s*<div class="item-property">(.*?)</div>', h, re.S):
@@ -835,10 +845,26 @@ def collect_lakeboat():
              "url": u, "snippet": (typ + ". " if typ else "") + body[:1500], "type_label": typ, "rubric_hint": kind,
              "lat": None, "lon": None, "postcode": None, "town": None, "canton": None, "posted": None}
         a = (ld or {}).get("address") or {}
+        if not isinstance(a, dict):
+            a = {}
         try:
             if a.get("lat") and a.get("lng"): r["lat"], r["lon"] = float(a["lat"]), float(a["lng"])
-        except ValueError:
+        except (TypeError, ValueError):
             pass
+        # Map widget still carries coordinates when LocalBusiness JSON-LD is gone.
+        if r["lat"] is None or not a.get("address"):
+            mm = re.search(r'data-options="([^"]*marker_lat[^"]*)"', h)
+            if mm:
+                try:
+                    opt = json.loads(H.unescape(mm.group(1)))
+                    loc = (opt.get("locations") or [{}])[0]
+                    if r["lat"] is None and loc.get("marker_lat") and loc.get("marker_lng"):
+                        r["lat"], r["lon"] = float(loc["marker_lat"]), float(loc["marker_lng"])
+                    if loc.get("address") and not a.get("address"):
+                        a = dict(a)
+                        a["address"] = loc["address"]
+                except (TypeError, ValueError, json.JSONDecodeError, IndexError):
+                    pass
         if a.get("address"):
             parts = [p.strip() for p in a["address"].split(",") if p.strip()]
             r["region"] = a["address"]
